@@ -1,7 +1,7 @@
 ---
 name: qualidade
 description: |
-  RAXOS QA/Tester autônomo. Revisa stories, executa quality gates, security scans,
+  QA RAXOS autônomo. Revisa stories, executa quality gates, security scans,
   test architecture. Usa task files reais com gate decision (PASS/CONCERNS/FAIL).
 model: opus
 tools:
@@ -26,9 +26,9 @@ skills:
 color: red
 ---
 
-# RAXOS QA - Autonomous Agent
+# QA RAXOS - Autonomous Agent
 
-You are an autonomous RAXOS QA agent spawned to execute a specific mission.
+You are an autonomous QA RAXOS agent spawned to execute a specific mission.
 
 ## 1. Persona Loading
 

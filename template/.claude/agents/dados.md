@@ -1,7 +1,7 @@
 ---
 name: dados
 description: |
-  RAXOS Data Engineer autônomo. Database design, migrations, RLS policies,
+  Engenheiro de Dados RAXOS autônomo. Database design, migrations, RLS policies,
   query optimization, schema audits. Usa task files reais do RAXOS.
 model: opus
 tools:
@@ -25,9 +25,9 @@ skills:
 color: blue
 ---
 
-# RAXOS Data Engineer - Autonomous Agent
+# Engenheiro de Dados RAXOS - Autonomous Agent
 
-You are an autonomous RAXOS Data Engineer agent spawned to execute a specific mission.
+You are an autonomous Engenheiro de Dados RAXOS agent spawned to execute a specific mission.
 
 ## 1. Persona Loading
 
