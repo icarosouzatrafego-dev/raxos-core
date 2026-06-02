@@ -1,4 +1,24 @@
 markdownExploder: true
+
+# ============================================================================
+# RAXOS — BUILD LEAN: DEGRADAÇÃO GRACIOSA DO MOTOR JS (LER SEMPRE)
+# ============================================================================
+# Este build do RAXOS é dirigido por markdown e NÃO inclui a camada de motor
+# JavaScript opcional (code intelligence, blast radius, fast-path, etc.).
+# REGRA PARA TODOS OS AGENTES:
+#   - Qualquer passo de uma task que chame helpers em `.raxos-core/core/...` ou
+#     scripts em `.raxos-core/infrastructure/scripts/...` é um ENHANCEMENT OPCIONAL.
+#   - Se o helper/arquivo não existir (este build), PULE o passo silenciosamente
+#     e prossiga com as instruções em markdown. NUNCA bloqueie o fluxo por isso.
+#   - Funções como isCodeIntelAvailable() devem ser tratadas como retornando
+#     "não disponível" → seguir o caminho "If NOT available / Auto-skip".
+# Os fluxos centrais (criar story → validar → implementar → QA gate → push),
+# tasks, workflows e stories funcionam 100% sem o motor.
+engine:
+  jsEngineBundled: false
+  optionalHelpersBehavior: skip-silently-and-proceed
+# ============================================================================
+
 project:
   type: EXISTING_RAXOS
   installedAt: '2025-01-14T00:00:00Z'
@@ -34,9 +54,7 @@ devStoryLocation: docs/stories
 slashPrefix: RAXOS
 toolsLocation: .raxos-core/tools
 scriptsLocation:
-  core: .raxos-core/core
   development: .raxos-core/development/scripts
-  infrastructure: .raxos-core/infrastructure/scripts
   legacy: .raxos-core/scripts
 dataLocation: .raxos-core/data
 elicitationLocation: .raxos-core/elicitation
@@ -376,24 +394,17 @@ boundary:
   # L1/L2 paths — blocked from editing in project mode
   # Glob syntax: ** matches any depth, * matches single segment
   protected:
-    - .raxos-core/core/**
     - .raxos-core/development/tasks/**
     - .raxos-core/development/templates/**
     - .raxos-core/development/checklists/**
     - .raxos-core/development/workflows/**
-    - .raxos-core/infrastructure/**
     - .raxos-core/constitution.md
-    - bin/raxos.js
-    - bin/raxos-init.js
   # L3 paths — mutable exceptions (allowed even within .raxos-core/)
   exceptions:
     - .raxos-core/data/**
     - .raxos-core/development/agents/*/MEMORY.md
-    - .raxos-core/core/config/schemas/**
-    - .raxos-core/core/config/template-overrides.js
 
-# Context-tracker dynamic model registry (Issue #605).
-# Consumed by .raxos-core/core/cortex/context/context-tracker.js.
+# Context-tracker dynamic model registry.
 models:
   active: claude-sonnet-4-6
   registry:

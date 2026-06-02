@@ -1,3 +1,5 @@
+> ⚙️ **Nota RAXOS (build lean):** Esta task pode referenciar um helper/script JS opcional (`.raxos-core/core/...` ou `.raxos-core/infrastructure/scripts/...`) que **não está incluído** neste build. Se o arquivo não existir, execute a intenção da task **manualmente** com as instruções em markdown e ferramentas nativas (Read/Write/Edit/Bash/Grep), ou pule se for pura automação. **Nunca bloqueie o fluxo** por causa disso.
+
 # Task: List Gotchas
 
 > **Command:** `*gotchas [options]`
