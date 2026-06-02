@@ -17,15 +17,25 @@ O RAXOS instala no seu projeto um time completo de agentes especializados (em po
 
 ## Instalação
 
-Dentro da pasta do seu projeto:
+Dentro da pasta do seu projeto, rode (direto do GitHub):
 
 ```bash
-npx raxos install
+npx github:ohmyjahh/raxos-core install
 ```
 
 Pronto. O RAXOS copia os agentes, comandos, regras e o runtime para o seu projeto, sem sobrescrever arquivos que você já tenha (use `--force` para sobrescrever).
 
 > Requer **Node.js 16+** e o **Claude Code**.
+
+Alternativa — clonar e rodar localmente:
+
+```bash
+git clone https://github.com/ohmyjahh/raxos-core.git
+cd seu-projeto
+node /caminho/para/raxos-core/bin/raxos.js install
+```
+
+> Quando o pacote for publicado no npm, bastará `npx raxos install`.
 
 Depois de instalar, abra o projeto no Claude Code e digite `@raxos` para ativar o orquestrador.
 
