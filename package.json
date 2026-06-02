@@ -1,0 +1,41 @@
+{
+  "name": "raxos",
+  "version": "1.0.0",
+  "description": "RAXOS — Sistema operacional de agentes de IA para Claude Code. Orquestra um time de agentes (em português) para desenvolvimento full stack guiado por stories.",
+  "bin": {
+    "raxos": "bin/raxos.js"
+  },
+  "preferGlobal": false,
+  "files": [
+    "bin/",
+    "lib/",
+    "template/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "install:local": "node bin/raxos.js install",
+    "logo": "node bin/raxos.js logo",
+    "test": "node bin/raxos.js --version"
+  },
+  "keywords": [
+    "raxos",
+    "claude-code",
+    "ai-agents",
+    "agentes",
+    "orquestracao",
+    "full-stack",
+    "story-driven",
+    "scrum",
+    "portugues"
+  ],
+  "author": "RAXOS",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/raxos/raxos.git"
+  }
+}

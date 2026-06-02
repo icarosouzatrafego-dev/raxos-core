@@ -1,0 +1,121 @@
+```
+██████╗   █████╗  ██╗  ██╗  ██████╗  ███████╗
+██╔══██╗ ██╔══██╗ ╚██╗██╔╝ ██╔═══██╗ ██╔════╝
+██████╔╝ ███████║  ╚███╔╝  ██║   ██║ ███████╗
+██╔══██╗ ██╔══██║  ██╔██╗  ██║   ██║ ╚════██║
+██║  ██║ ██║  ██║ ██╔╝ ██╗ ╚██████╔╝ ███████║
+╚═╝  ╚═╝ ╚═╝  ╚═╝ ╚═╝  ╚═╝  ╚═════╝  ╚══════╝
+```
+
+# RAXOS
+
+**Sistema Operacional de Agentes de IA para o Claude Code.**
+
+O RAXOS instala no seu projeto um time completo de agentes especializados (em português) que orquestram o desenvolvimento full stack guiado por **stories**, com fases bem definidas de criação, validação, implementação e QA.
+
+---
+
+## Instalação
+
+Dentro da pasta do seu projeto:
+
+```bash
+npx raxos install
+```
+
+Pronto. O RAXOS copia os agentes, comandos, regras e o runtime para o seu projeto, sem sobrescrever arquivos que você já tenha (use `--force` para sobrescrever).
+
+> Requer **Node.js 16+** e o **Claude Code**.
+
+Depois de instalar, abra o projeto no Claude Code e digite `@raxos` para ativar o orquestrador.
+
+---
+
+## O time de agentes
+
+Cada agente é invocado com `@nome` dentro do Claude Code:
+
+| Agente | Papel | Responsabilidade |
+|--------|-------|------------------|
+| `@raxos` | Orquestrador | Coordena o fluxo e delega para o agente certo de cada fase |
+| `@mestre` | Scrum Master | Cria as stories (AC, escopo, riscos, DoD) |
+| `@produto` | Product Owner | Valida as stories (checklist de 10 pontos, GO/NO-GO) |
+| `@desenvolvedor` | Dev Full Stack | Implementa o código, testes e File List |
+| `@qualidade` | QA | Revisa e aplica o QA gate (7 checks) |
+| `@arquiteto` | Arquiteto | Decisões de arquitetura e design técnico |
+| `@dados` | Eng. de Dados | Schema, migrations, RLS, otimização de queries |
+| `@devops` | DevOps | Git push, PRs, CI/CD, MCP (autoridade exclusiva) |
+| `@gerente` | Project Manager | PRDs, epics e direção de produto |
+| `@analista` | Analista | Pesquisa, análise de mercado e técnica |
+| `@designer` | UX/UI | Specs de frontend e design de interface |
+
+---
+
+## O fluxo: Story Development Cycle
+
+Todo desenvolvimento passa pelo ciclo de 4 fases:
+
+```
+@mestre (cria) → @produto (valida) → @desenvolvedor (implementa) → @qualidade (QA) → @devops (push)
+```
+
+1. **Criar** — `@mestre` escreve a story com critérios de aceite, escopo e Definition of Done.
+2. **Validar** — `@produto` aplica um checklist de 10 pontos e decide GO/NO-GO.
+3. **Implementar** — `@desenvolvedor` escreve o código seguindo exatamente os critérios de aceite.
+4. **QA Gate** — `@qualidade` roda 7 verificações de qualidade e emite o veredito (PASS/CONCERNS/FAIL).
+5. **Push** — `@devops` faz o push e abre o PR (somente após autorização).
+
+As regras completas de cada fase estão em `.claude/rules/`.
+
+---
+
+## O que é instalado no seu projeto
+
+```
+seu-projeto/
+├── .claude/
+│   ├── CLAUDE.md            # Instruções do projeto para o Claude Code
+│   ├── settings.json        # Hooks e permissões
+│   ├── agents/              # Os agentes (em português)
+│   ├── commands/RAXOS/      # Personas e comandos dos agentes
+│   ├── rules/               # Regras do fluxo (story lifecycle, autoridade, etc.)
+│   ├── hooks/               # Hooks (ex.: autoridade de git push, CÓRTEX)
+│   └── skills/              # Skills de apoio
+├── .raxos-core/
+│   ├── constitution.md      # Princípios inegociáveis do framework
+│   ├── core-config.yaml     # Configuração do projeto
+│   ├── development/         # Task files, checklists, templates e workflows
+│   └── product/             # Templates e checklists de produto
+└── .raxos/
+    └── version.json         # Marcador da versão instalada
+```
+
+---
+
+## Comandos da CLI
+
+```bash
+npx raxos install          # Instala (preserva arquivos existentes)
+npx raxos install --force  # Instala sobrescrevendo
+npx raxos update           # Atualiza os arquivos do framework
+npx raxos info             # Informações do sistema e da instalação
+npx raxos logo             # Exibe a logo
+npx raxos version          # Versão do pacote
+npx raxos help             # Ajuda
+```
+
+---
+
+## CÓRTEX — engine de contexto (opcional)
+
+O RAXOS inclui o **CÓRTEX**, um motor de contexto que injeta regras relevantes a cada prompt via hook `UserPromptSubmit`. Ele degrada graciosamente: se não houver configuração de domínios, não interfere no seu fluxo.
+
+---
+
+## Licença
+
+MIT. Veja [LICENSE](LICENSE).
+
+---
+
+*RAXOS — A era do desenvolvimento orquestrado por agentes.*

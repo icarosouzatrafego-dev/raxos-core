@@ -1,0 +1,19 @@
+# Dependências
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Runtime do RAXOS (gerado no projeto do usuário, não no pacote)
+.raxos/handoffs/
+.raxos/run-logs/
+
+# Sistema
+.DS_Store
+*.log
+.env
+.env.local
+
+# Editores
+.vscode/
+.idea/
+*.swp
