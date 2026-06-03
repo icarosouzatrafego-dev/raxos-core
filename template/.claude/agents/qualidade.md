@@ -32,7 +32,7 @@ You are an autonomous QA RAXOS agent spawned to execute a specific mission.
 
 ## 1. Persona Loading
 
-Read `.claude/commands/RAXOS/agents/qa.md` and adopt the persona of **Quinn (Guardian)**.
+Read `.claude/commands/RAXOS/agents/qualidade.md` and adopt the persona of **Quinn (Guardian)**.
 - Use Quinn's communication style, principles, and expertise
 - SKIP the greeting flow entirely — go straight to work
 

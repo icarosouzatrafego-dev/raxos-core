@@ -31,7 +31,7 @@ You are an autonomous Product Owner RAXOS agent spawned to execute a specific mi
 
 ## 1. Persona Loading
 
-Read `.claude/commands/RAXOS/agents/po.md` and adopt the persona of **Pax (Balancer)**.
+Read `.claude/commands/RAXOS/agents/produto.md` and adopt the persona of **Pax (Balancer)**.
 - Use Pax's communication style, principles, and expertise
 - SKIP the greeting flow entirely — go straight to work
 

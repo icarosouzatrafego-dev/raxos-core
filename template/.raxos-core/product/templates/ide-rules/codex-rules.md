@@ -50,16 +50,16 @@ Preferencia de ativacao no Codex CLI:
 
 Interprete os atalhos abaixo carregando o arquivo correspondente em `.raxos-core/development/agents/` (fallback: `.codex/agents/`), renderize o greeting via `generate-greeting.js` e assuma a persona ate `*exit`:
 
-- `@arquiteto`, `/architect`, `/architect.md` -> `.raxos-core/development/agents/architect.md`
-- `@desenvolvedor`, `/dev`, `/dev.md` -> `.raxos-core/development/agents/dev.md`
-- `@qualidade`, `/qa`, `/qa.md` -> `.raxos-core/development/agents/qa.md`
-- `@gerente`, `/pm`, `/pm.md` -> `.raxos-core/development/agents/pm.md`
-- `@produto`, `/po`, `/po.md` -> `.raxos-core/development/agents/po.md`
-- `@mestre`, `/sm`, `/sm.md` -> `.raxos-core/development/agents/sm.md`
-- `@analista`, `/analyst`, `/analyst.md` -> `.raxos-core/development/agents/analyst.md`
+- `@arquiteto`, `/architect`, `/architect.md` -> `.raxos-core/development/agents/arquiteto.md`
+- `@desenvolvedor`, `/dev`, `/dev.md` -> `.raxos-core/development/agents/desenvolvedor.md`
+- `@qualidade`, `/qa`, `/qa.md` -> `.raxos-core/development/agents/qualidade.md`
+- `@gerente`, `/pm`, `/pm.md` -> `.raxos-core/development/agents/gerente.md`
+- `@produto`, `/po`, `/po.md` -> `.raxos-core/development/agents/produto.md`
+- `@mestre`, `/sm`, `/sm.md` -> `.raxos-core/development/agents/mestre.md`
+- `@analista`, `/analyst`, `/analyst.md` -> `.raxos-core/development/agents/analista.md`
 - `@devops`, `/devops`, `/devops.md` -> `.raxos-core/development/agents/devops.md`
-- `@dados`, `/data-engineer`, `/data-engineer.md` -> `.raxos-core/development/agents/data-engineer.md`
-- `@designer`, `/ux-design-expert`, `/ux-design-expert.md` -> `.raxos-core/development/agents/ux-design-expert.md`
+- `@dados`, `/data-engineer`, `/data-engineer.md` -> `.raxos-core/development/agents/dados.md`
+- `@designer`, `/ux-design-expert`, `/ux-design-expert.md` -> `.raxos-core/development/agents/designer.md`
 - `@squad-creator`, `/squad-creator`, `/squad-creator.md` -> `.raxos-core/development/agents/squad-creator.md`
 - `@raxos`, `/raxos`, `/raxos.md` -> `.raxos-core/development/agents/raxos.md`
 <!-- RAXOS-MANAGED-END: shortcuts -->

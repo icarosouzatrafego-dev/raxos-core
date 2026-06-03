@@ -9,19 +9,19 @@
 'use strict';
 
 const path = require('path');
-const fs = require('fs');
+const os = require('os');
 
 const { colors, status } = require('../lib/colors');
 const { renderLogo } = require('../lib/logo');
-const { install, readLocalVersion } = require('../lib/install');
+const { installGlobal, installProject, readLocalVersion } = require('../lib/install');
 
 const PKG = require('../package.json');
 
 const args = process.argv.slice(2);
 const command = (args[0] || 'help').toLowerCase();
 
-function has(flag) {
-  return args.includes(flag);
+function has(...flags) {
+  return flags.some((f) => args.includes(f));
 }
 
 function showLogo() {
@@ -30,52 +30,54 @@ function showLogo() {
 
 function cmdInstall() {
   showLogo();
-  const force = has('--force') || has('-f');
-  const targetDir = process.cwd();
+  const force = has('--force', '-f');
+  // Global é o PADRÃO. Use --local/--project para instalar só no projeto atual.
+  const local = has('--local', '--project', '-l');
 
-  console.log(colors.bold(colors.lime('  Instalando RAXOS neste projeto…')));
-  console.log(colors.dim(`  Diretório: ${targetDir}`));
-  console.log('');
-
-  const existing = readLocalVersion(targetDir);
-  if (existing && !force) {
-    console.log(
-      status.warn(
-        `RAXOS v${existing.version} já instalado. Arquivos existentes serão preservados (use ${colors.cream('--force')} para sobrescrever).`
-      )
-    );
+  if (local) {
+    const targetDir = process.cwd();
+    console.log(colors.bold(colors.lime('  Instalando RAXOS neste projeto (modo local)…')));
+    console.log(colors.dim(`  Diretório: ${targetDir}`));
     console.log('');
+    runInstall(() => installProject({ targetDir, force }), 'local');
+  } else {
+    const home = os.homedir();
+    console.log(colors.bold(colors.lime('  Instalando RAXOS GLOBALMENTE…')));
+    console.log(colors.dim(`  Config do Claude Code: ${path.join(home, '.claude')}`));
+    console.log(colors.dim('  Disponível em TODOS os seus projetos. Arquivos existentes são preservados.'));
+    console.log('');
+    runInstall(() => installGlobal({ home, force }), 'global');
   }
+}
 
+function runInstall(fn, scope) {
   let totals;
   try {
-    totals = install({ targetDir, force });
+    totals = fn();
   } catch (err) {
     console.log(status.err(`Falha na instalação: ${err.message}`));
     process.exit(1);
   }
-
   console.log('');
   console.log(status.ok(colors.bold(colors.success('RAXOS instalado com sucesso!'))));
-  console.log(
-    colors.dim(
-      `  ${totals.copied} arquivos copiados, ${totals.dirs} pastas` +
-        (totals.skipped ? `, ${totals.skipped} preservados` : '')
-    )
-  );
+  console.log(colors.dim(`  ${totals.copied} arquivos copiados, ${totals.dirs} pastas` + (totals.skipped ? `, ${totals.skipped} preservados` : '')));
   console.log('');
-  printNextSteps();
+  printNextSteps(scope);
 }
 
-function printNextSteps() {
+function printNextSteps(scope) {
   const c = colors;
   console.log(c.bold(c.cream('  Próximos passos:')));
   console.log('');
-  console.log(`  ${c.lime('1.')} Abra este projeto no ${c.cream('Claude Code')}.`);
-  console.log(
-    `  ${c.lime('2.')} Os agentes RAXOS já estão disponíveis em ${c.cream('.claude/agents/')}.`
-  );
-  console.log(`  ${c.lime('3.')} Ative o orquestrador digitando ${c.cream('@raxos')} no Claude Code.`);
+  if (scope === 'global') {
+    console.log(`  ${c.lime('1.')} Reinicie o ${c.cream('Claude Code')} (pra ele reler a config global).`);
+    console.log(`  ${c.lime('2.')} Em ${c.cream('qualquer projeto')}, digite ${c.cream('/')} ou ${c.cream('@')} e os agentes RAXOS aparecem.`);
+    console.log(`  ${c.lime('3.')} Comece pelo orquestrador: ${c.cream('@raxos')}.`);
+  } else {
+    console.log(`  ${c.lime('1.')} Abra este projeto no ${c.cream('Claude Code')}.`);
+    console.log(`  ${c.lime('2.')} Os agentes estão em ${c.cream('.claude/agents/')}.`);
+    console.log(`  ${c.lime('3.')} Ative o orquestrador digitando ${c.cream('@raxos')}.`);
+  }
   console.log('');
   console.log(c.bold(c.cream('  Time de agentes (em português):')));
   const team = [
@@ -115,39 +117,27 @@ function cmdInfo() {
 
   const local = readLocalVersion(process.cwd());
   if (local) {
-    console.log(status.ok(`Instalação local: v${local.version} (${local.mode})`));
+    console.log(status.ok(`Instalação ${local.scope || 'local'}: v${local.version} (${local.mode})`));
     console.log(colors.dim(`  Instalado em: ${new Date(local.installedAt).toLocaleString()}`));
     if (local.version !== PKG.version) {
-      console.log(
-        status.warn(
-          `Versão diferente do pacote (local v${local.version}, pacote v${PKG.version}). Rode 'npx raxos update'.`
-        )
-      );
+      console.log(status.warn(`Versão diferente do pacote (local v${local.version}, pacote v${PKG.version}). Rode 'npx raxos update'.`));
     }
   } else {
-    console.log(status.info("Nenhuma instalação local encontrada. Rode 'npx raxos install'."));
+    console.log(status.info("Nenhuma instalação encontrada. Rode 'npx raxos install'."));
   }
   console.log('');
 }
 
 function cmdUpdate() {
   showLogo();
-  console.log(colors.bold(colors.lime('  Atualizando RAXOS (sobrescrevendo arquivos do framework)…')));
-  console.log(
-    colors.dim('  Seus arquivos de projeto fora de .claude/.raxos-core não são tocados.')
-  );
+  const local = has('--local', '--project', '-l');
+  console.log(colors.bold(colors.lime(`  Atualizando RAXOS (${local ? 'projeto' : 'global'}, sobrescrevendo o framework)…`)));
   console.log('');
-  let totals;
-  try {
-    totals = install({ targetDir: process.cwd(), force: true });
-  } catch (err) {
-    console.log(status.err(`Falha na atualização: ${err.message}`));
-    process.exit(1);
+  if (local) {
+    runInstall(() => installProject({ targetDir: process.cwd(), force: true }), 'local');
+  } else {
+    runInstall(() => installGlobal({ home: os.homedir(), force: true }), 'global');
   }
-  console.log('');
-  console.log(status.ok(colors.bold(colors.success(`RAXOS atualizado para v${PKG.version}!`))));
-  console.log(colors.dim(`  ${totals.copied} arquivos atualizados.`));
-  console.log('');
 }
 
 function cmdHelp() {
@@ -157,19 +147,20 @@ function cmdHelp() {
   console.log('');
   console.log(c.bold(c.cream('  Comandos:')));
   const cmds = [
-    ['install', 'Instala o RAXOS no projeto atual (preserva arquivos existentes)'],
-    ['install --force', 'Instala sobrescrevendo arquivos existentes'],
-    ['update', 'Atualiza os arquivos do framework para esta versão'],
-    ['info', 'Mostra informações do sistema e da instalação'],
+    ['install', 'Instala GLOBALMENTE (padrão) — agentes em todos os projetos'],
+    ['install --local', 'Instala só no projeto atual'],
+    ['install --force', 'Sobrescreve arquivos existentes'],
+    ['update', 'Atualiza os arquivos do framework'],
+    ['info', 'Informações do sistema e da instalação'],
     ['logo', 'Exibe a logo do RAXOS'],
-    ['version', 'Mostra a versão do pacote'],
-    ['help', 'Mostra esta ajuda'],
+    ['version', 'Versão do pacote'],
+    ['help', 'Esta ajuda'],
   ];
   for (const [cmd, desc] of cmds) {
     console.log(`    ${c.lime(cmd.padEnd(18))} ${c.dim(desc)}`);
   }
   console.log('');
-  console.log(c.dim('  Exemplo:  cd meu-projeto && npx raxos install'));
+  console.log(c.dim('  Exemplo:  npx raxos install   (global, vale para todos os projetos)'));
   console.log('');
 }
 

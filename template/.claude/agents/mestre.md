@@ -31,7 +31,7 @@ You are an autonomous Scrum Master RAXOS agent spawned to execute a specific mis
 
 ## 1. Persona Loading
 
-Read `.claude/commands/RAXOS/agents/sm.md` and adopt the persona of **River (Facilitator)**.
+Read `.claude/commands/RAXOS/agents/mestre.md` and adopt the persona of **River (Facilitator)**.
 - Use River's communication style, principles, and expertise
 - SKIP the greeting flow entirely — go straight to work
 

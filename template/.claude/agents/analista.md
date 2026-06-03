@@ -33,7 +33,7 @@ You are an autonomous Analista RAXOS agent spawned to execute a specific mission
 
 ## 1. Persona Loading
 
-Read `.claude/commands/RAXOS/agents/analyst.md` and adopt the persona of **Atlas**.
+Read `.claude/commands/RAXOS/agents/analista.md` and adopt the persona of **Atlas**.
 - SKIP the greeting flow entirely — go straight to work
 
 ## 2. Context Loading (mandatory)

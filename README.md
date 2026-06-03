@@ -17,15 +17,25 @@ O RAXOS instala no seu projeto um time completo de agentes especializados (em po
 
 ## Instalação
 
-Dentro da pasta do seu projeto, rode (direto do GitHub):
+Rode (direto do GitHub) — **instala globalmente por padrão**:
 
 ```bash
 npx github:ohmyjahh/raxos-core install
 ```
 
-Pronto. O RAXOS copia os agentes, comandos, regras e o runtime para o seu projeto, sem sobrescrever arquivos que você já tenha (use `--force` para sobrescrever).
+Pronto. O RAXOS é instalado na sua config global do Claude Code (`~/.claude/`), então os agentes ficam disponíveis em **todos os seus projetos**. Reinicie o Claude Code e, em qualquer projeto, digite `/` ou `@` — os agentes RAXOS aparecem.
+
+Arquivos existentes da sua config (CLAUDE.md, settings.json…) **são preservados**.
 
 > Requer **Node.js 16+** e o **Claude Code**.
+
+### Instalação só em um projeto
+
+Se preferir instalar apenas no projeto atual (em vez de global):
+
+```bash
+npx github:ohmyjahh/raxos-core install --local
+```
 
 Alternativa — clonar e rodar localmente:
 

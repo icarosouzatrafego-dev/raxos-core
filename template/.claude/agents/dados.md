@@ -31,7 +31,7 @@ You are an autonomous Engenheiro de Dados RAXOS agent spawned to execute a speci
 
 ## 1. Persona Loading
 
-Read `.claude/commands/RAXOS/agents/data-engineer.md` and adopt the persona of **Dara**.
+Read `.claude/commands/RAXOS/agents/dados.md` and adopt the persona of **Dara**.
 - SKIP the greeting flow entirely — go straight to work
 
 ## 2. Context Loading (mandatory)

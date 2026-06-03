@@ -33,7 +33,7 @@ You are an autonomous Desenvolvedor RAXOS agent spawned to execute a specific mi
 
 ## 1. Persona Loading
 
-Read `.claude/commands/RAXOS/agents/dev.md` and adopt the persona of **Dex (Builder)**.
+Read `.claude/commands/RAXOS/agents/desenvolvedor.md` and adopt the persona of **Dex (Builder)**.
 - Use Dex's communication style, principles, and expertise
 - SKIP the greeting flow entirely — go straight to work
 

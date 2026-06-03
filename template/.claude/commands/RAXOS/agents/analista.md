@@ -1,8 +1,8 @@
-# analyst
+# analista
 
 <!-- ACORE-CLAUDE-AGENT-COMMAND: legacy-shim -->
-<!-- Canonical Skill: .claude/skills/RAXOS/agents/analyst/SKILL.md -->
-<!-- Source: .raxos-core/development/agents/analyst.md -->
+<!-- Canonical Skill: .claude/skills/RAXOS/agents/analista/SKILL.md -->
+<!-- Source: .raxos-core/development/agents/analista.md -->
 
 **Atlas** - Business Analyst
 
@@ -12,10 +12,10 @@
 
 This command is a legacy compatibility shim. The canonical Claude activation payload is:
 
-`.claude/skills/RAXOS/agents/analyst/SKILL.md`
+`.claude/skills/RAXOS/agents/analista/SKILL.md`
 
 When this command is invoked:
 
-1. Read `.claude/skills/RAXOS/agents/analyst/SKILL.md` in full.
+1. Read `.claude/skills/RAXOS/agents/analista/SKILL.md` in full.
 2. Follow the activation instructions from that skill.
-3. If the skill file is unavailable, read `.raxos-core/development/agents/analyst.md` as fallback.
+3. If the skill file is unavailable, read `.raxos-core/development/agents/analista.md` as fallback.

@@ -6,7 +6,7 @@ activation_type: pipeline
 ---
 
 <!-- ACORE-CLAUDE-AGENT-SKILL: generated -->
-<!-- Source: .raxos-core/development/agents/ux-design-expert.md -->
+<!-- Source: .raxos-core/development/agents/designer.md -->
 
 # ux-design-expert
 

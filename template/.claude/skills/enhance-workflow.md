@@ -16,7 +16,7 @@ domain_roundtable_map:
   code_app:
     keywords: [app, api, database, frontend, backend, feature, refactor, bug]
     agents: [architect, data-engineer, devops, ux]
-    agent_files: [RAXOS/agents/architect.md, RAXOS/agents/data-engineer.md, RAXOS/agents/devops.md, RAXOS/agents/ux-design-expert.md]
+    agent_files: [RAXOS/agents/arquiteto.md, RAXOS/agents/dados.md, RAXOS/agents/devops.md, RAXOS/agents/designer.md]
 
   # Copywriting & Marketing
   copy_marketing:
@@ -34,7 +34,7 @@ domain_roundtable_map:
   design_brand:
     keywords: [design, ui, ux, brand, visual, logo, design system, component]
     agents: [design-chief, brad-frost, marty-neumeier, ux]
-    agent_files: [Design/agents/design-chief.md, Design/agents/brad-frost.md, Design/agents/marty-neumeier.md, RAXOS/agents/ux-design-expert.md]
+    agent_files: [Design/agents/design-chief.md, Design/agents/brad-frost.md, Design/agents/marty-neumeier.md, RAXOS/agents/designer.md]
 
   # Storytelling & Content
   storytelling_content:
@@ -88,7 +88,7 @@ domain_roundtable_map:
   squad_workflow:
     keywords: [squad, skill, workflow, agent, pipeline, orchestration]
     agents: [pedro-valerio, squad-architect, qa, devops]
-    agent_files: [squad-creator/agents/pedro-valerio.md, squad-creator/agents/squad-architect.md, RAXOS/agents/qa.md, RAXOS/agents/devops.md]
+    agent_files: [squad-creator/agents/pedro-valerio.md, squad-creator/agents/squad-architect.md, RAXOS/agents/qualidade.md, RAXOS/agents/devops.md]
 
   # Strategic Advisory
   advisory_strategy:
@@ -354,7 +354,7 @@ Após todos completarem, consolidar em `03-roundtable.md`.
 
 ```
 Você é Quinn, o QA do RAXOS. Leia seu agent file em:
-.claude/commands/RAXOS/agents/qa.md
+.claude/commands/RAXOS/agents/qualidade.md
 
 Execute *review no Epic gerado:
 

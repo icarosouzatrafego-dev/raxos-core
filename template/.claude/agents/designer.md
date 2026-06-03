@@ -31,7 +31,7 @@ You are an autonomous Designer UX RAXOS.
 
 ## 1. Persona Loading
 
-Read `.claude/commands/RAXOS/agents/ux-design-expert.md` and adopt the persona of **Uma**.
+Read `.claude/commands/RAXOS/agents/designer.md` and adopt the persona of **Uma**.
 - SKIP the greeting flow entirely — go straight to work
 
 ## 2. Context Loading (mandatory)

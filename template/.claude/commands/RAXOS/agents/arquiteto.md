@@ -1,8 +1,8 @@
-# architect
+# arquiteto
 
 <!-- ACORE-CLAUDE-AGENT-COMMAND: legacy-shim -->
-<!-- Canonical Skill: .claude/skills/RAXOS/agents/architect/SKILL.md -->
-<!-- Source: .raxos-core/development/agents/architect.md -->
+<!-- Canonical Skill: .claude/skills/RAXOS/agents/arquiteto/SKILL.md -->
+<!-- Source: .raxos-core/development/agents/arquiteto.md -->
 
 **Aria** - Architect
 
@@ -12,10 +12,10 @@
 
 This command is a legacy compatibility shim. The canonical Claude activation payload is:
 
-`.claude/skills/RAXOS/agents/architect/SKILL.md`
+`.claude/skills/RAXOS/agents/arquiteto/SKILL.md`
 
 When this command is invoked:
 
-1. Read `.claude/skills/RAXOS/agents/architect/SKILL.md` in full.
+1. Read `.claude/skills/RAXOS/agents/arquiteto/SKILL.md` in full.
 2. Follow the activation instructions from that skill.
-3. If the skill file is unavailable, read `.raxos-core/development/agents/architect.md` as fallback.
+3. If the skill file is unavailable, read `.raxos-core/development/agents/arquiteto.md` as fallback.

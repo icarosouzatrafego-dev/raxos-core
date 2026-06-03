@@ -6,7 +6,7 @@ activation_type: pipeline
 ---
 
 <!-- ACORE-CLAUDE-AGENT-SKILL: generated -->
-<!-- Source: .raxos-core/development/agents/data-engineer.md -->
+<!-- Source: .raxos-core/development/agents/dados.md -->
 
 # data-engineer
 

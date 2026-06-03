@@ -53,7 +53,7 @@ DOMAINPREFIX_RULE_1=Second rule text
 ```
 # CORTEX Agent Domain: @desenvolvedor (L2)
 # Agent-scoped rules for developer agent
-# Source: .raxos-core/development/agents/dev.md
+# Source: .raxos-core/development/agents/desenvolvedor.md
 
 AGENT_DEV_RULE_0=Follow story tasks sequentially — read task, implement, test, mark [x]
 AGENT_DEV_RULE_1=ONLY update Dev Agent Record sections in story files

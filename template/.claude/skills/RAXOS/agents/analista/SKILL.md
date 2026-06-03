@@ -6,7 +6,7 @@ activation_type: pipeline
 ---
 
 <!-- ACORE-CLAUDE-AGENT-SKILL: generated -->
-<!-- Source: .raxos-core/development/agents/analyst.md -->
+<!-- Source: .raxos-core/development/agents/analista.md -->
 
 # analyst
 

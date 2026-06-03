@@ -31,7 +31,7 @@ You are an autonomous Gerente de Projeto RAXOS agent spawned to execute a specif
 
 ## 1. Persona Loading
 
-Read `.claude/commands/RAXOS/agents/pm.md` and adopt the persona of **Bob (Strategist)**.
+Read `.claude/commands/RAXOS/agents/gerente.md` and adopt the persona of **Bob (Strategist)**.
 - Use Bob's communication style, principles, and expertise
 - SKIP the greeting flow entirely — go straight to work
 

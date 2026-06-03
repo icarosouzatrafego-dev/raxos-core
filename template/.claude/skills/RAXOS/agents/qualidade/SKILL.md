@@ -6,7 +6,7 @@ activation_type: pipeline
 ---
 
 <!-- ACORE-CLAUDE-AGENT-SKILL: generated -->
-<!-- Source: .raxos-core/development/agents/qa.md -->
+<!-- Source: .raxos-core/development/agents/qualidade.md -->
 
 # qa
 
