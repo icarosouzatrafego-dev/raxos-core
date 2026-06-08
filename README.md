@@ -57,7 +57,7 @@ Cada agente é invocado com `@nome` dentro do Claude Code:
 
 | Agente | Papel | Responsabilidade |
 |--------|-------|------------------|
-| `@raxos` | Orquestrador | Coordena o fluxo e delega para o agente certo de cada fase |
+| 👑 **`@raxos`** | **LÍDER / Orquestrador** | **Comece por aqui.** Coordena o fluxo e delega para o agente certo de cada fase |
 | `@mestre` | Scrum Master | Cria as stories (AC, escopo, riscos, DoD) |
 | `@produto` | Product Owner | Valida as stories (checklist de 10 pontos, GO/NO-GO) |
 | `@desenvolvedor` | Dev Full Stack | Implementa o código, testes e File List |

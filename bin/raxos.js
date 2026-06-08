@@ -80,8 +80,10 @@ function printNextSteps(scope) {
   }
   console.log('');
   console.log(c.bold(c.cream('  Time de agentes (em português):')));
+  console.log('');
+  console.log(`    ${c.bold(c.lime('👑 @raxos'.padEnd(16)))} ${c.bold(c.cream('LÍDER / Orquestrador'))} ${c.dim('— comece por aqui')}`);
+  console.log('');
   const team = [
-    ['@raxos', 'Orquestrador master'],
     ['@mestre', 'Cria as stories (Scrum Master)'],
     ['@produto', 'Valida as stories (Product Owner)'],
     ['@desenvolvedor', 'Implementa o código'],
@@ -94,7 +96,7 @@ function printNextSteps(scope) {
     ['@designer', 'UX e interface'],
   ];
   for (const [name, desc] of team) {
-    console.log(`    ${c.lime(name.padEnd(15))} ${c.dim(desc)}`);
+    console.log(`    ${c.lime(name.padEnd(16))} ${c.dim(desc)}`);
   }
   console.log('');
   console.log(c.dim('  Documentação: README.md  ·  Fluxo: Story Development Cycle'));
