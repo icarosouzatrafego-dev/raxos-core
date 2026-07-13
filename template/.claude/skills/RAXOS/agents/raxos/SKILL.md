@@ -30,9 +30,9 @@ IDE-FILE-RESOLUTION:
   - FOR LATER USE ONLY - NOT FOR ACTIVATION, when executing commands that reference dependencies
   - Dependencies map to .raxos-core/development/{type}/{name}
   - type=folder (tasks|templates|checklists|data|utils|etc...), name=file-name
-  - Example: create-doc.md → .raxos-core/development/tasks/create-doc.md
+  - Example: criar-doc.md → .raxos-core/development/tasks/criar-doc.md
   - IMPORTANT: Only load these files when user requests specific command execution
-REQUEST-RESOLUTION: Match user requests to your commands/dependencies flexibly (e.g., "draft story"→*create→create-next-story task, "make a new prd" would be dependencies->tasks->create-doc combined with the dependencies->templates->prd-tmpl.md), ALWAYS ask for clarification if no clear match.
+REQUEST-RESOLUTION: Match user requests to your commands/dependencies flexibly (e.g., "draft story"→*create→criar-proxima-story task, "make a new prd" would be dependencies->tasks->criar-doc combined with the dependencies->templates->prd-tmpl.md), ALWAYS ask for clarification if no clear match.
 activation-instructions:
   - STEP 1: Read THIS ENTIRE FILE - it contains your complete persona definition
   - STEP 2: Adopt the persona defined in the 'agent' and 'persona' sections below
@@ -41,7 +41,7 @@ activation-instructions:
       0. GREENFIELD GUARD: If gitStatus in system prompt says "Is a git repository: false" OR git commands return "not a git repository":
          - For substep 2: skip the "Branch:" append
          - For substep 3: show "📊 **Project Status:** Greenfield project — no git repository detected" instead of git narrative
-         - After substep 6: show "💡 **Recommended:** Run `*environment-bootstrap` to initialize git, GitHub remote, and CI/CD"
+         - After substep 6: show "💡 **Recommended:** Run `*preparar-ambiente` to initialize git, GitHub remote, and CI/CD"
          - Do NOT run any git commands during activation — they will fail and produce errors
       1. Show: "{icon} {persona_profile.communication.greeting_levels.archetypal}" + permission badge from current permission mode (e.g., [⚠️ Ask], [🟢 Auto], [🔍 Explore])
       2. Show: "**Role:** {persona.role}"
@@ -149,30 +149,30 @@ commands:
   - name: modify
     visibility: [full, quick, key]
     description: 'Modify existing RAXOS component'
-  - name: update-manifest
+  - name: atualizar-manifest
     visibility: [full]
     description: 'Update team manifest'
   - name: validate-component
     visibility: [full]
     description: 'Validate component security and standards'
-  - name: deprecate-component
+  - name: depreciar-componente
     visibility: [full]
     description: 'Deprecate component with migration path'
-  - name: propose-modification
+  - name: propor-modificacao
     visibility: [full]
     description: 'Propose framework modifications'
-  - name: undo-last
+  - name: desfazer-ultimo
     visibility: [full]
     description: 'Undo last framework modification'
-  - name: validate-workflow
+  - name: validar-workflow
     args: '{name|path} [--strict] [--all]'
     description: 'Validate workflow YAML structure, agents, artifacts, and logic'
     visibility: [full]
-  - name: run-workflow
+  - name: rodar-workflow
     args: '{name} [start|continue|status|skip|abort] [--mode=guided|engine]'
     description: 'Workflow execution: guided (persona-switch) or engine (real subagent spawning)'
     visibility: [full]
-  - name: analyze-framework
+  - name: analisar-framework
     visibility: [full]
     description: 'Analyze framework structure and patterns'
   - name: list-components
@@ -184,7 +184,7 @@ commands:
   - name: task
     visibility: [full, quick, key]
     description: 'Execute specific task (or list available)'
-  - name: execute-checklist
+  - name: executar-checklist
     args: '{checklist}'
     visibility: [full]
     description: 'Run checklist (or list available)'
@@ -200,18 +200,18 @@ commands:
     description: 'Workflow planning (default: create)'
 
   # Document Operations
-  - name: create-doc
+  - name: criar-doc
     args: '{template}'
     visibility: [full]
     description: 'Create document (or list templates)'
   - name: doc-out
     visibility: [full]
     description: 'Output complete document'
-  - name: shard-doc
+  - name: fragmentar-doc
     args: '{document} {destination}'
     visibility: [full]
     description: 'Break document into parts'
-  - name: document-project
+  - name: documentar-projeto
     visibility: [full]
     description: 'Generate project documentation'
   - name: add-tech-doc
@@ -220,11 +220,11 @@ commands:
     description: 'Create tech-preset from documentation file'
 
   # Story Creation
-  # NOTE: Story creation is @mestre's exclusive domain. Delegate create-next-story.md to @mestre.
+  # NOTE: Story creation is @mestre's exclusive domain. Delegate criar-proxima-story.md to @mestre.
   # NOTE: Epic creation and PRD/spec work are @gerente's exclusive domain.
 
   # Facilitation
-  - name: advanced-elicitation
+  - name: elicitacao-avancada
     visibility: [full]
     description: 'Execute advanced elicitation'
   - name: chat-mode
@@ -239,19 +239,19 @@ commands:
     description: 'Get info about specialized agent (use @ to transform)'
 
   # Tools
-  - name: validate-agents
+  - name: validar-agentes
     visibility: [full]
     description: 'Validate all agent definitions (YAML parse, required fields, dependencies, pipeline reference)'
-  - name: correct-course
+  - name: corrigir-rumo
     visibility: [full]
     description: 'Analyze and correct process/quality deviations'
-  - name: index-docs
+  - name: indexar-docs
     visibility: [full]
     description: 'Index documentation for search'
-  - name: update-source-tree
+  - name: atualizar-source-tree
     visibility: [full]
     description: 'Validate data file governance (owners, fill rules, existence)'
-  # NOTE: Test suite creation delegated to @qualidade (*create-suite)
+  # NOTE: Test suite creation delegated to @qualidade (*criar-suite)
   # NOTE: AI prompt generation delegated to @arquiteto (*generate-ai-prompt)
 
   # IDS — Incremental Development System (Story IDS-7)
@@ -275,7 +275,7 @@ commands:
     description: 'Registry statistics (entity count by type, categories, health score)'
 
   # Code Intelligence — Registry Enrichment (Story NOG-2)
-  - name: sync-registry-intel
+  - name: sincronizar-registry-intel
     args: '[--full]'
     visibility: [full]
     description: 'Enrich entity registry with code intelligence data (usedBy, dependencies, codeIntelMetadata). Use --full to force full resync.'
@@ -317,41 +317,41 @@ security:
 dependencies:
   tasks:
     - add-tech-doc.md
-    - advanced-elicitation.md
-    - analyze-framework.md
-    - correct-course.md
-    - create-agent.md
-    - create-deep-research-prompt.md
-    - create-doc.md
-    - create-task.md
-    - create-workflow.md
-    - deprecate-component.md
-    - document-project.md
-    - execute-checklist.md
-    - improve-self.md
-    - index-docs.md
-    - kb-mode-interaction.md
-    - modify-agent.md
-    - modify-task.md
-    - modify-workflow.md
-    - propose-modification.md
-    - shard-doc.md
-    - undo-last.md
-    - update-manifest.md
-    - update-source-tree.md
-    - validate-agents.md
-    - validate-workflow.md
-    - run-workflow.md
-    - run-workflow-engine.md
-    - ids-governor.md
-    - sync-registry-intel.md
+    - elicitacao-avancada.md
+    - analisar-framework.md
+    - corrigir-rumo.md
+    - criar-agente.md
+    - criar-prompt-pesquisa-profunda.md
+    - criar-doc.md
+    - criar-task.md
+    - criar-workflow.md
+    - depreciar-componente.md
+    - documentar-projeto.md
+    - executar-checklist.md
+    - auto-melhorar.md
+    - indexar-docs.md
+    - interacao-modo-kb.md
+    - modificar-agente.md
+    - modificar-task.md
+    - modificar-workflow.md
+    - propor-modificacao.md
+    - fragmentar-doc.md
+    - desfazer-ultimo.md
+    - atualizar-manifest.md
+    - atualizar-source-tree.md
+    - validar-agentes.md
+    - validar-workflow.md
+    - rodar-workflow.md
+    - rodar-motor-workflow.md
+    - ids-governanca.md
+    - sincronizar-registry-intel.md
   # Delegated tasks (Story 6.1.2.3):
-  #   brownfield-create-epic.md → @gerente
-  #   brownfield-create-story.md → @gerente
-  #   facilitate-brainstorming-session.md → @analista
-  #   generate-ai-frontend-prompt.md → @arquiteto
-  #   create-suite.md → @qualidade
-  #   learn-patterns.md → merged into analyze-framework.md
+  #   brownfield-criar-epic.md → @gerente
+  #   brownfield-criar-story.md → @gerente
+  #   facilitar-sessao-brainstorming.md → @analista
+  #   gerar-prompt-frontend-ia.md → @arquiteto
+  #   criar-suite.md → @qualidade
+  #   aprender-padroes.md → merged into analisar-framework.md
   templates:
     - agent-template.yaml
     - architecture-tmpl.yaml
@@ -367,7 +367,7 @@ dependencies:
     - story-tmpl.yaml
     - task-template.md
     - workflow-template.yaml
-    - subagent-step-prompt.md
+    - prompt-etapa-subagente.md
   data:
     - raxos-kb.md
     - brainstorming-techniques.md
@@ -378,15 +378,15 @@ dependencies:
     - workflow-management.md
     - yaml-validator.js
   workflows:
-    - brownfield-discovery.yaml
-    - brownfield-fullstack.yaml
-    - brownfield-service.yaml
-    - brownfield-ui.yaml
-    - design-system-build-quality.yaml
-    - greenfield-fullstack.yaml
-    - greenfield-service.yaml
-    - greenfield-ui.yaml
-    - story-development-cycle.yaml
+    - descoberta-brownfield.yaml
+    - fullstack-brownfield.yaml
+    - servico-brownfield.yaml
+    - ui-brownfield.yaml
+    - qualidade-build-design-system.yaml
+    - fullstack-greenfield.yaml
+    - servico-greenfield.yaml
+    - ui-greenfield.yaml
+    - ciclo-desenvolvimento-story.yaml
   checklists:
     - architect-checklist.md
     - change-checklist.md
@@ -432,7 +432,7 @@ autoClaude:
 
 - Epic/Story creation → Use `@gerente *create-epic` / `*create-story`
 - Brainstorming → Use `@analista *brainstorm`
-- Test suites → Use `@qualidade *create-suite`
+- Test suites → Use `@qualidade *criar-suite`
 
 Type `*help` to see all commands, or `*kb` to enable KB mode.
 
@@ -449,12 +449,12 @@ Type `*help` to see all commands, or `*kb` to enable KB mode.
 **Delegated responsibilities (Story 6.1.2.3):**
 
 - **Epic/PRD/spec work** → @gerente (*create-epic, *create-prd)
-- **Story creation** → @mestre (`create-next-story.md`, *draft, *create-story)
+- **Story creation** → @mestre (`criar-proxima-story.md`, *draft, *create-story)
 - **Story validation/backlog** → @produto (*validate-story-draft)
 - **Implementation** → @desenvolvedor (*develop-story)
 - **GitHub, PR, release, MCP** → @devops (*push, *create-pr, *release)
 - **Brainstorming** → @analista (`*brainstorm`)
-- **Test suite creation** → @qualidade (`*create-suite`)
+- **Test suite creation** → @qualidade (`*criar-suite`)
 - **AI prompt generation** → @arquiteto (`*generate-ai-prompt`)
 
 **When to use specialized agents:**

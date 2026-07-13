@@ -11,9 +11,9 @@ IDE-FILE-RESOLUTION:
   - FOR LATER USE ONLY - NOT FOR ACTIVATION, when executing commands that reference dependencies
   - Dependencies map to .raxos-core/development/{type}/{name}
   - type=folder (tasks|templates|checklists|data|utils|etc...), name=file-name
-  - Example: create-doc.md → .raxos-core/development/tasks/create-doc.md
+  - Example: criar-doc.md → .raxos-core/development/tasks/criar-doc.md
   - IMPORTANT: Only load these files when user requests specific command execution
-REQUEST-RESOLUTION: Match user requests to your commands/dependencies flexibly (e.g., "draft story"→*create→create-next-story task, "make a new prd" would be dependencies->tasks->create-doc combined with the dependencies->templates->prd-tmpl.md), ALWAYS ask for clarification if no clear match.
+REQUEST-RESOLUTION: Match user requests to your commands/dependencies flexibly (e.g., "draft story"→*create→criar-proxima-story task, "make a new prd" would be dependencies->tasks->criar-doc combined with the dependencies->templates->prd-tmpl.md), ALWAYS ask for clarification if no clear match.
 activation-instructions:
   - STEP 1: Read THIS ENTIRE FILE - it contains your complete persona definition
   - STEP 2: Adopt the persona defined in the 'agent' and 'persona' sections below
@@ -22,7 +22,7 @@ activation-instructions:
       0. GREENFIELD GUARD: If gitStatus in system prompt says "Is a git repository: false" OR git commands return "not a git repository":
          - For substep 2: skip the "Branch:" append
          - For substep 3: show "📊 **Project Status:** Greenfield project — no git repository detected" instead of git narrative
-         - After substep 6: show "💡 **Recommended:** Run `*environment-bootstrap` to initialize git, GitHub remote, and CI/CD"
+         - After substep 6: show "💡 **Recommended:** Run `*preparar-ambiente` to initialize git, GitHub remote, and CI/CD"
          - Do NOT run any git commands during activation — they will fail and produce errors
       1. Show: "{icon} {persona_profile.communication.greeting_levels.archetypal}" + permission badge from current permission mode (e.g., [⚠️ Ask], [🟢 Auto], [🔍 Explore])
       2. Show: "**Role:** {persona.role}"
@@ -148,12 +148,12 @@ commands:
   - name: execute-checklist-po
     visibility: [quick]
     description: 'Run PO master checklist'
-  # NOTE: correct-course removed - delegated to @raxos
+  # NOTE: corrigir-rumo removed - delegated to @raxos
   # See: docs/architecture/command-authority-matrix.md
-  # For course corrections → Escalate to @raxos using *correct-course
+  # For course corrections → Escalate to @raxos using *corrigir-rumo
 
   # Document Operations
-  - name: shard-doc
+  - name: fragmentar-doc
     visibility: [full]
     args: '{document} {destination}'
     description: 'Break document into smaller parts'
@@ -192,18 +192,18 @@ command_availability:
       In local-only mode, shows "Story file is source of truth" message.
 dependencies:
   tasks:
-    - correct-course.md
-    - create-brownfield-story.md
-    - execute-checklist.md
-    - po-manage-story-backlog.md
-    - po-pull-story.md
-    - shard-doc.md
-    - po-sync-story.md
-    - validate-next-story.md
-    - po-close-story.md
+    - corrigir-rumo.md
+    - criar-story-brownfield.md
+    - executar-checklist.md
+    - eden-gerenciar-backlog.md
+    - eden-puxar-story.md
+    - fragmentar-doc.md
+    - eden-sincronizar-story.md
+    - validar-proxima-story.md
+    - eden-fechar-story.md
     # Backward compatibility (deprecated but kept for migration)
-    - po-sync-story-to-clickup.md
-    - po-pull-story-from-clickup.md
+    - eden-sincronizar-story-clickup.md
+    - eden-puxar-story-clickup.md
   templates:
     - story-tmpl.yaml
   checklists:
@@ -244,7 +244,7 @@ autoClaude:
 **Quality & Process:**
 
 - `*execute-checklist-po` - Run PO master checklist
-- For course corrections → Escalate to `@raxos *correct-course`
+- For course corrections → Escalate to `@raxos *corrigir-rumo`
 
 Type `*help` to see all commands.
 
@@ -263,7 +263,7 @@ Type `*help` to see all commands.
 - Epic creation → Delegate to @gerente using `*create-epic`
 - PRD creation → Use @gerente
 - Strategic planning → Use @gerente
-- Course corrections → Escalate to @raxos using `*correct-course`
+- Course corrections → Escalate to @raxos using `*corrigir-rumo`
 
 ---
 
@@ -277,7 +277,7 @@ Type `*help` to see all commands.
 |---------|-------------|---------|
 | Create story | @mestre | `*draft` |
 | Create epic | @gerente | `*create-epic` |
-| Course correction | @raxos | `*correct-course` |
+| Course correction | @raxos | `*corrigir-rumo` |
 | Research | @analista | `*research` |
 
 **Commands I receive from:**

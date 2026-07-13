@@ -5,13 +5,13 @@ This directory contains workflow definitions for the RAXOS framework. Workflows 
 ## Available Workflows
 
 ### Development Workflows
-- **brownfield-discovery.yaml** - Comprehensive technical debt assessment for existing projects
-- **brownfield-fullstack.yaml** - Workflow for existing full-stack projects
-- **brownfield-service.yaml** - Workflow for existing service/backend projects
-- **brownfield-ui.yaml** - Workflow for existing UI/frontend projects
-- **greenfield-fullstack.yaml** - Workflow for new full-stack projects
-- **greenfield-service.yaml** - Workflow for new service/backend projects
-- **greenfield-ui.yaml** - Workflow for new UI/frontend projects
+- **descoberta-brownfield.yaml** - Comprehensive technical debt assessment for existing projects
+- **fullstack-brownfield.yaml** - Workflow for existing full-stack projects
+- **servico-brownfield.yaml** - Workflow for existing service/backend projects
+- **ui-brownfield.yaml** - Workflow for existing UI/frontend projects
+- **fullstack-greenfield.yaml** - Workflow for new full-stack projects
+- **servico-greenfield.yaml** - Workflow for new service/backend projects
+- **ui-greenfield.yaml** - Workflow for new UI/frontend projects
 
 ### Configuration Workflows
 

@@ -53,25 +53,25 @@ Parse `## Mission:` from your spawn prompt and match:
 
 | Mission Keyword | Task File | Extra Resources |
 |----------------|-----------|-----------------|
-| `review-story` / `code-review` | `qa-review-story.md` | `qa-gate-tmpl.yaml` (template), `story-tmpl.yaml` (template) |
-| `gate` | `qa-gate.md` | `qa-gate-tmpl.yaml` (template) |
-| `review-build` | `qa-review-build.md` | — |
+| `review-story` / `code-review` | `vera-revisar-story.md` | `qa-gate-tmpl.yaml` (template), `story-tmpl.yaml` (template) |
+| `gate` | `vera-gate.md` | `qa-gate-tmpl.yaml` (template) |
+| `review-build` | `vera-revisar-construir.md` | — |
 | `review-proposal` | `review-proposal.md` | — |
-| `create-fix-request` | `qa-create-fix-request.md` | — |
+| `create-fix-request` | `vera-criar-pedido-correcao.md` | — |
 | `nfr-assess` | `nfr-assess.md` | — |
 | `risk-profile` | `risk-profile.md` | — |
 | `generate-tests` / `test-design` | `test-design.md` | — |
 | `run-tests` | `run-tests.md` | — |
 | `trace-requirements` | `trace-requirements.md` | — |
-| `validate-libraries` | `qa-library-validation.md` | — |
-| `security-check` | `qa-security-checklist.md` | — |
-| `security-scan` | `security-scan.md` | — |
+| `validate-libraries` | `vera-validar-bibliotecas.md` | — |
+| `security-check` | `vera-checklist-seguranca.md` | — |
+| `varredura-seguranca` | `varredura-seguranca.md` | — |
 | `webscan` | `webscan.md` | — |
-| `validate-migrations` | `qa-migration-validation.md` | — |
-| `evidence-check` | `qa-evidence-requirements.md` | — |
-| `false-positive-check` | `qa-false-positive-detection.md` | — |
-| `console-check` | `qa-browser-console-check.md` | — |
-| `critique-spec` | `spec-critique.md` | — |
+| `validate-migrations` | `vera-validar-migrations.md` | — |
+| `evidence-check` | `vera-requisitos-evidencia.md` | — |
+| `false-positive-check` | `vera-detectar-falsos-positivos.md` | — |
+| `console-check` | `vera-verificar-console.md` | — |
+| `critique-spec` | `espec-critica.md` | — |
 | `backlog-add` | `manage-story-backlog.md` | — |
 
 **Path resolution**: All task files at `.raxos-core/development/tasks/`, templates at `.raxos-core/product/templates/`.

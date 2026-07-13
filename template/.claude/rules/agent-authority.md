@@ -73,7 +73,7 @@ Before execution, @raxos MUST check whether an exclusive agent owns the request.
 
 | Direct Execution | Delegate By Default | Blocked |
 |------------------|---------------------|---------|
-| Framework governance and constitutional enforcement | Story creation → @mestre (`create-next-story.md`, `*draft`, `*create-story`) | `git push` / `gh pr create` / `gh pr merge` → @devops only |
+| Framework governance and constitutional enforcement | Story creation → @mestre (`criar-proxima-story.md`, `*draft`, `*create-story`) | `git push` / `gh pr create` / `gh pr merge` → @devops only |
 | Agent/task/workflow framework modifications | Epic/PRD/spec work → @gerente | MCP add/remove/configure → @devops only |
 | Cross-agent orchestration and meta-operations | Story validation/backlog → @produto | Direct execution of exclusive specialized tasks without `--force-execute` |
 | Workflow-engine execution or explicit `--force-execute` framework debugging | Implementation → @desenvolvedor; QA/review → @qualidade; architecture → @arquiteto; database → @dados; research → @analista | — |
@@ -92,7 +92,7 @@ ANY agent → @devops *push
 
 ### Story Flow
 ```
-@mestre *draft → @produto *validate → @desenvolvedor *develop → @qualidade *qa-gate → @devops *push
+@mestre *draft → @produto *validate → @desenvolvedor *develop → @qualidade *vera-gate → @devops *push
 ```
 
 ### Epic Flow

@@ -9,7 +9,7 @@ template:
 
 workflow:
   mode: interactive
-  elicitation: advanced-elicitation
+  elicitation: elicitacao-avancada
 
 agent_config:
   editable_sections:

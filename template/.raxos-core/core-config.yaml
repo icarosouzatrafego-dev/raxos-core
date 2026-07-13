@@ -58,7 +58,7 @@ scriptsLocation:
   legacy: .raxos-core/scripts
 dataLocation: .raxos-core/data
 elicitationLocation: .raxos-core/elicitation
-squadsTemplateLocation: templates/squad
+squadsTemplateLocation: templates/squad-base
 mindsLocation: outputs/minds
 ide:
   selected:
@@ -177,7 +177,7 @@ projectStatus:
     recentWork: true
     currentEpic: true
     currentStory: true
-  statusFile: .raxos/project-status.yaml
+  statusFile: .raxos/status-projeto.yaml
   maxModifiedFiles: 5
   maxRecentCommits: 2
 cortex:
@@ -249,7 +249,7 @@ coderabbit_integration:
       wsl bash -c 'cd ${PROJECT_ROOT} && ~/.local/bin/coderabbit --prompt-only -t committed --base main'
   report_location: docs/qa/coderabbit-reports/
 squads:
-  templateLocation: templates/squad
+  templateLocation: templates/squad-base
   autoLoad: false
 pvMindContext:
   enabled: true

@@ -478,7 +478,7 @@ func (h *Handler) PlaceOrder(w http.ResponseWriter, r *http.Request) {
 
 ### Recommended Workflow
 
-1. `@arquiteto *create-doc architecture` com referencia ao preset `go`
+1. `@arquiteto *criar-doc architecture` com referencia ao preset `go`
 2. `@desenvolvedor` implementa features por pacote (`domain/app/infra/http`)
 3. `@qualidade` valida regras de dominio e testes de integracao
 

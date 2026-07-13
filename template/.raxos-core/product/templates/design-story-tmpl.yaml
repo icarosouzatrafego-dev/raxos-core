@@ -16,7 +16,7 @@ template:
 
 workflow:
   mode: interactive
-  elicitation: advanced-elicitation
+  elicitation: elicitacao-avancada
   story_type: design
 
 agent_config:

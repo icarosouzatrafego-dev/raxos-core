@@ -1,0 +1,18 @@
+bundle:
+  name: Team Fullstack
+  icon: 🚀
+  description: Team capable of full stack, front end only, or service development.
+agents:
+  - raxos-orchestrator
+  - analyst
+  - pm
+  - ux-expert
+  - architect
+  - po
+workflows:
+  - fullstack-brownfield.yaml
+  - servico-brownfield.yaml
+  - ui-brownfield.yaml
+  - fullstack-greenfield.yaml
+  - servico-greenfield.yaml
+  - ui-greenfield.yaml

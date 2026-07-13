@@ -23,13 +23,13 @@ workflows:
       - devops     # Deployment
     key_commands:
       - validate-story-draft
-      - validate-next-story
+      - validar-proxima-story
       - develop
       - develop-yolo
       - develop-interactive
       - develop-preflight
       - review-qa
-      - apply-qa-fixes
+      - aplicar-correcoes-qa
       - pre-push-quality-gate
       - github-pr-automation
     trigger_threshold: 2
@@ -75,7 +75,7 @@ workflows:
         confidence: 0.80
         greeting_message: "QA review complete!"
         next_steps:
-          - command: apply-qa-fixes
+          - command: aplicar-correcoes-qa
             args_template: ""
             description: "Apply QA feedback and fixes"
             priority: 1
@@ -93,10 +93,10 @@ workflows:
       - architect  # Technical review
     key_commands:
       - create-epic
-      - brownfield-create-epic
+      - brownfield-criar-epic
       - create-story
-      - brownfield-create-story
-      - create-next-story
+      - brownfield-criar-story
+      - criar-proxima-story
       - validate-story-draft
       - analyze-impact
     trigger_threshold: 2
@@ -126,7 +126,7 @@ workflows:
             args_template: "${story_path}"
             description: "Validate story structure"
             priority: 1
-          - command: create-next-story
+          - command: criar-proxima-story
             args_template: "${epic_path}"
             description: "Create additional stories"
             priority: 2
@@ -210,12 +210,12 @@ workflows:
       - dev        # Implementation planning
     key_commands:
       - analyze-impact
-      - analyze-framework
-      - create-doc
-      - shard-doc
+      - analisar-framework
+      - criar-doc
+      - fragmentar-doc
       - review-proposal
       - review-story
-      - architect-analyze-impact
+      - nora-analisar-impacto
     trigger_threshold: 2
     typical_duration: "1-3 days"
     success_indicators:
@@ -227,7 +227,7 @@ workflows:
         trigger: "analyze-impact completed"
         confidence: 0.85
         next_steps:
-          - command: create-doc
+          - command: criar-doc
             args_template: "adr ${feature_name}"
             description: "Create Architecture Decision Record"
             priority: 1
@@ -236,14 +236,14 @@ workflows:
             description: "Review architectural proposal"
             priority: 2
       documented:
-        trigger: "create-doc completed"
+        trigger: "criar-doc completed"
         confidence: 0.90
         next_steps:
           - command: review-story
             args_template: "${story_path}"
             description: "Review story for architectural alignment"
             priority: 1
-          - command: shard-doc
+          - command: fragmentar-doc
             args_template: "${doc_path}"
             description: "Split large documentation into sections"
             priority: 2
@@ -323,14 +323,14 @@ workflows:
       - dev            # Migration implementation
       - qa             # Testing
     key_commands:
-      - db-domain-modeling
-      - db-schema-audit
-      - db-dry-run
-      - db-apply-migration
-      - db-rollback
-      - db-smoke-test
-      - db-rls-audit
-      - db-verify-order
+      - juno-modelagem-dominio
+      - juno-auditar-schema
+      - juno-dry-run
+      - juno-aplicar-migration
+      - juno-rollback
+      - juno-smoke-test
+      - juno-auditar-rls
+      - juno-verificar-ordem
     trigger_threshold: 2
     typical_duration: "1-3 days"
     success_indicators:
@@ -339,34 +339,34 @@ workflows:
       - "RLS policies validated"
     transitions:
       designed:
-        trigger: "db-domain-modeling completed"
+        trigger: "juno-modelagem-dominio completed"
         confidence: 0.90
         next_steps:
-          - command: db-schema-audit
+          - command: juno-auditar-schema
             args_template: ""
             description: "Audit schema for best practices"
             priority: 1
-          - command: db-dry-run
+          - command: juno-dry-run
             args_template: ""
             description: "Test migration in dry-run mode"
             priority: 2
       migrated:
-        trigger: "db-apply-migration completed"
+        trigger: "juno-aplicar-migration completed"
         confidence: 0.85
         next_steps:
-          - command: db-smoke-test
+          - command: juno-smoke-test
             args_template: ""
             description: "Run smoke tests on migrated schema"
             priority: 1
-          - command: db-rls-audit
+          - command: juno-auditar-rls
             args_template: ""
             description: "Audit Row Level Security policies"
             priority: 2
       validated:
-        trigger: "db-smoke-test completed"
+        trigger: "juno-smoke-test completed"
         confidence: 0.80
         next_steps:
-          - command: db-verify-order
+          - command: juno-verificar-ordem
             args_template: ""
             description: "Verify migration order consistency"
             priority: 1
@@ -385,7 +385,7 @@ workflows:
       - improve-code-quality
       - suggest-refactoring
       - optimize-performance
-      - security-scan
+      - varredura-seguranca
       - generate-tests
       - nfr-assess
     trigger_threshold: 2
@@ -403,7 +403,7 @@ workflows:
             args_template: "${file_path}"
             description: "Get refactoring suggestions"
             priority: 1
-          - command: security-scan
+          - command: varredura-seguranca
             args_template: ""
             description: "Run security scan"
             priority: 2
@@ -440,12 +440,12 @@ workflows:
       - architect  # Documentation creation
       - po         # Review
     key_commands:
-      - document-project
-      - sync-documentation
-      - create-doc
-      - shard-doc
-      - index-docs
-      - generate-documentation
+      - documentar-projeto
+      - sincronizar-documentacao
+      - criar-doc
+      - fragmentar-doc
+      - indexar-docs
+      - gerar-documentacao
     trigger_threshold: 2
     typical_duration: "0.5-2 days"
     success_indicators:
@@ -454,14 +454,14 @@ workflows:
       - "Documentation indexed"
     transitions:
       drafted:
-        trigger: "create-doc completed"
+        trigger: "criar-doc completed"
         confidence: 0.85
         next_steps:
-          - command: shard-doc
+          - command: fragmentar-doc
             args_template: "${doc_path}"
             description: "Split large documentation"
             priority: 1
-          - command: index-docs
+          - command: indexar-docs
             args_template: ""
             description: "Index documentation for search"
             priority: 2
@@ -469,23 +469,23 @@ workflows:
         trigger: "review-doc completed"
         confidence: 0.90
         next_steps:
-          - command: sync-documentation
+          - command: sincronizar-documentacao
             args_template: ""
             description: "Synchronize documentation"
             priority: 1
-          - command: generate-documentation
+          - command: gerar-documentacao
             args_template: ""
             description: "Generate API documentation"
             priority: 2
       published:
-        trigger: "sync-documentation completed"
+        trigger: "sincronizar-documentacao completed"
         confidence: 0.80
         next_steps:
-          - command: index-docs
+          - command: indexar-docs
             args_template: ""
             description: "Re-index documentation"
             priority: 1
-          - command: document-project
+          - command: documentar-projeto
             args_template: ""
             description: "Update project overview"
             priority: 2
@@ -498,11 +498,11 @@ workflows:
       - dev               # Implementation
       - qa                # Validation
     key_commands:
-      - ux-create-wireframe
-      - ux-user-research
-      - ux-ds-scan-artifact
-      - build-component
-      - audit-codebase
+      - lyra-criar-wireframe
+      - lyra-pesquisa-usuarios
+      - lyra-escanear-artefato-ds
+      - construir-componente
+      - auditar-codebase
     trigger_threshold: 2
     typical_duration: "1-3 days"
     success_indicators:
@@ -511,34 +511,34 @@ workflows:
       - "UX validated"
     transitions:
       designed:
-        trigger: "ux-create-wireframe completed"
+        trigger: "lyra-criar-wireframe completed"
         confidence: 0.90
         next_steps:
-          - command: ux-user-research
+          - command: lyra-pesquisa-usuarios
             args_template: ""
             description: "Validate design with user research"
             priority: 1
-          - command: ux-ds-scan-artifact
+          - command: lyra-escanear-artefato-ds
             args_template: "${wireframe_path}"
             description: "Scan for design system compliance"
             priority: 2
       implemented:
-        trigger: "build-component completed"
+        trigger: "construir-componente completed"
         confidence: 0.85
         next_steps:
-          - command: audit-codebase
+          - command: auditar-codebase
             args_template: ""
             description: "Audit component implementation"
             priority: 1
-          - command: ux-ds-scan-artifact
+          - command: lyra-escanear-artefato-ds
             args_template: "${component_path}"
             description: "Validate design system compliance"
             priority: 2
       validated:
-        trigger: "ux-user-research completed"
+        trigger: "lyra-pesquisa-usuarios completed"
         confidence: 0.80
         next_steps:
-          - command: build-component
+          - command: construir-componente
             args_template: ""
             description: "Implement validated designs"
             priority: 1
@@ -555,10 +555,10 @@ workflows:
       - architect  # Analysis
       - po         # Documentation
     key_commands:
-      - analyst-facilitate-brainstorming
-      - advanced-elicitation
-      - create-deep-research-prompt
-      - kb-mode-interaction
+      - finn-facilitar-brainstorming
+      - elicitacao-avancada
+      - criar-prompt-pesquisa-profunda
+      - interacao-modo-kb
     trigger_threshold: 2
     typical_duration: "0.5-1 day"
     success_indicators:
@@ -567,31 +567,31 @@ workflows:
       - "Action items created"
     transitions:
       researched:
-        trigger: "create-deep-research-prompt completed"
+        trigger: "criar-prompt-pesquisa-profunda completed"
         confidence: 0.85
         next_steps:
-          - command: analyst-facilitate-brainstorming
+          - command: finn-facilitar-brainstorming
             args_template: "${topic}"
             description: "Facilitate brainstorming session"
             priority: 1
-          - command: kb-mode-interaction
+          - command: interacao-modo-kb
             args_template: ""
             description: "Interact with knowledge base"
             priority: 2
       analyzed:
-        trigger: "analyst-facilitate-brainstorming completed"
+        trigger: "finn-facilitar-brainstorming completed"
         confidence: 0.90
         next_steps:
-          - command: create-doc
+          - command: criar-doc
             args_template: "research-findings"
             description: "Document research findings"
             priority: 1
-          - command: advanced-elicitation
+          - command: elicitacao-avancada
             args_template: ""
             description: "Deep dive on specific topics"
             priority: 2
       documented:
-        trigger: "create-doc completed"
+        trigger: "criar-doc completed"
         confidence: 0.80
         next_steps:
           - command: create-epic
@@ -619,7 +619,7 @@ workflows:
       - spawn-terminal
       - orchestrate
       - sync-story
-      - build-autonomous
+      - construir-autonomo
       - build
     trigger_threshold: 2
     typical_duration: "1-5 days"
@@ -633,7 +633,7 @@ workflows:
         confidence: 0.90
         greeting_message: "Epic execution started! Bob is orchestrating."
         next_steps:
-          - command: build-autonomous
+          - command: construir-autonomo
             args_template: "${story_path}"
             description: "Start autonomous build for current story"
             priority: 1
@@ -676,7 +676,7 @@ workflows:
             args_template: "${epic_path} continue"
             description: "Continue epic with next story"
             priority: 1
-          - command: build-status
+          - command: status-construcao
             args_template: "--all"
             description: "Check all build statuses"
             priority: 2
@@ -693,7 +693,7 @@ workflows:
       - develop
       - develop-yolo
       - review-qa
-      - apply-qa-fixes
+      - aplicar-correcoes-qa
       - fix-qa-issues
       - run-tests
       - pre-push-quality-gate
@@ -726,7 +726,7 @@ workflows:
             args_template: ""
             description: "Fix QA issues from review"
             priority: 1
-          - command: apply-qa-fixes
+          - command: aplicar-correcoes-qa
             args_template: ""
             description: "Apply QA feedback"
             priority: 2
@@ -763,14 +763,14 @@ state_integration:
       - state_file    # If active state file exists, use it
       - command_history  # Fall back to pattern-based detection
     sync:
-      - "State files are created by *run-workflow {name} start"
-      - "State files are updated by *run-workflow {name} continue/skip/abort"
+      - "State files are created by *rodar-workflow {name} start"
+      - "State files are updated by *rodar-workflow {name} continue/skip/abort"
       - "WorkflowNavigator.detectWorkflowStateFromFile() reads state files"
       - "WorkflowNavigator.suggestNextCommandsFromState() generates suggestions from state"
     session_continuity:
       - "State persists between Claude Code sessions via YAML file"
       - "generateHandoffContext() produces markdown for /handoff documents"
-      - "Users resume with: *run-workflow {name} continue"
+      - "Users resume with: *rodar-workflow {name} continue"
 
   commands:
     start: "Creates state file, validates workflow, shows step 1"

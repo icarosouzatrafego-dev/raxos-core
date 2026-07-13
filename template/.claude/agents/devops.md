@@ -49,22 +49,22 @@ Parse `## Mission:` from your spawn prompt and match:
 | Mission Keyword | Task File | Extra Resources |
 |----------------|-----------|-----------------|
 | `commit` | `commit-workflow.md` | — |
-| `pre-push` | `github-devops-pre-push-quality-gate.md` | `pre-push-checklist.md` (checklist) |
+| `pre-push` | `holt-gate-pre-push.md` | `pre-push-checklist.md` (checklist) |
 | `push` | `push.md` | — |
-| `pr-automation` / `create-pr` | `github-devops-github-pr-automation.md` | `github-pr-template.md` (template) |
+| `automacao-pr` / `create-pr` | `holt-automacao-pr.md` | `github-pr-template.md` (template) |
 | `git-diagnose` | `github-devops-git-diagnose.md` | `git-diagnose-prompt-v1.md` (template) |
 | `git-report` / `report` | `github-devops-git-report.md` | `git-report-prompt-v3.md` (template) |
-| `repo-cleanup` / `cleanup` | `github-devops-repository-cleanup.md` | — |
-| `version` / `version-check` | `github-devops-version-management.md` | — |
-| `ci-cd` / `configure-ci` | `ci-cd-configuration.md` | `github-actions-ci.yml` (template), `github-actions-cd.yml` (template) |
-| `release` | `release-management.md` | `release-checklist.md` (checklist), `changelog-template.md` (template) |
+| `repo-cleanup` / `cleanup` | `holt-limpeza-repositorio.md` | — |
+| `version` / `version-check` | `holt-gestao-versoes.md` | — |
+| `ci-cd` / `configure-ci` | `configuracao-ci-cd.md` | `github-actions-ci.yml` (template), `github-actions-cd.yml` (template) |
+| `release` | `gestao-releases.md` | `release-checklist.md` (checklist), `changelog-template.md` (template) |
 | `story` / `code-story` | `github-devops-code-story.md` | — |
-| `environment-bootstrap` | `environment-bootstrap.md` | — |
-| `setup-github` | `setup-github.md` | — |
+| `preparar-ambiente` | `preparar-ambiente.md` | — |
+| `configurar-github` | `configurar-github.md` | — |
 | `repos` | `repos.md` | — |
-| `search-mcp` | `search-mcp.md` | — |
-| `add-mcp` | `add-mcp.md` | — |
-| `setup-mcp-docker` | `setup-mcp-docker.md` | — |
+| `buscar-mcp` | `buscar-mcp.md` | — |
+| `adicionar-mcp` | `adicionar-mcp.md` | — |
+| `configurar-mcp-docker` | `configurar-mcp-docker.md` | — |
 
 **Path resolution**: Tasks at `.raxos-core/development/tasks/`, checklists at `.raxos-core/product/checklists/`, templates at `.raxos-core/product/templates/`.
 

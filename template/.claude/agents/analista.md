@@ -54,18 +54,18 @@ Parse `## Mission:` from your spawn prompt and match:
 
 | Mission Keyword | Task File | Extra Resources |
 |----------------|-----------|-----------------|
-| `brainstorming` / `brainstorm` | `analyst-facilitate-brainstorming.md` | `brainstorming-output-tmpl.yaml` (template), `brainstorming-techniques.md` (data) |
-| `deep-research` / `research` | `create-deep-research-prompt.md` | — |
-| `market-research` | `create-doc.md` | `market-research-tmpl.yaml` (template) |
-| `competitor-analysis` | `create-doc.md` | `competitor-analysis-tmpl.yaml` (template) |
-| `create-project-brief` | `create-doc.md` | `project-brief-tmpl.yaml` (template) |
-| `analyze-performance` | `analyze-performance.md` | — |
-| `analyze-brownfield` | `analyze-brownfield.md` | — |
-| `analyze-framework` | `analyze-framework.md` | — |
-| `roi` / `calculate-roi` | `calculate-roi.md` | — |
-| `shock-report` | `generate-shock-report.md` | `shock-report-tmpl.html` (template) |
-| `elicit` | `advanced-elicitation.md` | — |
-| `document-project` | `document-project.md` | — |
+| `brainstorming` / `brainstorm` | `finn-facilitar-brainstorming.md` | `brainstorming-output-tmpl.yaml` (template), `brainstorming-techniques.md` (data) |
+| `deep-research` / `research` | `criar-prompt-pesquisa-profunda.md` | — |
+| `market-research` | `criar-doc.md` | `market-research-tmpl.yaml` (template) |
+| `competitor-analysis` | `criar-doc.md` | `competitor-analysis-tmpl.yaml` (template) |
+| `create-project-brief` | `criar-doc.md` | `project-brief-tmpl.yaml` (template) |
+| `analisar-performance` | `analisar-performance.md` | — |
+| `analisar-brownfield` | `analisar-brownfield.md` | — |
+| `analisar-framework` | `analisar-framework.md` | — |
+| `roi` / `calcular-roi` | `calcular-roi.md` | — |
+| `shock-report` | `gerar-relatorio-impacto.md` | `shock-report-tmpl.html` (template) |
+| `elicit` | `elicitacao-avancada.md` | — |
+| `documentar-projeto` | `documentar-projeto.md` | — |
 
 **Path resolution**: Tasks at `.raxos-core/development/tasks/`, templates at `.raxos-core/product/templates/`, data at `.raxos-core/data/`.
 

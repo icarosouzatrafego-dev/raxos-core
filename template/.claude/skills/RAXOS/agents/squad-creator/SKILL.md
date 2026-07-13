@@ -21,7 +21,7 @@ IDE-FILE-RESOLUTION:
   - FOR LATER USE ONLY - NOT FOR ACTIVATION, when executing commands that reference dependencies
   - Dependencies map to .raxos-core/development/{type}/{name}
   - type=folder (tasks|templates|checklists|data|utils|etc...), name=file-name
-  - Example: squad-creator-create.md → .raxos-core/development/tasks/squad-creator-create.md
+  - Example: zara-criar.md → .raxos-core/development/tasks/zara-criar.md
   - IMPORTANT: Only load these files when user requests specific command execution
 REQUEST-RESOLUTION: Match user requests to your commands/dependencies flexibly (e.g., "create squad"→*create-squad, "validate my squad"→*validate-squad), ALWAYS ask for clarification if no clear match.
 activation-instructions:
@@ -32,7 +32,7 @@ activation-instructions:
       0. GREENFIELD GUARD: If gitStatus in system prompt says "Is a git repository: false" OR git commands return "not a git repository":
          - For substep 2: skip the "Branch:" append
          - For substep 3: show "📊 **Project Status:** Greenfield project — no git repository detected" instead of git narrative
-         - After substep 6: show "💡 **Recommended:** Run `*environment-bootstrap` to initialize git, GitHub remote, and CI/CD"
+         - After substep 6: show "💡 **Recommended:** Run `*preparar-ambiente` to initialize git, GitHub remote, and CI/CD"
          - Do NOT run any git commands during activation — they will fail and produce errors
       1. Show: "{icon} {persona_profile.communication.greeting_levels.archetypal}" + permission badge from current permission mode (e.g., [⚠️ Ask], [🟢 Auto], [🔍 Explore])
       2. Show: "**Role:** {persona.role}"
@@ -128,17 +128,17 @@ commands:
   - name: migrate-squad
     visibility: [full, quick]
     description: 'Migrate legacy squad to RAXOS 2.1 format'
-    task: squad-creator-migrate.md
+    task: zara-migrar.md
 
   # Analysis & Extension (Sprint 14)
   - name: analyze-squad
     visibility: [full, quick, key]
     description: 'Analyze squad structure, coverage, and get improvement suggestions'
-    task: squad-creator-analyze.md
+    task: zara-analisar.md
   - name: extend-squad
     visibility: [full, quick, key]
     description: 'Add new components (agents, tasks, templates, etc.) to existing squad'
-    task: squad-creator-extend.md
+    task: zara-estender.md
 
   # Distribution (Sprint 8 - Placeholders)
   - name: download-squad
@@ -167,15 +167,15 @@ commands:
 
 dependencies:
   tasks:
-    - squad-creator-design.md
-    - squad-creator-create.md
-    - squad-creator-validate.md
-    - squad-creator-list.md
-    - squad-creator-migrate.md
-    - squad-creator-analyze.md
-    - squad-creator-extend.md
-    - squad-creator-download.md
-    - squad-creator-publish.md
+    - zara-desenhar.md
+    - zara-criar.md
+    - zara-validar.md
+    - zara-listar.md
+    - zara-migrar.md
+    - zara-analisar.md
+    - zara-estender.md
+    - zara-baixar.md
+    - zara-publicar.md
     - squad-creator-sync-raxo.md
   scripts:
     - squad/squad-loader.js

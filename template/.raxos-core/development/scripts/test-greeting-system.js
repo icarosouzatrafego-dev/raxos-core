@@ -40,7 +40,7 @@ const mockDevAgent = {
     { name: 'refactor', visibility: ['full'], description: 'Refactor code for better maintainability' },
     { name: 'performance', visibility: ['full'], description: 'Analyze and optimize performance' },
     { name: 'security', visibility: ['full'], description: 'Run security audit and fix vulnerabilities' },
-    { name: 'qa-gate', visibility: ['key'], description: 'Run quality gate before commit' },
+    { name: 'vera-gate', visibility: ['key'], description: 'Run quality gate before commit' },
     { name: 'commit', visibility: ['key'], description: 'Create git commit with conventional format' },
     { name: 'exit', visibility: ['full', 'quick', 'key'], description: 'Exit dev mode' },
   ],
@@ -67,7 +67,7 @@ const mockPoAgent = {
   commands: [
     { name: 'help', visibility: ['full', 'quick', 'key'], description: 'Show available commands' },
     { name: 'validate-story-draft', visibility: ['full', 'quick', 'key'], description: 'Validate story quality and completeness' },
-    { name: 'create-next-story', visibility: ['full', 'quick'], description: 'Create next story in backlog' },
+    { name: 'criar-proxima-story', visibility: ['full', 'quick'], description: 'Create next story in backlog' },
     { name: 'backlog-summary', visibility: ['quick', 'key'], description: 'Quick backlog status summary' },
     { name: 'backlog-prioritize', visibility: ['full'], description: 'Prioritize backlog items' },
     { name: 'sync-story', visibility: ['full'], description: 'Sync story to ClickUp' },

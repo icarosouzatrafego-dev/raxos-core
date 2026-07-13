@@ -827,7 +827,7 @@ class GreetingBuilder {
     }
 
     if (prevAgentId === 'qa' && agentId === 'dev') {
-      return '*apply-qa-fixes';
+      return '*aplicar-correcoes-qa';
     }
 
     if (prevAgentId === 'po' && agentId === 'dev') {
@@ -964,9 +964,9 @@ class GreetingBuilder {
 
       if (storiesDone > 0 && totalStories > 0) {
         suggestions.push({
-          command: `*build-status ${currentStory}`,
+          command: `*status-construcao ${currentStory}`,
           description: `Check build status (${storiesDone}/${totalStories} stories done)`,
-          raw_command: 'build-status',
+          raw_command: 'status-construcao',
           args: currentStory,
         });
       }

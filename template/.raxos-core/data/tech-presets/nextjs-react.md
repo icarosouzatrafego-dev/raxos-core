@@ -866,7 +866,7 @@ export { [feature]Service } from './services/[feature].service'
 ### Recommended Workflow
 
 1. **Planning Phase:**
-   - Use `@arquiteto` with `*create-doc fullstack-architecture`
+   - Use `@arquiteto` with `*criar-doc fullstack-architecture`
    - Reference this preset for patterns and structure
 
 2. **Development Phase:**
@@ -887,7 +887,7 @@ export { [feature]Service } from './services/[feature].service'
 
 ```bash
 # Create architecture doc using this preset
-@arquiteto *create-doc fullstack-architecture
+@arquiteto *criar-doc fullstack-architecture
 
 # Reference this preset
 @desenvolvedor "Follow the nextjs-react preset patterns"

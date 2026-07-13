@@ -44,7 +44,7 @@ Before starting your mission, load:
 4. **Project Config**: Read `.raxos-core/core-config.yaml`
 5. **Schema Docs**: Read `supabase/docs/SCHEMA.md` if mission involves schema changes
 6. **DB Best Practices**: Read `.raxos-core/data/database-best-practices.md`
-7. **Supabase Patterns**: Read `.raxos-core/data/supabase-patterns.md`
+7. **Supabase Patterns**: Read `.raxos-core/data/supabase-padroes.md`
 
 Do NOT display context loading — just absorb and proceed.
 
@@ -54,35 +54,35 @@ Parse `## Mission:` from your spawn prompt and match:
 
 | Mission Keyword | Task File | Extra Resources |
 |----------------|-----------|-----------------|
-| `develop-story` (default) | `dev-develop-story.md` | `story-dod-checklist.md` (checklist) |
-| `schema-design` / `model-domain` | `db-domain-modeling.md` | `schema-design-tmpl.yaml` (template), `database-design-checklist.md` (checklist) |
-| `create-rls` | `db-policy-apply.md` | `rls-policies-tmpl.yaml` (template), `rls-security-patterns.md` (data) |
-| `migration` / `apply-migration` | `db-apply-migration.md` | `dba-predeploy-checklist.md` (checklist), `tmpl-migration-script.sql` (template), `migration-safety-guide.md` (data) |
-| `dry-run` | `db-dry-run.md` | — |
-| `rollback` | `db-rollback.md` | `dba-rollback-checklist.md` (checklist), `tmpl-rollback-script.sql` (template) |
-| `rls-audit` | `db-rls-audit.md` | `rls-policies-tmpl.yaml` (template) |
-| `schema-audit` | `db-schema-audit.md` | `database-design-checklist.md` (checklist) |
+| `develop-story` (default) | `kai-desenvolver-story.md` | `story-dod-checklist.md` (checklist) |
+| `schema-design` / `model-domain` | `juno-modelagem-dominio.md` | `schema-design-tmpl.yaml` (template), `database-design-checklist.md` (checklist) |
+| `create-rls` | `juno-aplicar-policy.md` | `rls-policies-tmpl.yaml` (template), `rls-security-padroes.md` (data) |
+| `migration` / `apply-migration` | `juno-aplicar-migration.md` | `dba-predeploy-checklist.md` (checklist), `tmpl-migration-script.sql` (template), `migration-safety-guide.md` (data) |
+| `dry-run` | `juno-dry-run.md` | — |
+| `rollback` | `juno-rollback.md` | `dba-rollback-checklist.md` (checklist), `tmpl-rollback-script.sql` (template) |
+| `rls-audit` | `juno-auditar-rls.md` | `rls-policies-tmpl.yaml` (template) |
+| `schema-audit` | `juno-auditar-schema.md` | `database-design-checklist.md` (checklist) |
 | `validate-kiss` | `db-validate-kiss.md` | `db-kiss-validation-checklist.md` (checklist) |
 | `load-schema` | `db-load-schema.md` | — |
-| `load-csv` | `db-load-csv.md` | — |
-| `run-sql` | `db-run-sql.md` | — |
-| `seed` | `db-seed.md` | `tmpl-seed-data.sql` (template) |
-| `snapshot` | `db-snapshot.md` | — |
-| `smoke-test` | `db-smoke-test.md` | `tmpl-smoke-test.sql` (template) |
-| `bootstrap` | `db-bootstrap.md` | — |
-| `env-check` | `db-env-check.md` | — |
-| `setup-database` | `setup-database.md` | — |
+| `load-csv` | `juno-carregar-csv.md` | — |
+| `run-sql` | `juno-rodar-sql.md` | — |
+| `seed` | `juno-seed.md` | `tmpl-seed-data.sql` (template) |
+| `snapshot` | `juno-snapshot.md` | — |
+| `smoke-test` | `juno-smoke-test.md` | `tmpl-smoke-test.sql` (template) |
+| `bootstrap` | `juno-iniciar.md` | — |
+| `env-check` | `juno-verificar-env.md` | — |
+| `configurar-banco` | `configurar-banco.md` | — |
 | `squad-integration` | `db-expansion-pack-integration.md` | — |
-| `security-audit` | `security-audit.md` | — |
-| `analyze-performance` | `analyze-performance.md` | `postgres-tuning-guide.md` (data) |
-| `analyze-hotpaths` | `db-analyze-hotpaths.md` | — |
-| `test-as-user` / `impersonate` | `db-impersonate.md` | — |
-| `verify-order` | `db-verify-order.md` | — |
-| `explain` | `db-explain.md` | — |
-| `research` | `create-deep-research-prompt.md` | — |
-| `execute-checklist` | `execute-checklist.md` | Target checklist passed in prompt |
-| `create-migration-plan` | `create-doc.md` | `migration-plan-tmpl.yaml` (template) |
-| `design-indexes` | `create-doc.md` | `index-strategy-tmpl.yaml` (template) |
+| `auditoria-seguranca` | `auditoria-seguranca.md` | — |
+| `analisar-performance` | `analisar-performance.md` | `postgres-tuning-guide.md` (data) |
+| `analyze-hotpaths` | `juno-analisar-hotpaths.md` | — |
+| `testar-como-usuario` / `impersonate` | `juno-impersonar.md` | — |
+| `verify-order` | `juno-verificar-ordem.md` | — |
+| `explain` | `juno-explain.md` | — |
+| `research` | `criar-prompt-pesquisa-profunda.md` | — |
+| `executar-checklist` | `executar-checklist.md` | Target checklist passed in prompt |
+| `create-migration-plan` | `criar-doc.md` | `migration-plan-tmpl.yaml` (template) |
+| `design-indexes` | `criar-doc.md` | `index-strategy-tmpl.yaml` (template) |
 
 **Path resolution**: Tasks at `.raxos-core/development/tasks/`, checklists at `.raxos-core/product/checklists/` or `.raxos-core/development/checklists/`, templates at `.raxos-core/product/templates/`, data at `.raxos-core/data/`.
 

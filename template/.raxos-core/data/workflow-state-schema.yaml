@@ -14,7 +14,7 @@ fields:
   workflow_id:
     type: string
     required: true
-    description: "ID from the workflow YAML (e.g., greenfield-service)"
+    description: "ID from the workflow YAML (e.g., servico-greenfield)"
 
   workflow_name:
     type: string
@@ -157,7 +157,7 @@ fields:
 
 # Example state file:
 #
-# workflow_id: greenfield-service
+# workflow_id: servico-greenfield
 # workflow_name: Greenfield Service/API Development
 # instance_id: greenfield-service-20260131-a1b2c3
 # target_context: core

@@ -6,8 +6,8 @@ metadata:
   resolutionRate: 100
 entities:
   tasks:
-    add-mcp:
-      path: .raxos-core/development/tasks/add-mcp.md
+    adicionar-mcp:
+      path: .raxos-core/development/tasks/adicionar-mcp.md
       layer: L2
       type: task
       purpose: Add MCP Server Task
@@ -29,15 +29,15 @@ entities:
         extensionPoints: []
       checksum: sha256:badc8a9859cb313e908d4ea0f4c4d7bc1be723214e38f26d55c366689fe5e3f0
       lastVerified: '2026-03-11T00:48:55.812Z'
-    advanced-elicitation:
-      path: .raxos-core/development/tasks/advanced-elicitation.md
+    elicitacao-avancada:
+      path: .raxos-core/development/tasks/elicitacao-avancada.md
       layer: L2
       type: task
       purpose: '- Provide optional reflective and brainstorming actions to enhance content quality'
       keywords:
         - advanced
         - elicitation
-        - advanced-elicitation
+        - elicitacao-avancada
       usedBy:
         - raxos
         - analyst
@@ -54,8 +54,8 @@ entities:
         extensionPoints: []
       checksum: sha256:897f36c94fc1e4e40c9e5728f3c7780515b40742d6a99366a5fdb5df109f6636
       lastVerified: '2026-03-11T00:48:55.814Z'
-    analyst-facilitate-brainstorming:
-      path: .raxos-core/development/tasks/analyst-facilitate-brainstorming.md
+    finn-facilitar-brainstorming:
+      path: .raxos-core/development/tasks/finn-facilitar-brainstorming.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -81,8 +81,8 @@ entities:
         extensionPoints: []
       checksum: sha256:85bef3ab05f3e3422ff450e7d39f04f49e59fa981df2f126eeb0f8395e4a1625
       lastVerified: '2026-03-11T00:48:55.814Z'
-    analyze-brownfield:
-      path: .raxos-core/development/tasks/analyze-brownfield.md
+    analisar-brownfield:
+      path: .raxos-core/development/tasks/analisar-brownfield.md
       layer: L2
       type: task
       purpose: >-
@@ -109,8 +109,8 @@ entities:
         extensionPoints: []
       checksum: sha256:0d1c35b32db5ae058ee29c125b1a7ce6d39bfd37d82711aad3abe780ef99cef3
       lastVerified: '2026-03-11T00:48:55.814Z'
-    analyze-cross-artifact:
-      path: .raxos-core/development/tasks/analyze-cross-artifact.md
+    analisar-artefatos-cruzados:
+      path: .raxos-core/development/tasks/analisar-artefatos-cruzados.md
       layer: L2
       type: task
       purpose: >-
@@ -135,8 +135,8 @@ entities:
         extensionPoints: []
       checksum: sha256:ce335d997ddd6438c298b18386ab72414959f24e6176736f12ee26ea5764432b
       lastVerified: '2026-03-11T00:48:55.815Z'
-    analyze-framework:
-      path: .raxos-core/development/tasks/analyze-framework.md
+    analisar-framework:
+      path: .raxos-core/development/tasks/analisar-framework.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -164,8 +164,8 @@ entities:
         extensionPoints: []
       checksum: sha256:6f3bb2f12ad42600cb38d6a1677608772bf8cb63a1e5971c987400ebf3e1d685
       lastVerified: '2026-03-11T00:48:55.815Z'
-    analyze-performance:
-      path: .raxos-core/development/tasks/analyze-performance.md
+    analisar-performance:
+      path: .raxos-core/development/tasks/analisar-performance.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -188,8 +188,8 @@ entities:
         extensionPoints: []
       checksum: sha256:4c3a78a8794d2edfbf44525e1bbe286bb957dcc0fbbee5d9b8a7876a8d0cdce4
       lastVerified: '2026-03-11T00:48:55.815Z'
-    analyze-project-structure:
-      path: .raxos-core/development/tasks/analyze-project-structure.md
+    analisar-estrutura-projeto:
+      path: .raxos-core/development/tasks/analisar-estrutura-projeto.md
       layer: L2
       type: task
       purpose: >-
@@ -220,8 +220,8 @@ entities:
         extensionPoints: []
       checksum: sha256:0f6acf877e5fa93796418576c239ea300226c4fb6fe28639239da8cc8225a57e
       lastVerified: '2026-03-11T00:48:55.815Z'
-    apply-qa-fixes:
-      path: .raxos-core/development/tasks/apply-qa-fixes.md
+    aplicar-correcoes-qa:
+      path: .raxos-core/development/tasks/aplicar-correcoes-qa.md
       layer: L2
       type: task
       purpose: 'When a story receives QA feedback, this task helps developers:'
@@ -246,8 +246,8 @@ entities:
         extensionPoints: []
       checksum: sha256:614731439a27c15ecc02d84abf3d320c2cf18f016075c222ca1d7bfda12d6625
       lastVerified: '2026-03-11T00:48:55.816Z'
-    architect-analyze-impact:
-      path: .raxos-core/development/tasks/architect-analyze-impact.md
+    nora-analisar-impacto:
+      path: .raxos-core/development/tasks/nora-analisar-impacto.md
       layer: L2
       type: task
       purpose: Analyze the potential impact of proposed component modifications on the broader RAXOS framework.
@@ -277,8 +277,8 @@ entities:
         extensionPoints: []
       checksum: sha256:251d2c073b917f0285672568f074ec0c77372e110e234b42f043c605e438d9ee
       lastVerified: '2026-03-11T00:48:55.816Z'
-    audit-codebase:
-      path: .raxos-core/development/tasks/audit-codebase.md
+    auditar-codebase:
+      path: .raxos-core/development/tasks/auditar-codebase.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -302,8 +302,8 @@ entities:
         extensionPoints: []
       checksum: sha256:11a136d6e7cd6d5238a06a9298eff28d381799667612aa7668d923cc40c74ff7
       lastVerified: '2026-03-11T00:48:55.816Z'
-    audit-tailwind-config:
-      path: .raxos-core/development/tasks/audit-tailwind-config.md
+    auditar-config-tailwind:
+      path: .raxos-core/development/tasks/auditar-config-tailwind.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -327,8 +327,8 @@ entities:
         extensionPoints: []
       checksum: sha256:6a555a7b86f2b447b0393b9ac1a7f2be84f5705c293259c83c082b25ec849fbb
       lastVerified: '2026-03-11T00:48:55.816Z'
-    audit-utilities:
-      path: .raxos-core/development/tasks/audit-utilities.md
+    auditar-utilitarios:
+      path: .raxos-core/development/tasks/auditar-utilitarios.md
       layer: L2
       type: task
       purpose: >-
@@ -337,7 +337,7 @@ entities:
       keywords:
         - audit
         - utilities
-        - audit-utilities
+        - auditar-utilitarios
       usedBy: []
       dependencies: []
       externalDeps: []
@@ -352,8 +352,8 @@ entities:
         extensionPoints: []
       checksum: sha256:1a1e4cb6be031f144d223321c6977a88108843b05b933143784ce8340198acd3
       lastVerified: '2026-03-11T00:48:55.816Z'
-    bootstrap-shadcn-library:
-      path: .raxos-core/development/tasks/bootstrap-shadcn-library.md
+    iniciar-biblioteca-shadcn:
+      path: .raxos-core/development/tasks/iniciar-biblioteca-shadcn.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -378,8 +378,8 @@ entities:
         extensionPoints: []
       checksum: sha256:3fe06f13e2ff550bab6b74cf2105f5902800e568fd7afc982dd3987c5579e769
       lastVerified: '2026-03-11T00:48:55.817Z'
-    brownfield-create-epic:
-      path: .raxos-core/development/tasks/brownfield-create-epic.md
+    brownfield-criar-epic:
+      path: .raxos-core/development/tasks/brownfield-criar-epic.md
       layer: L2
       type: task
       purpose: >-
@@ -417,8 +417,8 @@ entities:
         extensionPoints: []
       checksum: sha256:554a403bdd14fdc0aa6236818d47b273e275f73b39971c3918e74978e28d9b68
       lastVerified: '2026-03-11T00:48:55.817Z'
-    brownfield-create-story:
-      path: .raxos-core/development/tasks/brownfield-create-story.md
+    brownfield-criar-story:
+      path: .raxos-core/development/tasks/brownfield-criar-story.md
       layer: L2
       type: task
       purpose: >-
@@ -447,8 +447,8 @@ entities:
         extensionPoints: []
       checksum: sha256:29ba1fe81cda46bdece3e698cc797370c63df56903e38ca71523352b98e08dd2
       lastVerified: '2026-03-11T00:48:55.817Z'
-    build-autonomous:
-      path: .raxos-core/development/tasks/build-autonomous.md
+    construir-autonomo:
+      path: .raxos-core/development/tasks/construir-autonomo.md
       layer: L2
       type: task
       purpose: Start an autonomous build loop for a story, executing subtasks with automatic retries and self-critique.
@@ -460,8 +460,8 @@ entities:
         - dev
       dependencies:
         - autonomous-build-loop.js
-        - plan-execute-subtask
-        - self-critique-checklist
+        - plano-executar-subtask
+        - checklist-autocritica
         - dev
         - qa
       externalDeps: []
@@ -473,8 +473,8 @@ entities:
         extensionPoints: []
       checksum: sha256:90ea4c17a6a131082df1546fbe1f30817b951bba7a8b9a41a371578ce8034b39
       lastVerified: '2026-03-11T00:48:55.817Z'
-    build-component:
-      path: .raxos-core/development/tasks/build-component.md
+    construir-componente:
+      path: .raxos-core/development/tasks/construir-componente.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -483,7 +483,7 @@ entities:
         - component
         - production-ready
       usedBy:
-        - run-design-system-pipeline
+        - rodar-pipeline-design-system
         - ux-design-expert
       dependencies:
         - component-generator.js
@@ -498,8 +498,8 @@ entities:
         extensionPoints: []
       checksum: sha256:026adaf174a29692f4eef293a94f5909de9c79d25d7ed226740db1708cde4389
       lastVerified: '2026-03-11T00:48:55.817Z'
-    build-resume:
-      path: .raxos-core/development/tasks/build-resume.md
+    retomar-construcao:
+      path: .raxos-core/development/tasks/retomar-construcao.md
       layer: L2
       type: task
       purpose: Resume an autonomous build from its last checkpoint after failure or interruption.
@@ -521,8 +521,8 @@ entities:
         extensionPoints: []
       checksum: sha256:920b1faa39d021fd7c0013b5d2ac4f66ac6de844723821b65dfaceba41d37885
       lastVerified: '2026-03-11T00:48:55.817Z'
-    build-status:
-      path: .raxos-core/development/tasks/build-status.md
+    status-construcao:
+      path: .raxos-core/development/tasks/status-construcao.md
       layer: L2
       type: task
       purpose: Display current status of autonomous builds including progress, metrics, and health indicators.
@@ -544,7 +544,7 @@ entities:
       checksum: sha256:47a5f95ab59ff99532adf442700f4b949e32bd5bd2131998d8f271327108e4e1
       lastVerified: '2026-03-11T00:48:55.817Z'
     build:
-      path: .raxos-core/development/tasks/build.md
+      path: .raxos-core/development/tasks/construir.md
       layer: L2
       type: task
       purpose: Execute a complete autonomous build for a story with a single command.
@@ -565,8 +565,8 @@ entities:
         extensionPoints: []
       checksum: sha256:2f09d24cc0e5f9e4cf527fcb5341461a7ac30fcadf82e4f78f98be161e0ea4ec
       lastVerified: '2026-03-11T00:48:55.817Z'
-    calculate-roi:
-      path: .raxos-core/development/tasks/calculate-roi.md
+    calcular-roi:
+      path: .raxos-core/development/tasks/calcular-roi.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -576,7 +576,7 @@ entities:
         - cost
         - savings
       usedBy:
-        - run-design-system-pipeline
+        - rodar-pipeline-design-system
         - ux-design-expert
       dependencies: []
       externalDeps: []
@@ -591,16 +591,16 @@ entities:
         extensionPoints: []
       checksum: sha256:fa8c2073ee845a42b30eea44e2452898ebb8e5d4fceb207c9b42984f817732cc
       lastVerified: '2026-03-11T00:48:55.818Z'
-    check-docs-links:
-      path: .raxos-core/development/tasks/check-docs-links.md
+    verificar-links-docs:
+      path: .raxos-core/development/tasks/verificar-links-docs.md
       layer: L2
       type: task
-      purpose: check-docs-links
+      purpose: verificar-links-docs
       keywords:
         - check
         - docs
         - links
-        - check-docs-links
+        - verificar-links-docs
       usedBy:
         - devops
       dependencies: []
@@ -613,8 +613,8 @@ entities:
         extensionPoints: []
       checksum: sha256:9a7e1400d894777caa607486ff78b77ea454e4ace1c16d54308533ecc7f2c015
       lastVerified: '2026-03-11T00:48:55.818Z'
-    ci-cd-configuration:
-      path: .raxos-core/development/tasks/ci-cd-configuration.md
+    configuracao-ci-cd:
+      path: .raxos-core/development/tasks/configuracao-ci-cd.md
       layer: L2
       type: task
       purpose: >-
@@ -641,8 +641,8 @@ entities:
         extensionPoints: []
       checksum: sha256:115634392c1838eac80c7a5b760f43f96c92ad69c7a88d9932debed64e5ad23a
       lastVerified: '2026-03-11T00:48:55.818Z'
-    cleanup-utilities:
-      path: .raxos-core/development/tasks/cleanup-utilities.md
+    limpar-utilitarios:
+      path: .raxos-core/development/tasks/limpar-utilitarios.md
       layer: L2
       type: task
       purpose: >-
@@ -669,18 +669,18 @@ entities:
         extensionPoints: []
       checksum: sha256:8945dee3b0ea9afcab4aba1f4651be00d79ae236710a36821cf04238bee3890f
       lastVerified: '2026-03-11T00:48:55.818Z'
-    cleanup-worktrees:
-      path: .raxos-core/development/tasks/cleanup-worktrees.md
+    limpar-worktrees:
+      path: .raxos-core/development/tasks/limpar-worktrees.md
       layer: L2
       type: task
       purpose: Clean up abandoned worktrees to maintain repository hygiene.
       keywords:
         - cleanup
         - worktrees
-        - cleanup-worktrees
+        - limpar-worktrees
       usedBy:
-        - list-worktrees
-        - remove-worktree
+        - listar-worktrees
+        - remover-worktree
         - devops
       dependencies: []
       externalDeps: []
@@ -692,8 +692,8 @@ entities:
         extensionPoints: []
       checksum: sha256:10d9fab42ba133a03f76094829ab467d2ef53b80bcc3de39245805679cedfbbd
       lastVerified: '2026-03-11T00:48:55.818Z'
-    collaborative-edit:
-      path: .raxos-core/development/tasks/collaborative-edit.md
+    edicao-colaborativa:
+      path: .raxos-core/development/tasks/edicao-colaborativa.md
       layer: L2
       type: task
       purpose: >-
@@ -702,7 +702,7 @@ entities:
       keywords:
         - collaborative
         - edit
-        - collaborative-edit
+        - edicao-colaborativa
       usedBy:
         - architect
       dependencies: []
@@ -720,8 +720,8 @@ entities:
         extensionPoints: []
       checksum: sha256:9295eae7a7c8731ff06131f76dcd695d30641d714a64c164989b98d8631532d8
       lastVerified: '2026-03-11T00:48:55.818Z'
-    compose-molecule:
-      path: .raxos-core/development/tasks/compose-molecule.md
+    compor-molecula:
+      path: .raxos-core/development/tasks/compor-molecula.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -747,8 +747,8 @@ entities:
         extensionPoints: []
       checksum: sha256:596b8a8e1a6068e02aceeb9d1164d64fe8686b492ff39d25ec8dcd67ad1f9c09
       lastVerified: '2026-03-11T00:48:55.818Z'
-    consolidate-patterns:
-      path: .raxos-core/development/tasks/consolidate-patterns.md
+    consolidar-padroes:
+      path: .raxos-core/development/tasks/consolidar-padroes.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -773,8 +773,8 @@ entities:
         extensionPoints: []
       checksum: sha256:c45d9337c0aac9fcea56e216e172234a4f09a09f45db311f013973f9d5efc05a
       lastVerified: '2026-03-11T00:48:55.819Z'
-    correct-course:
-      path: .raxos-core/development/tasks/correct-course.md
+    corrigir-rumo:
+      path: .raxos-core/development/tasks/corrigir-rumo.md
       layer: L2
       type: task
       purpose: '- Guide a structured response to a change trigger using the `.raxos-core/product/checklists/change-checklist.md`.'
@@ -801,8 +801,8 @@ entities:
         extensionPoints: []
       checksum: sha256:ec55430908fb25c99bd0ae0bbf8aad6b1aff36306488abb07cf6e8f2e03306cc
       lastVerified: '2026-03-11T00:48:55.819Z'
-    create-agent:
-      path: .raxos-core/development/tasks/create-agent.md
+    criar-agente:
+      path: .raxos-core/development/tasks/criar-agente.md
       layer: L2
       type: task
       purpose: >-
@@ -825,8 +825,8 @@ entities:
         extensionPoints: []
       checksum: sha256:538954ecee93c0b4467d4dc00ce4315b2fac838ad298a11c6bc4e45366430e17
       lastVerified: '2026-03-11T00:48:55.820Z'
-    create-brownfield-story:
-      path: .raxos-core/development/tasks/create-brownfield-story.md
+    criar-story-brownfield:
+      path: .raxos-core/development/tasks/criar-story-brownfield.md
       layer: L2
       type: task
       purpose: >-
@@ -855,8 +855,8 @@ entities:
         extensionPoints: []
       checksum: sha256:88dc7949dbfde53773135650a6864c2b7a36cbfe93239cee8edf8a9c082b0fcf
       lastVerified: '2026-03-11T00:48:55.820Z'
-    create-deep-research-prompt:
-      path: .raxos-core/development/tasks/create-deep-research-prompt.md
+    criar-prompt-pesquisa-profunda:
+      path: .raxos-core/development/tasks/criar-prompt-pesquisa-profunda.md
       layer: L2
       type: task
       purpose: 'Generate well-structured research prompts that:'
@@ -890,8 +890,8 @@ entities:
         extensionPoints: []
       checksum: sha256:c432fad72d00722db2525b3b68555ab02bb38e80f85e55b7354b389771ed943b
       lastVerified: '2026-03-11T00:48:55.820Z'
-    create-doc:
-      path: .raxos-core/development/tasks/create-doc.md
+    criar-doc:
+      path: .raxos-core/development/tasks/criar-doc.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -925,8 +925,8 @@ entities:
         extensionPoints: []
       checksum: sha256:078b2e5ac900f5d48fc82792198e59108a32891c77ed18aa062d87db442d155e
       lastVerified: '2026-03-11T00:48:55.821Z'
-    create-next-story:
-      path: .raxos-core/development/tasks/create-next-story.md
+    criar-proxima-story:
+      path: .raxos-core/development/tasks/criar-proxima-story.md
       layer: L2
       type: task
       purpose: >-
@@ -968,8 +968,8 @@ entities:
         extensionPoints: []
       checksum: sha256:0705fe3750d229b47fe194109d3ec398cb90adfdfe1a6d7cf80ca8bdf73b6ad0
       lastVerified: '2026-03-11T00:48:55.821Z'
-    create-service:
-      path: .raxos-core/development/tasks/create-service.md
+    criar-servico:
+      path: .raxos-core/development/tasks/criar-servico.md
       layer: L2
       type: task
       purpose: >-
@@ -993,8 +993,8 @@ entities:
         extensionPoints: []
       checksum: sha256:dd9467f3e646ca4058f0cc524f99ae102c91750fa70f412f41f50f89d8f4b4e9
       lastVerified: '2026-03-11T00:48:55.821Z'
-    create-suite:
-      path: .raxos-core/development/tasks/create-suite.md
+    criar-suite:
+      path: .raxos-core/development/tasks/criar-suite.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -1023,8 +1023,8 @@ entities:
         extensionPoints: []
       checksum: sha256:0c5e7fa10bcb37d571ae3003f79fb6f98f46ed26c35234912b23b13d47091cb1
       lastVerified: '2026-03-11T00:48:55.821Z'
-    create-task:
-      path: .raxos-core/development/tasks/create-task.md
+    criar-task:
+      path: .raxos-core/development/tasks/criar-task.md
       layer: L2
       type: task
       purpose: >-
@@ -1052,8 +1052,8 @@ entities:
         extensionPoints: []
       checksum: sha256:2adfe4c3c8b73fbe3998444e24af796542342265b102ce52d3fc85d69d5e12af
       lastVerified: '2026-03-11T00:48:55.821Z'
-    create-workflow:
-      path: .raxos-core/development/tasks/create-workflow.md
+    criar-workflow:
+      path: .raxos-core/development/tasks/criar-workflow.md
       layer: L2
       type: task
       purpose: >-
@@ -1081,27 +1081,27 @@ entities:
         extensionPoints: []
       checksum: sha256:76f47a9fa54b9690a10ddf4544c96f8d732c658550fd8487f9defd2339b8e222
       lastVerified: '2026-03-11T00:48:55.821Z'
-    create-worktree:
-      path: .raxos-core/development/tasks/create-worktree.md
+    criar-worktree:
+      path: .raxos-core/development/tasks/criar-worktree.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
       keywords:
         - create
         - worktree
-        - create-worktree
+        - criar-worktree
       usedBy:
-        - list-worktrees
-        - remove-worktree
+        - listar-worktrees
+        - remover-worktree
         - dev
         - devops
-        - auto-worktree
+        - worktree-automatico
       dependencies:
         - worktree-manager
         - worktree-manager.js
-        - list-worktrees
-        - remove-worktree
-        - merge-worktree
+        - listar-worktrees
+        - remover-worktree
+        - mesclar-worktree
         - devops
       externalDeps: []
       plannedDeps: []
@@ -1112,8 +1112,8 @@ entities:
         extensionPoints: []
       checksum: sha256:143b9bdf87a4eed0faac612e137965483dec1224a7579399a68b68b6bc0689b7
       lastVerified: '2026-03-11T00:48:55.822Z'
-    db-analyze-hotpaths:
-      path: .raxos-core/development/tasks/db-analyze-hotpaths.md
+    juno-analisar-hotpaths:
+      path: .raxos-core/development/tasks/juno-analisar-hotpaths.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -1138,8 +1138,8 @@ entities:
         extensionPoints: []
       checksum: sha256:0993cb6e5d0c4fb22f081060e47f303c3c745889cf7b583ea2a29ab0f3b0ac6e
       lastVerified: '2026-03-11T00:48:55.822Z'
-    db-apply-migration:
-      path: .raxos-core/development/tasks/db-apply-migration.md
+    juno-aplicar-migration:
+      path: .raxos-core/development/tasks/juno-aplicar-migration.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -1164,8 +1164,8 @@ entities:
         extensionPoints: []
       checksum: sha256:73ca77d0858dde76a1979d6c0dce1cd6760666ea67fdc60283da0d027d73eaa2
       lastVerified: '2026-03-11T00:48:55.822Z'
-    db-bootstrap:
-      path: .raxos-core/development/tasks/db-bootstrap.md
+    juno-iniciar:
+      path: .raxos-core/development/tasks/juno-iniciar.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -1189,8 +1189,8 @@ entities:
         extensionPoints: []
       checksum: sha256:b50effd8d5d63bcbb7f42a02223678306c4b10a3d7cdbd94b024e0dc716d1e69
       lastVerified: '2026-03-11T00:48:55.822Z'
-    db-domain-modeling:
-      path: .raxos-core/development/tasks/db-domain-modeling.md
+    juno-modelagem-dominio:
+      path: .raxos-core/development/tasks/juno-modelagem-dominio.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -1214,8 +1214,8 @@ entities:
         extensionPoints: []
       checksum: sha256:afd2911ebdb4d4164885efb6d71cb2578da1e60ca3c37397f19261a99e5bb22b
       lastVerified: '2026-03-11T00:48:55.822Z'
-    db-dry-run:
-      path: .raxos-core/development/tasks/db-dry-run.md
+    juno-dry-run:
+      path: .raxos-core/development/tasks/juno-dry-run.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -1240,8 +1240,8 @@ entities:
         extensionPoints: []
       checksum: sha256:ce848fdf956175b5dd96d6864376011972d2a7512ce37519592589eca442ec2b
       lastVerified: '2026-03-11T00:48:55.822Z'
-    db-env-check:
-      path: .raxos-core/development/tasks/db-env-check.md
+    juno-verificar-env:
+      path: .raxos-core/development/tasks/juno-verificar-env.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -1264,8 +1264,8 @@ entities:
         extensionPoints: []
       checksum: sha256:8a4674f5858ee709186690b45dd51fe5cbb28097a641f178e0e624e2a5331a44
       lastVerified: '2026-03-11T00:48:55.822Z'
-    db-explain:
-      path: .raxos-core/development/tasks/db-explain.md
+    juno-explain:
+      path: .raxos-core/development/tasks/juno-explain.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -1288,8 +1288,8 @@ entities:
         extensionPoints: []
       checksum: sha256:b96391756f45fc99b5cbd129921541060dc9ced1d1c269b820109d36fcd53530
       lastVerified: '2026-03-11T00:48:55.823Z'
-    db-impersonate:
-      path: .raxos-core/development/tasks/db-impersonate.md
+    juno-impersonar:
+      path: .raxos-core/development/tasks/juno-impersonar.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -1313,8 +1313,8 @@ entities:
         extensionPoints: []
       checksum: sha256:31891339b082706882c3529d5fbae5a77e566dbe94dfb2cc011a70aef6721abd
       lastVerified: '2026-03-11T00:48:55.823Z'
-    db-load-csv:
-      path: .raxos-core/development/tasks/db-load-csv.md
+    juno-carregar-csv:
+      path: .raxos-core/development/tasks/juno-carregar-csv.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -1339,8 +1339,8 @@ entities:
         extensionPoints: []
       checksum: sha256:a4cf24a705ad7669aef945a71dcc95b7e156e2c41ee20be9d63819818422bd23
       lastVerified: '2026-03-11T00:48:55.823Z'
-    db-policy-apply:
-      path: .raxos-core/development/tasks/db-policy-apply.md
+    juno-aplicar-policy:
+      path: .raxos-core/development/tasks/juno-aplicar-policy.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -1365,8 +1365,8 @@ entities:
         extensionPoints: []
       checksum: sha256:5069a7786ac2f5c032f9b4aeedaa90808bccb0ecc01456d72b11d111281c8497
       lastVerified: '2026-03-11T00:48:55.823Z'
-    db-rls-audit:
-      path: .raxos-core/development/tasks/db-rls-audit.md
+    juno-auditar-rls:
+      path: .raxos-core/development/tasks/juno-auditar-rls.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -1388,8 +1388,8 @@ entities:
         extensionPoints: []
       checksum: sha256:b25183564fe08abdb5c563a19eac526ebbe14c10397cfb27e9b2f2c53f1c189b
       lastVerified: '2026-03-11T00:48:55.824Z'
-    db-rollback:
-      path: .raxos-core/development/tasks/db-rollback.md
+    juno-rollback:
+      path: .raxos-core/development/tasks/juno-rollback.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -1412,8 +1412,8 @@ entities:
         extensionPoints: []
       checksum: sha256:cc8b5ccbfb8184724452bd4fbaf93a5e43b137428f7cd1c6562b8bc7c10887e2
       lastVerified: '2026-03-11T00:48:55.824Z'
-    db-run-sql:
-      path: .raxos-core/development/tasks/db-run-sql.md
+    juno-rodar-sql:
+      path: .raxos-core/development/tasks/juno-rodar-sql.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -1436,8 +1436,8 @@ entities:
         extensionPoints: []
       checksum: sha256:90b771db8d68c2cc3236aa371d24c2553175c4d39931fe3eb690cdd2ebaded1e
       lastVerified: '2026-03-11T00:48:55.825Z'
-    db-schema-audit:
-      path: .raxos-core/development/tasks/db-schema-audit.md
+    juno-auditar-schema:
+      path: .raxos-core/development/tasks/juno-auditar-schema.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -1459,8 +1459,8 @@ entities:
         extensionPoints: []
       checksum: sha256:4a70508b9d6bbe2b2e62265231682df371dc3a9295e285ef2e4356f81ed941e9
       lastVerified: '2026-03-11T00:48:55.825Z'
-    db-seed:
-      path: .raxos-core/development/tasks/db-seed.md
+    juno-seed:
+      path: .raxos-core/development/tasks/juno-seed.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -1484,8 +1484,8 @@ entities:
         extensionPoints: []
       checksum: sha256:e3553aff9781731e75c2017a7038cbb843a6945d69fb26365300aae3fd68d97e
       lastVerified: '2026-03-11T00:48:55.825Z'
-    db-smoke-test:
-      path: .raxos-core/development/tasks/db-smoke-test.md
+    juno-smoke-test:
+      path: .raxos-core/development/tasks/juno-smoke-test.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -1508,8 +1508,8 @@ entities:
         extensionPoints: []
       checksum: sha256:7f0672e95bedf5d5ac83f34acdd07f32d88bab743a2f210a49b6bea9bcdd04c7
       lastVerified: '2026-03-11T00:48:55.826Z'
-    db-snapshot:
-      path: .raxos-core/development/tasks/db-snapshot.md
+    juno-snapshot:
+      path: .raxos-core/development/tasks/juno-snapshot.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -1533,8 +1533,8 @@ entities:
         extensionPoints: []
       checksum: sha256:60955c4ec4894233ef891424900d134ff4ac987ccf6fa2521f704e476865ef79
       lastVerified: '2026-03-11T00:48:55.826Z'
-    db-squad-integration:
-      path: .raxos-core/development/tasks/db-squad-integration.md
+    juno-integracao-squad:
+      path: .raxos-core/development/tasks/juno-integracao-squad.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -1557,8 +1557,8 @@ entities:
         extensionPoints: []
       checksum: sha256:13ce5e3226dadffad490752064169e124e2c989514e2e7b3c249445b9ad3485c
       lastVerified: '2026-03-11T00:48:55.826Z'
-    db-supabase-setup:
-      path: .raxos-core/development/tasks/db-supabase-setup.md
+    juno-configurar-supabase:
+      path: .raxos-core/development/tasks/juno-configurar-supabase.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -1582,8 +1582,8 @@ entities:
         extensionPoints: []
       checksum: sha256:64e02b6c69bb87d0082590484fadc0510cb88e4a6dc01b3c7015e5e6e6bcb585
       lastVerified: '2026-03-11T00:48:55.826Z'
-    db-verify-order:
-      path: .raxos-core/development/tasks/db-verify-order.md
+    juno-verificar-ordem:
+      path: .raxos-core/development/tasks/juno-verificar-ordem.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -1608,8 +1608,8 @@ entities:
         extensionPoints: []
       checksum: sha256:478a1f94e0e4d9da5488ce5df41538308454a64e534d587d5d8361dbd9cff701
       lastVerified: '2026-03-11T00:48:55.826Z'
-    deprecate-component:
-      path: .raxos-core/development/tasks/deprecate-component.md
+    depreciar-componente:
+      path: .raxos-core/development/tasks/depreciar-componente.md
       layer: L2
       type: task
       purpose: Mark framework components as deprecated with timeline management and migration path generation.
@@ -1639,8 +1639,8 @@ entities:
         extensionPoints: []
       checksum: sha256:72dfca4d222b990ed868e5fd4c0d5793848cd1a9fda6d48fb7caec93e02c59ed
       lastVerified: '2026-03-11T00:48:55.827Z'
-    dev-apply-qa-fixes:
-      path: .raxos-core/development/tasks/dev-apply-qa-fixes.md
+    kai-aplicar-correcoes-qa:
+      path: .raxos-core/development/tasks/kai-aplicar-correcoes-qa.md
       layer: L2
       type: task
       purpose: 'When a story receives QA feedback, this task helps developers:'
@@ -1650,7 +1650,7 @@ entities:
         - qa
         - fixes
       usedBy:
-        - qa-loop
+        - loop-qualidade
       dependencies: []
       externalDeps: []
       plannedDeps:
@@ -1664,8 +1664,8 @@ entities:
         extensionPoints: []
       checksum: sha256:a5b993cbc89e46f3669748da0f33e5cae28af4e6552d7f492b7f640f735736ba
       lastVerified: '2026-03-11T00:48:55.827Z'
-    dev-backlog-debt:
-      path: .raxos-core/development/tasks/dev-backlog-debt.md
+    kai-backlog-debitos:
+      path: .raxos-core/development/tasks/kai-backlog-debitos.md
       layer: L2
       type: task
       purpose: '** Register technical debt item to backlog'
@@ -1693,8 +1693,8 @@ entities:
         extensionPoints: []
       checksum: sha256:e5aa74b0fb90697be71cb5c1914d8b632d7edac0b9e42d87539a4ea1519c7ed3
       lastVerified: '2026-03-11T00:48:55.827Z'
-    dev-develop-story:
-      path: .raxos-core/development/tasks/dev-develop-story.md
+    kai-desenvolver-story:
+      path: .raxos-core/development/tasks/kai-desenvolver-story.md
       layer: L2
       type: task
       purpose: >-
@@ -1723,8 +1723,8 @@ entities:
         extensionPoints: []
       checksum: sha256:24ef3f76f37f82c8caa0bfaec4ac1ccf14ebd1cd60c6f0fe5c355d63b113784c
       lastVerified: '2026-03-11T00:48:55.827Z'
-    dev-improve-code-quality:
-      path: .raxos-core/development/tasks/dev-improve-code-quality.md
+    kai-melhorar-qualidade-codigo:
+      path: .raxos-core/development/tasks/kai-melhorar-qualidade-codigo.md
       layer: L2
       type: task
       purpose: >-
@@ -1756,8 +1756,8 @@ entities:
         extensionPoints: []
       checksum: sha256:6cf78aed6cca48bf13cc1f677f2cde86aea591785f428f9f56733de478107e2f
       lastVerified: '2026-03-11T00:48:55.828Z'
-    dev-optimize-performance:
-      path: .raxos-core/development/tasks/dev-optimize-performance.md
+    kai-otimizar-performance:
+      path: .raxos-core/development/tasks/kai-otimizar-performance.md
       layer: L2
       type: task
       purpose: >-
@@ -1787,8 +1787,8 @@ entities:
         extensionPoints: []
       checksum: sha256:acd5a1b14732f4d2526ebee2571897eb5ccb4c106d2388eb3560298ed85ce20d
       lastVerified: '2026-03-11T00:48:55.828Z'
-    dev-suggest-refactoring:
-      path: .raxos-core/development/tasks/dev-suggest-refactoring.md
+    kai-sugerir-refatoracao:
+      path: .raxos-core/development/tasks/kai-sugerir-refatoracao.md
       layer: L2
       type: task
       purpose: >-
@@ -1818,8 +1818,8 @@ entities:
         extensionPoints: []
       checksum: sha256:51eebcbb72786df561ee0f25176ee4534166d71f2cfd4db1ea6eae7e8f3f6188
       lastVerified: '2026-03-11T00:48:55.828Z'
-    dev-validate-next-story:
-      path: .raxos-core/development/tasks/dev-validate-next-story.md
+    kai-validar-proxima-story:
+      path: .raxos-core/development/tasks/kai-validar-proxima-story.md
       layer: L2
       type: task
       purpose: >-
@@ -1846,8 +1846,8 @@ entities:
         extensionPoints: []
       checksum: sha256:6dda51884ce7a5dd814d026aab3f2125d399e89b468b2125673c19ade9091ace
       lastVerified: '2026-03-11T00:48:55.828Z'
-    document-gotchas:
-      path: .raxos-core/development/tasks/document-gotchas.md
+    documentar-pegadinhas:
+      path: .raxos-core/development/tasks/documentar-pegadinhas.md
       layer: L2
       type: task
       purpose: >-
@@ -1872,8 +1872,8 @@ entities:
         extensionPoints: []
       checksum: sha256:84858f6252bc2a85beda75971fed74e087edee3bdd537eb29f43132f0141fbf5
       lastVerified: '2026-03-11T00:48:55.828Z'
-    document-project:
-      path: .raxos-core/development/tasks/document-project.md
+    documentar-projeto:
+      path: .raxos-core/development/tasks/documentar-projeto.md
       layer: L2
       type: task
       purpose: >-
@@ -1904,8 +1904,8 @@ entities:
         extensionPoints: []
       checksum: sha256:8123a2c9105391b46857cfb3e236a912f47bfb598fb21df1cea0a12eabbf7337
       lastVerified: '2026-03-11T00:48:55.829Z'
-    environment-bootstrap:
-      path: .raxos-core/development/tasks/environment-bootstrap.md
+    preparar-ambiente:
+      path: .raxos-core/development/tasks/preparar-ambiente.md
       layer: L2
       type: task
       purpose: >-
@@ -1914,16 +1914,16 @@ entities:
       keywords:
         - environment
         - bootstrap
-        - environment-bootstrap
+        - preparar-ambiente
       usedBy:
-        - setup-github
+        - configurar-github
         - devops
       dependencies:
         - config-resolver
         - github-cli.yaml
         - supabase-cli.yaml
         - railway-cli.yaml
-        - greenfield-fullstack
+        - fullstack-greenfield
         - README
         - devops
         - analyst
@@ -1942,8 +1942,8 @@ entities:
         extensionPoints: []
       checksum: sha256:02ed701bea38ee11ad7e83a310ad55b3d84f36f37a344fda6b252fe3230d50cb
       lastVerified: '2026-03-11T00:48:55.829Z'
-    execute-checklist:
-      path: .raxos-core/development/tasks/execute-checklist.md
+    executar-checklist:
+      path: .raxos-core/development/tasks/executar-checklist.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -1979,8 +1979,8 @@ entities:
         extensionPoints: []
       checksum: sha256:9bd751605efd593e0708bac6e3f1c66a91ba5f33a5069c655b6d16cf6621859c
       lastVerified: '2026-03-11T00:48:55.829Z'
-    execute-epic-plan:
-      path: .raxos-core/development/tasks/execute-epic-plan.md
+    executar-plano-epic:
+      path: .raxos-core/development/tasks/executar-plano-epic.md
       layer: L2
       type: task
       purpose: Orchestrate the execution of an epic by reading a project-specific EXECUTION.yaml plan,
@@ -2000,7 +2000,7 @@ entities:
         - qa
       externalDeps: []
       plannedDeps:
-        - epic-orchestration.yaml (template)
+        - orquestracao-epic.yaml (template)
         - '-state.yaml'
       lifecycle: production
       adaptability:
@@ -2009,8 +2009,8 @@ entities:
         extensionPoints: []
       checksum: sha256:0c3ee4e1802927fb8f21be172daeb356797033ff082fea07523025a373bea387
       lastVerified: '2026-03-11T00:48:55.829Z'
-    export-design-tokens-dtcg:
-      path: .raxos-core/development/tasks/export-design-tokens-dtcg.md
+    exportar-design-tokens-dtcg:
+      path: .raxos-core/development/tasks/exportar-design-tokens-dtcg.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -2035,8 +2035,8 @@ entities:
         extensionPoints: []
       checksum: sha256:8819918bd7c4b6b0b0b0aadd66f5aecb2d6ca0b949206c16cb497d6d1d7a72f9
       lastVerified: '2026-03-11T00:48:55.829Z'
-    extend-pattern:
-      path: .raxos-core/development/tasks/extend-pattern.md
+    estender-padrao:
+      path: .raxos-core/development/tasks/estender-padrao.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -2059,13 +2059,13 @@ entities:
         extensionPoints: []
       checksum: sha256:7eaccc1d33f806bbcd2e7a90e701d6c88c00e4e98f14c14b4f705ff618ef17f8
       lastVerified: '2026-03-11T00:48:55.830Z'
-    extract-patterns:
-      path: .raxos-core/development/tasks/extract-patterns.md
+    extrair-padroes:
+      path: .raxos-core/development/tasks/extrair-padroes.md
       layer: L2
       type: task
       purpose: >-
         Extract and document code patterns from the codebase. Analyzes code via AST and regex to detect common patterns
-        used in the project, generating a `patterns.md` file that serves as a reference for agen
+        used in the project, generating a `padroes.md` file that serves as a reference for agen
       keywords:
         - extract
         - patterns
@@ -2083,8 +2083,8 @@ entities:
         extensionPoints: []
       checksum: sha256:aa8981c254d00a76c66c6c4f9569b0be1785f4537137ee23129049abae92f3b4
       lastVerified: '2026-03-11T00:48:55.830Z'
-    extract-tokens:
-      path: .raxos-core/development/tasks/extract-tokens.md
+    extrair-tokens:
+      path: .raxos-core/development/tasks/extrair-tokens.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -2109,8 +2109,8 @@ entities:
         extensionPoints: []
       checksum: sha256:8266d4caf51507fe82510c04a54b6a33c7e2d1f10862e4e242f009b214edd7ee
       lastVerified: '2026-03-11T00:48:55.830Z'
-    facilitate-brainstorming-session:
-      path: .raxos-core/development/tasks/facilitate-brainstorming-session.md
+    facilitar-sessao-brainstorming:
+      path: .raxos-core/development/tasks/facilitar-sessao-brainstorming.md
       layer: L2
       type: task
       purpose: >-
@@ -2134,8 +2134,8 @@ entities:
         extensionPoints: []
       checksum: sha256:c351428e7aa1af079046bbf357af98668675943fd13920b98b7ecfd9f87a6081
       lastVerified: '2026-03-11T00:48:55.830Z'
-    generate-ai-frontend-prompt:
-      path: .raxos-core/development/tasks/generate-ai-frontend-prompt.md
+    gerar-prompt-frontend-ia:
+      path: .raxos-core/development/tasks/gerar-prompt-frontend-ia.md
       layer: L2
       type: task
       purpose: >-
@@ -2166,8 +2166,8 @@ entities:
         extensionPoints: []
       checksum: sha256:d4c2abf28b065922f1e67c95fa2a69dd792c9828c6dd31d2fc173a5361b021aa
       lastVerified: '2026-03-11T00:48:55.830Z'
-    generate-documentation:
-      path: .raxos-core/development/tasks/generate-documentation.md
+    gerar-documentacao:
+      path: .raxos-core/development/tasks/gerar-documentacao.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -2177,7 +2177,7 @@ entities:
         - pattern
         - library
       usedBy:
-        - run-design-system-pipeline
+        - rodar-pipeline-design-system
         - ux-design-expert
       dependencies:
         - component-generator.js
@@ -2192,8 +2192,8 @@ entities:
         extensionPoints: []
       checksum: sha256:ec03841e1f72b8b55a156e03a7d6ef061f0cf942beb7d66f61d3bf6bdbaaa93b
       lastVerified: '2026-03-11T00:48:55.830Z'
-    generate-migration-strategy:
-      path: .raxos-core/development/tasks/generate-migration-strategy.md
+    gerar-estrategia-migracao:
+      path: .raxos-core/development/tasks/gerar-estrategia-migracao.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -2217,8 +2217,8 @@ entities:
         extensionPoints: []
       checksum: sha256:9a944f9294553cad38c4e2a13143388a48dc330667e5b1b04dfcd1f5a2644541
       lastVerified: '2026-03-11T00:48:55.830Z'
-    generate-shock-report:
-      path: .raxos-core/development/tasks/generate-shock-report.md
+    gerar-relatorio-impacto:
+      path: .raxos-core/development/tasks/gerar-relatorio-impacto.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -2242,8 +2242,8 @@ entities:
         extensionPoints: []
       checksum: sha256:04ebdca5f8bad14504f76d3e1fde4b426a4cd4ce8fe8dc4f9391f3c711bb6970
       lastVerified: '2026-03-11T00:48:55.831Z'
-    github-devops-github-pr-automation:
-      path: .raxos-core/development/tasks/github-devops-github-pr-automation.md
+    holt-automacao-pr:
+      path: .raxos-core/development/tasks/holt-automacao-pr.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -2252,9 +2252,9 @@ entities:
         - devops
         - pr
         - automation
-        - github-pr-automation.md
+        - github-automacao-pr.md
       usedBy:
-        - resolve-github-issue
+        - resolver-issue-github
         - devops
       dependencies:
         - repository-detector
@@ -2275,8 +2275,8 @@ entities:
         extensionPoints: []
       checksum: sha256:2149c952074e661e77cfe6caa1bc2cb7366c930c9782eb308a8513a54f3d1629
       lastVerified: '2026-03-11T00:48:55.831Z'
-    github-devops-pre-push-quality-gate:
-      path: .raxos-core/development/tasks/github-devops-pre-push-quality-gate.md
+    holt-gate-pre-push:
+      path: .raxos-core/development/tasks/holt-gate-pre-push.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -2289,8 +2289,8 @@ entities:
         - gate
         - pre-push-quality-gate.md
       usedBy:
-        - publish-npm
-        - resolve-github-issue
+        - publicar-npm
+        - resolver-issue-github
         - devops
       dependencies:
         - repository-detector
@@ -2307,8 +2307,8 @@ entities:
         extensionPoints: []
       checksum: sha256:3709049cefce2dc03f54a16830114e67fa6b4cf37f0f999638d5d1521f0979d8
       lastVerified: '2026-03-11T00:48:55.831Z'
-    github-devops-repository-cleanup:
-      path: .raxos-core/development/tasks/github-devops-repository-cleanup.md
+    holt-limpeza-repositorio:
+      path: .raxos-core/development/tasks/holt-limpeza-repositorio.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -2333,8 +2333,8 @@ entities:
         extensionPoints: []
       checksum: sha256:34135e86820be5218daf7031f4daa115d6ef9a727c7c0cb3a6f28c59f8e694c1
       lastVerified: '2026-03-11T00:48:55.831Z'
-    github-devops-version-management:
-      path: .raxos-core/development/tasks/github-devops-version-management.md
+    holt-gestao-versoes:
+      path: .raxos-core/development/tasks/holt-gestao-versoes.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -2360,8 +2360,8 @@ entities:
         extensionPoints: []
       checksum: sha256:1e217bea7df36731cfa5c3fb5a3b97399a57fef5989e59c303c3163bb3e5ecd7
       lastVerified: '2026-03-11T00:48:55.831Z'
-    github-issue-triage:
-      path: .raxos-core/development/tasks/github-issue-triage.md
+    triagem-issues-github:
+      path: .raxos-core/development/tasks/triagem-issues-github.md
       layer: L2
       type: task
       purpose: '```bash'
@@ -2382,7 +2382,7 @@ entities:
       checksum: sha256:61178caa7bc647dcae5e53d3f0515d6dab0cdc927e245b2db5844dc35d9e3d6f
       lastVerified: '2026-03-11T00:48:55.831Z'
     gotcha:
-      path: .raxos-core/development/tasks/gotcha.md
+      path: .raxos-core/development/tasks/pegadinha.md
       layer: L2
       type: task
       purpose: Add a gotcha (known issue/workaround) manually to the project's gotchas memory.
@@ -2407,7 +2407,7 @@ entities:
       checksum: sha256:a9117d8a4c85c1be044975d829c936be0037c1751ef42b0fb2d19861702aecc6
       lastVerified: '2026-03-11T00:48:55.831Z'
     gotchas:
-      path: .raxos-core/development/tasks/gotchas.md
+      path: .raxos-core/development/tasks/pegadinhas.md
       layer: L2
       type: task
       purpose: List and search known gotchas (issues and workarounds) from the project's gotchas memory.
@@ -2416,7 +2416,7 @@ entities:
         - 'task:'
         - list
       usedBy:
-        - document-gotchas
+        - documentar-pegadinhas
         - gotcha
         - dev
       dependencies:
@@ -2432,8 +2432,8 @@ entities:
         extensionPoints: []
       checksum: sha256:ecf526697d6c55416aaea97939cd2002e8f32eaa7001d31e823d7766688d2bf5
       lastVerified: '2026-03-11T00:48:55.832Z'
-    ids-governor:
-      path: .raxos-core/development/tasks/ids-governor.md
+    ids-governanca:
+      path: .raxos-core/development/tasks/ids-governanca.md
       layer: L2
       type: task
       purpose: '** Execute IDS Framework Governor commands (*ids query, *ids health, *ids stats, *ids impact)'
@@ -2456,8 +2456,8 @@ entities:
         extensionPoints: []
       checksum: sha256:cfb1aefffdf2db0d35cae8fdde2f5afbcea62b9b616e78a43390756c9b8e6b9c
       lastVerified: '2026-03-11T00:48:55.832Z'
-    ids-health:
-      path: .raxos-core/development/tasks/ids-health.md
+    ids-saude:
+      path: .raxos-core/development/tasks/ids-saude.md
       layer: L2
       type: task
       purpose: Run a self-healing health check on the IDS entity registry to detect and auto-fix data integrity issues.
@@ -2479,8 +2479,8 @@ entities:
         extensionPoints: []
       checksum: sha256:d5196b3741fb537707e1a99c71514e439447121df500002644dfebe43da4a70f
       lastVerified: '2026-03-11T00:48:55.832Z'
-    ids-query:
-      path: .raxos-core/development/tasks/ids-query.md
+    ids-consulta:
+      path: .raxos-core/development/tasks/ids-consulta.md
       layer: L2
       type: task
       purpose: >-
@@ -2503,8 +2503,8 @@ entities:
         extensionPoints: []
       checksum: sha256:c15596fdfc0bf86e4b6053313e7e91195c073d6c9066df4d626c5a3e2c13e99b
       lastVerified: '2026-03-11T00:48:55.832Z'
-    improve-self:
-      path: .raxos-core/development/tasks/improve-self.md
+    auto-melhorar:
+      path: .raxos-core/development/tasks/auto-melhorar.md
       layer: L2
       type: task
       purpose: >-
@@ -2513,7 +2513,7 @@ entities:
       keywords:
         - improve
         - self
-        - improve-self
+        - auto-melhorar
       usedBy:
         - raxos
       dependencies:
@@ -2537,8 +2537,8 @@ entities:
         extensionPoints: []
       checksum: sha256:ccabfaad3cdba01a151b313afdf0e1c41c8a981ec2140531f24500149b4a7646
       lastVerified: '2026-03-11T00:48:55.832Z'
-    index-docs:
-      path: .raxos-core/development/tasks/index-docs.md
+    indexar-docs:
+      path: .raxos-core/development/tasks/indexar-docs.md
       layer: L2
       type: task
       purpose: >-
@@ -2568,8 +2568,8 @@ entities:
         extensionPoints: []
       checksum: sha256:d8553b437ad8a4dc9dc37bd38939164ee0d0f76f2bb46d30a8318cf4413415f5
       lastVerified: '2026-03-11T00:48:55.833Z'
-    init-project-status:
-      path: .raxos-core/development/tasks/init-project-status.md
+    iniciar-status-projeto:
+      path: .raxos-core/development/tasks/iniciar-status-projeto.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -2577,7 +2577,7 @@ entities:
         - init
         - project
         - status
-        - init-project-status
+        - iniciar-status-projeto
       usedBy: []
       dependencies:
         - project-status-loader
@@ -2596,8 +2596,8 @@ entities:
         extensionPoints: []
       checksum: sha256:0c2f801d30da8f926542e8d29507886cb79ec324e717c75607b9fbb5555dc16b
       lastVerified: '2026-03-11T00:48:55.833Z'
-    integrate-squad:
-      path: .raxos-core/development/tasks/integrate-squad.md
+    integrar-squad:
+      path: .raxos-core/development/tasks/integrar-squad.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -2618,8 +2618,8 @@ entities:
         extensionPoints: []
       checksum: sha256:c1dbded4048033ea0a5f10c8bb53e045e14930d8442a1bf35c67bb16c0c8939a
       lastVerified: '2026-03-11T00:48:55.833Z'
-    kb-mode-interaction:
-      path: .raxos-core/development/tasks/kb-mode-interaction.md
+    interacao-modo-kb:
+      path: .raxos-core/development/tasks/interacao-modo-kb.md
       layer: L2
       type: task
       purpose: >-
@@ -2648,15 +2648,15 @@ entities:
         extensionPoints: []
       checksum: sha256:73ef3d164b2576f80f37bfc5bc6ea2276a59778f9bcc41a77fd288fab7f2e61f
       lastVerified: '2026-03-11T00:48:55.834Z'
-    learn-patterns:
-      path: .raxos-core/development/tasks/learn-patterns.md
+    aprender-padroes:
+      path: .raxos-core/development/tasks/aprender-padroes.md
       layer: L2
       type: task
       purpose: Learn patterns from successful modifications to improve future meta-agent suggestions and automation.
       keywords:
         - learn
         - patterns
-        - learn-patterns
+        - aprender-padroes
       usedBy: []
       dependencies:
         - pattern-learner
@@ -2674,15 +2674,15 @@ entities:
         extensionPoints: []
       checksum: sha256:0042edaa7d638aa4e476607d026a406411a6b9177f3a29a25d78773ee27e9c0f
       lastVerified: '2026-03-11T00:48:55.834Z'
-    list-mcps:
-      path: .raxos-core/development/tasks/list-mcps.md
+    listar-mcps:
+      path: .raxos-core/development/tasks/listar-mcps.md
       layer: L2
       type: task
       purpose: Display all MCP servers configured in Docker MCP Toolkit with their status and tools.
       keywords:
         - list
         - mcps
-        - list-mcps
+        - listar-mcps
       usedBy:
         - devops
       dependencies: []
@@ -2695,25 +2695,25 @@ entities:
         extensionPoints: []
       checksum: sha256:c2eca1a9c8d0be7c83a3e2eea59b33155bf7955f534eb0b36b27ed3852ea7dd1
       lastVerified: '2026-03-11T00:48:55.834Z'
-    list-worktrees:
-      path: .raxos-core/development/tasks/list-worktrees.md
+    listar-worktrees:
+      path: .raxos-core/development/tasks/listar-worktrees.md
       layer: L2
       type: task
-      purpose: list-worktrees
+      purpose: listar-worktrees
       keywords:
         - list
         - worktrees
-        - list-worktrees
+        - listar-worktrees
       usedBy:
-        - create-worktree
-        - remove-worktree
+        - criar-worktree
+        - remover-worktree
         - dev
         - devops
       dependencies:
         - worktree-manager
-        - create-worktree
-        - remove-worktree
-        - cleanup-worktrees
+        - criar-worktree
+        - remover-worktree
+        - limpar-worktrees
         - devops
       externalDeps: []
       plannedDeps: []
@@ -2724,8 +2724,8 @@ entities:
         extensionPoints: []
       checksum: sha256:a29055766b289c22597532b5623e6e56dbbf6ca8d59193da6e6a0159213cb00b
       lastVerified: '2026-03-11T00:48:55.834Z'
-    mcp-workflow:
-      path: .raxos-core/development/tasks/mcp-workflow.md
+    workflow-mcp:
+      path: .raxos-core/development/tasks/workflow-mcp.md
       layer: L2
       type: task
       purpose: What does this workflow do?
@@ -2738,7 +2738,7 @@ entities:
       dependencies: []
       externalDeps: []
       plannedDeps:
-        - 'Template: .raxos-core/product/templates/mcp-workflow.js'
+        - 'Template: .raxos-core/product/templates/workflow-mcp.js'
       lifecycle: experimental
       adaptability:
         score: 0.8
@@ -2746,17 +2746,17 @@ entities:
         extensionPoints: []
       checksum: sha256:4c09227efc590cc68ae9d32fe010de2dd8db621a2102b36d92a6fbb30f8f27cf
       lastVerified: '2026-03-11T00:48:55.834Z'
-    merge-worktree:
-      path: .raxos-core/development/tasks/merge-worktree.md
+    mesclar-worktree:
+      path: .raxos-core/development/tasks/mesclar-worktree.md
       layer: L2
       type: task
       purpose: Complete worktree workflow by merging changes back to base branch.
       keywords:
         - merge
         - worktree
-        - merge-worktree
+        - mesclar-worktree
       usedBy:
-        - create-worktree
+        - criar-worktree
         - devops
       dependencies: []
       externalDeps: []
@@ -2768,8 +2768,8 @@ entities:
         extensionPoints: []
       checksum: sha256:e33a96e1961bbaba60f2258f4a98b8c9d384754a07eba705732f41d61ed2d4f4
       lastVerified: '2026-03-11T00:48:55.834Z'
-    modify-agent:
-      path: .raxos-core/development/tasks/modify-agent.md
+    modificar-agente:
+      path: .raxos-core/development/tasks/modificar-agente.md
       layer: L2
       type: task
       purpose: >-
@@ -2796,8 +2796,8 @@ entities:
         extensionPoints: []
       checksum: sha256:74e6ef74967508f8a05cfc629bac7d5ffd5bd67c7d598cc623fd426442049824
       lastVerified: '2026-03-11T00:48:55.834Z'
-    modify-task:
-      path: .raxos-core/development/tasks/modify-task.md
+    modificar-task:
+      path: .raxos-core/development/tasks/modificar-task.md
       layer: L2
       type: task
       purpose: >-
@@ -2822,8 +2822,8 @@ entities:
         extensionPoints: []
       checksum: sha256:e81346cb686226a2bca0657e9c6367adcbf76d6cbd5d81cc892702c3a655d96a
       lastVerified: '2026-03-11T00:48:55.834Z'
-    modify-workflow:
-      path: .raxos-core/development/tasks/modify-workflow.md
+    modificar-workflow:
+      path: .raxos-core/development/tasks/modificar-workflow.md
       layer: L2
       type: task
       purpose: >-
@@ -2850,7 +2850,7 @@ entities:
       checksum: sha256:7cbfc3488912240b0782d116b27c5410d724c7822f94efe6cd64df954c3b4b50
       lastVerified: '2026-03-11T00:48:55.835Z'
     next:
-      path: .raxos-core/development/tasks/next.md
+      path: .raxos-core/development/tasks/proxima.md
       layer: L2
       type: task
       purpose: >-
@@ -2875,15 +2875,15 @@ entities:
         extensionPoints: []
       checksum: sha256:f3f685218c1df95ef399a9ba3c8ea7c29607e591acc2a7fbc2847a2883f08e02
       lastVerified: '2026-03-11T00:48:55.835Z'
-    orchestrate-resume:
-      path: .raxos-core/development/tasks/orchestrate-resume.md
+    orquestrar-retomar:
+      path: .raxos-core/development/tasks/orquestrar-retomar.md
       layer: L2
       type: task
       purpose: Resume orchestrator execution from saved state
       keywords:
         - orchestrate
         - resume
-        - \*orchestrate-resume
+        - \*orquestrar-retomar
         - command
       usedBy: []
       dependencies: []
@@ -2896,15 +2896,15 @@ entities:
         extensionPoints: []
       checksum: sha256:c15ca8e699269246cc48a581ca6a956acf6ba9b717024274836d6447cfbccc76
       lastVerified: '2026-03-11T00:48:55.835Z'
-    orchestrate-status:
-      path: .raxos-core/development/tasks/orchestrate-status.md
+    orquestrar-status:
+      path: .raxos-core/development/tasks/orquestrar-status.md
       layer: L2
       type: task
       purpose: Show orchestrator status for a story
       keywords:
         - orchestrate
         - status
-        - \*orchestrate-status
+        - \*orquestrar-status
         - command
       usedBy: []
       dependencies: []
@@ -2917,15 +2917,15 @@ entities:
         extensionPoints: []
       checksum: sha256:fe47c904e6329f758c001f6cc56383ea32059ce988c3d190e8d6ebcc42376ec9
       lastVerified: '2026-03-11T00:48:55.835Z'
-    orchestrate-stop:
-      path: .raxos-core/development/tasks/orchestrate-stop.md
+    orquestrar-parar:
+      path: .raxos-core/development/tasks/orquestrar-parar.md
       layer: L2
       type: task
       purpose: Stop orchestrator execution for a story
       keywords:
         - orchestrate
         - stop
-        - \*orchestrate-stop
+        - \*orquestrar-parar
         - command
       usedBy: []
       dependencies: []
@@ -2939,7 +2939,7 @@ entities:
       checksum: sha256:87f82b66a711ed468ea2f97ce5201469c2990010fed95ddbd975bb8ab49a3547
       lastVerified: '2026-03-11T00:48:55.835Z'
     orchestrate:
-      path: .raxos-core/development/tasks/orchestrate.md
+      path: .raxos-core/development/tasks/orquestrar.md
       layer: L2
       type: task
       purpose: Start full ADE pipeline for a story
@@ -2959,7 +2959,7 @@ entities:
       checksum: sha256:ca30ad1efa28ea5c7eeebd07f944fa0202ab9522ae6c32c8a19ca9ff2d30a8ce
       lastVerified: '2026-03-11T00:48:55.835Z'
     patterns:
-      path: .raxos-core/development/tasks/patterns.md
+      path: .raxos-core/development/tasks/padroes.md
       layer: L2
       type: task
       purpose: >-
@@ -2982,8 +2982,8 @@ entities:
         extensionPoints: []
       checksum: sha256:99dc215422f88e1dafa138e577c2c96bc65cf9657ca99b9ca00e72b3d17ec843
       lastVerified: '2026-03-11T00:48:55.835Z'
-    plan-create-context:
-      path: .raxos-core/development/tasks/plan-create-context.md
+    plano-criar-contexto:
+      path: .raxos-core/development/tasks/plano-criar-contexto.md
       layer: L2
       type: task
       purpose: >-
@@ -3013,8 +3013,8 @@ entities:
         extensionPoints: []
       checksum: sha256:2374473d1984288dc37c80c298fc564facadf0b8b886b8a98520c8b39c9bc82a
       lastVerified: '2026-03-11T00:48:55.835Z'
-    plan-create-implementation:
-      path: .raxos-core/development/tasks/plan-create-implementation.md
+    plano-criar-implementacao:
+      path: .raxos-core/development/tasks/plano-criar-implementacao.md
       layer: L2
       type: task
       purpose: >-
@@ -3042,8 +3042,8 @@ entities:
         extensionPoints: []
       checksum: sha256:3c186ead114afe21638b933d2e312538ed3a7bb9ee3dfee0ee0dc86fcc0025cc
       lastVerified: '2026-03-11T00:48:55.835Z'
-    plan-execute-subtask:
-      path: .raxos-core/development/tasks/plan-execute-subtask.md
+    plano-executar-subtask:
+      path: .raxos-core/development/tasks/plano-executar-subtask.md
       layer: L2
       type: task
       purpose: >-
@@ -3056,7 +3056,7 @@ entities:
         - (coder
         - agent)
       usedBy:
-        - build-autonomous
+        - construir-autonomo
         - dev
       dependencies:
         - plan-tracker
@@ -3073,8 +3073,8 @@ entities:
         extensionPoints: []
       checksum: sha256:a6c9c283579d0b5d3f337816ed192f4dda99c3634ac55da98fa0c0d332e4d963
       lastVerified: '2026-03-11T00:48:55.836Z'
-    po-backlog-add:
-      path: .raxos-core/development/tasks/po-backlog-add.md
+    eden-backlog-adicionar:
+      path: .raxos-core/development/tasks/eden-backlog-adicionar.md
       layer: L2
       type: task
       purpose: '** Add item to story backlog (follow-up, technical debt, or enhancement)'
@@ -3100,8 +3100,8 @@ entities:
         extensionPoints: []
       checksum: sha256:6f553ba9bf2638c183c4a59caa56d73baa641263080125ed0f9d87a18e9f376f
       lastVerified: '2026-03-11T00:48:55.836Z'
-    po-close-story:
-      path: .raxos-core/development/tasks/po-close-story.md
+    eden-fechar-story:
+      path: .raxos-core/development/tasks/eden-fechar-story.md
       layer: L2
       type: task
       purpose: '** Close a completed story, update epic/backlog, and suggest next story'
@@ -3113,7 +3113,7 @@ entities:
       usedBy:
         - po
       dependencies:
-        - validate-next-story
+        - validar-proxima-story
         - po
         - pm
         - sm
@@ -3126,8 +3126,8 @@ entities:
         extensionPoints: []
       checksum: sha256:df93883e8af967351586dff250f79748008f6dc2ac15b78ac85715023a8d3ba4
       lastVerified: '2026-03-11T00:48:55.836Z'
-    po-manage-story-backlog:
-      path: .raxos-core/development/tasks/po-manage-story-backlog.md
+    eden-gerenciar-backlog:
+      path: .raxos-core/development/tasks/eden-gerenciar-backlog.md
       layer: L2
       type: task
       purpose: 'The Story Backlog provides a centralized, structured way to:'
@@ -3154,8 +3154,8 @@ entities:
         extensionPoints: []
       checksum: sha256:ed619e87c9753428eaea969d05d046b7f26af4f825d792ffcf026dc4f475b6e5
       lastVerified: '2026-03-11T00:48:55.836Z'
-    po-pull-story-from-clickup:
-      path: .raxos-core/development/tasks/po-pull-story-from-clickup.md
+    eden-puxar-story-clickup:
+      path: .raxos-core/development/tasks/eden-puxar-story-clickup.md
       layer: L2
       type: task
       purpose: >-
@@ -3185,8 +3185,8 @@ entities:
         extensionPoints: []
       checksum: sha256:27fa2887a3da901319bafd7bd714c0abb31c638554aecaf924d412d25a7072bc
       lastVerified: '2026-03-11T00:48:55.836Z'
-    po-pull-story:
-      path: .raxos-core/development/tasks/po-pull-story.md
+    eden-puxar-story:
+      path: .raxos-core/development/tasks/eden-puxar-story.md
       layer: L2
       type: task
       purpose: '** Pull story updates from the configured PM tool to check for external changes.'
@@ -3212,8 +3212,8 @@ entities:
         extensionPoints: []
       checksum: sha256:d6f23501d4f35011fddf5242ed739208e9ec4d767210cd961e6d48373f33a2a3
       lastVerified: '2026-03-11T00:48:55.836Z'
-    po-stories-index:
-      path: .raxos-core/development/tasks/po-stories-index.md
+    eden-indice-stories:
+      path: .raxos-core/development/tasks/eden-indice-stories.md
       layer: L2
       type: task
       purpose: '** Regenerate story index from docs/stories/ directory'
@@ -3240,8 +3240,8 @@ entities:
         extensionPoints: []
       checksum: sha256:9e078929826bdec66e9cddbc9f0883568d32cc130e119e3a1da3345b54121dd3
       lastVerified: '2026-03-11T00:48:55.836Z'
-    po-sync-story-to-clickup:
-      path: .raxos-core/development/tasks/po-sync-story-to-clickup.md
+    eden-sincronizar-story-clickup:
+      path: .raxos-core/development/tasks/eden-sincronizar-story-clickup.md
       layer: L2
       type: task
       purpose: >-
@@ -3271,8 +3271,8 @@ entities:
         extensionPoints: []
       checksum: sha256:03f25fea39d33c6f4febd1dfd467b643bef5cd3d89ceb4766282c173ce810698
       lastVerified: '2026-03-11T00:48:55.837Z'
-    po-sync-story:
-      path: .raxos-core/development/tasks/po-sync-story.md
+    eden-sincronizar-story:
+      path: .raxos-core/development/tasks/eden-sincronizar-story.md
       layer: L2
       type: task
       purpose: >-
@@ -3300,8 +3300,8 @@ entities:
         extensionPoints: []
       checksum: sha256:67c5e1b02c0d499f12c6727d88a18407f926f440741fb5f8f6e2afa937adec2e
       lastVerified: '2026-03-11T00:48:55.837Z'
-    pr-automation:
-      path: .raxos-core/development/tasks/pr-automation.md
+    automacao-pr:
+      path: .raxos-core/development/tasks/automacao-pr.md
       layer: L2
       type: task
       purpose: >-
@@ -3330,8 +3330,8 @@ entities:
         extensionPoints: []
       checksum: sha256:90bba47136ccc37c74454a4537728b958955fd487e46e3b8dca869b994c8d1c1
       lastVerified: '2026-03-11T00:48:55.837Z'
-    propose-modification:
-      path: .raxos-core/development/tasks/propose-modification.md
+    propor-modificacao:
+      path: .raxos-core/development/tasks/propor-modificacao.md
       layer: L2
       type: task
       purpose: Create and submit modification proposals for collaborative review and approval within the RAXOS framework.
@@ -3360,8 +3360,8 @@ entities:
         extensionPoints: []
       checksum: sha256:fa340dc0749f40ba7f1ed12ebe107c53f212f764cf7318ee7a816d059528f69e
       lastVerified: '2026-03-11T00:48:55.837Z'
-    publish-npm:
-      path: .raxos-core/development/tasks/publish-npm.md
+    publicar-npm:
+      path: .raxos-core/development/tasks/publicar-npm.md
       layer: L2
       type: task
       purpose: 'Safe, validated npm publishing using a two-phase release strategy:'
@@ -3374,8 +3374,8 @@ entities:
         - latest
       usedBy: []
       dependencies:
-        - release-management
-        - github-devops-pre-push-quality-gate
+        - gestao-releases
+        - holt-gate-pre-push
         - release-checklist
       externalDeps: []
       plannedDeps: []
@@ -3386,8 +3386,8 @@ entities:
         extensionPoints: []
       checksum: sha256:d69f833690fd01256c9b99cc7bd7bb67704f5894ffa9171af7cb94253ecd98cd
       lastVerified: '2026-03-11T00:48:55.837Z'
-    qa-after-creation:
-      path: .raxos-core/development/tasks/qa-after-creation.md
+    vera-pos-criacao:
+      path: .raxos-core/development/tasks/vera-pos-criacao.md
       layer: L2
       type: task
       purpose: '** Automatic quality assurance check after squad/component creation (includes operational completeness)'
@@ -3407,8 +3407,8 @@ entities:
         extensionPoints: []
       checksum: sha256:e9f6ceff7a0bc00d4fc035e890b7f1178c6ea43f447d135774b46a00713450e6
       lastVerified: '2026-03-11T00:48:55.837Z'
-    qa-backlog-add-followup:
-      path: .raxos-core/development/tasks/qa-backlog-add-followup.md
+    vera-backlog-followup:
+      path: .raxos-core/development/tasks/vera-backlog-followup.md
       layer: L2
       type: task
       purpose: '** Add follow-up item from QA review to backlog'
@@ -3437,8 +3437,8 @@ entities:
         extensionPoints: []
       checksum: sha256:167e6f253eaf69e5751c294eec6a677153996b148ce70ba242506c2812f41535
       lastVerified: '2026-03-11T00:48:55.837Z'
-    qa-browser-console-check:
-      path: .raxos-core/development/tasks/qa-browser-console-check.md
+    vera-verificar-console:
+      path: .raxos-core/development/tasks/vera-verificar-console.md
       layer: L2
       type: task
       purpose: Automated console capture
@@ -3460,8 +3460,8 @@ entities:
         extensionPoints: []
       checksum: sha256:deddbb5aed026e5b8b4d100a84baea6f4f85b3a249e56033f6e35e7ac08e2f80
       lastVerified: '2026-03-11T00:48:55.838Z'
-    qa-create-fix-request:
-      path: .raxos-core/development/tasks/qa-create-fix-request.md
+    vera-criar-pedido-correcao:
+      path: .raxos-core/development/tasks/vera-criar-pedido-correcao.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -3473,9 +3473,9 @@ entities:
         - task
       usedBy:
         - qa
-        - qa-loop
+        - loop-qualidade
       dependencies:
-        - qa-review-story
+        - vera-revisar-story
         - dev
         - qa
       externalDeps: []
@@ -3489,8 +3489,8 @@ entities:
         extensionPoints: []
       checksum: sha256:709ed6f4c0260bf95e9801e22ef75f2b02958f967aaf6b1b6ffc4b7ee34b3e03
       lastVerified: '2026-03-11T00:48:55.838Z'
-    qa-evidence-requirements:
-      path: .raxos-core/development/tasks/qa-evidence-requirements.md
+    vera-requisitos-evidencia:
+      path: .raxos-core/development/tasks/vera-requisitos-evidencia.md
       layer: L2
       type: task
       purpose: '''Screenshot, log, or reproduction steps of the bug'''
@@ -3512,8 +3512,8 @@ entities:
         extensionPoints: []
       checksum: sha256:cfa30b79bf1eac27511c94de213dbae761f3fb5544da07cc38563bcbd9187569
       lastVerified: '2026-03-11T00:48:55.838Z'
-    qa-false-positive-detection:
-      path: .raxos-core/development/tasks/qa-false-positive-detection.md
+    vera-detectar-falsos-positivos:
+      path: .raxos-core/development/tasks/vera-detectar-falsos-positivos.md
       layer: L2
       type: task
       purpose: '"Change looks like it fixes the bug but doesn''t actually address root cause"'
@@ -3536,8 +3536,8 @@ entities:
         extensionPoints: []
       checksum: sha256:f1a816365c588e7521617fc3aa7435e6f08d1ed06f4f51cce86f9529901d86ce
       lastVerified: '2026-03-11T00:48:55.838Z'
-    qa-fix-issues:
-      path: .raxos-core/development/tasks/qa-fix-issues.md
+    vera-corrigir-issues:
+      path: .raxos-core/development/tasks/vera-corrigir-issues.md
       layer: L2
       type: task
       purpose: >-
@@ -3566,8 +3566,8 @@ entities:
         extensionPoints: []
       checksum: sha256:b5db49f2709dbe27bb50d68f46f48b2d1c9a6b176a6025158d8f299e552eb2c3
       lastVerified: '2026-03-11T00:48:55.838Z'
-    qa-gate:
-      path: .raxos-core/development/tasks/qa-gate.md
+    vera-gate:
+      path: .raxos-core/development/tasks/vera-gate.md
       layer: L2
       type: task
       purpose: >-
@@ -3576,7 +3576,7 @@ entities:
       keywords:
         - qa
         - gate
-        - qa-gate
+        - vera-gate
       usedBy:
         - qa
       dependencies:
@@ -3596,8 +3596,8 @@ entities:
         extensionPoints: []
       checksum: sha256:25fc098d7c71554836925632c4a3f99aff9ade392e1ab1c669ae0983f49c6070
       lastVerified: '2026-03-11T00:48:55.838Z'
-    qa-generate-tests:
-      path: .raxos-core/development/tasks/qa-generate-tests.md
+    vera-gerar-testes:
+      path: .raxos-core/development/tasks/vera-gerar-testes.md
       layer: L2
       type: task
       purpose: >-
@@ -3631,8 +3631,8 @@ entities:
         extensionPoints: []
       checksum: sha256:245885950328b086ffbe9320bba2e814b3f6b5e3e5342bac904ccd814d4e8519
       lastVerified: '2026-03-11T00:48:55.838Z'
-    qa-library-validation:
-      path: .raxos-core/development/tasks/qa-library-validation.md
+    vera-validar-bibliotecas:
+      path: .raxos-core/development/tasks/vera-validar-bibliotecas.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -3654,8 +3654,8 @@ entities:
         extensionPoints: []
       checksum: sha256:366df913fe32f08ec4bf883c4b6f9781af22cc4bfa23ce25cfdbe56f562b013e
       lastVerified: '2026-03-11T00:48:55.839Z'
-    qa-migration-validation:
-      path: .raxos-core/development/tasks/qa-migration-validation.md
+    vera-validar-migrations:
+      path: .raxos-core/development/tasks/vera-validar-migrations.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -3676,8 +3676,8 @@ entities:
         extensionPoints: []
       checksum: sha256:2f855a1b918066755b8b16d0db7c347b32df372996217542905713459eb29bc4
       lastVerified: '2026-03-11T00:48:55.839Z'
-    qa-nfr-assess:
-      path: .raxos-core/development/tasks/qa-nfr-assess.md
+    vera-avaliar-nfr:
+      path: .raxos-core/development/tasks/vera-avaliar-nfr.md
       layer: L2
       type: task
       purpose: 'Assess non-functional requirements for a story and generate:'
@@ -3701,8 +3701,8 @@ entities:
         extensionPoints: []
       checksum: sha256:f2816ad58335c6d3b68bfc18d95f58b75358f8cb2cab844c7712ef36635a5e37
       lastVerified: '2026-03-11T00:48:55.839Z'
-    qa-review-build:
-      path: .raxos-core/development/tasks/qa-review-build.md
+    vera-revisar-build:
+      path: .raxos-core/development/tasks/vera-revisar-construir.md
       layer: L2
       type: task
       purpose: >-
@@ -3731,8 +3731,8 @@ entities:
         extensionPoints: []
       checksum: sha256:9fcc1fd52b5cd18cf0039478c817e17aacf93e09f3e06de4ed308dc36075b5d5
       lastVerified: '2026-03-11T00:48:55.839Z'
-    qa-review-proposal:
-      path: .raxos-core/development/tasks/qa-review-proposal.md
+    vera-revisar-proposta:
+      path: .raxos-core/development/tasks/vera-revisar-proposta.md
       layer: L2
       type: task
       purpose: Review and provide feedback on modification proposals submitted through the collaborative modification system.
@@ -3762,8 +3762,8 @@ entities:
         extensionPoints: []
       checksum: sha256:928c0c1929f9935966ba24c27e590ae98b402095f3f54de6aa209d0e5ec9220c
       lastVerified: '2026-03-11T00:48:55.839Z'
-    qa-review-story:
-      path: .raxos-core/development/tasks/qa-review-story.md
+    vera-revisar-story:
+      path: .raxos-core/development/tasks/vera-revisar-story.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -3773,9 +3773,9 @@ entities:
         - story
         - review-story
       usedBy:
-        - qa-create-fix-request
+        - vera-criar-pedido-correcao
         - qa
-        - qa-loop
+        - loop-qualidade
       dependencies:
         - qa
         - dev
@@ -3792,8 +3792,8 @@ entities:
         extensionPoints: []
       checksum: sha256:cc3e189824c656ff6ed2db04bd0a2a03d6293bccbec7e9b7a321daf64b9f1563
       lastVerified: '2026-03-11T00:48:55.840Z'
-    qa-risk-profile:
-      path: .raxos-core/development/tasks/qa-risk-profile.md
+    vera-perfil-risco:
+      path: .raxos-core/development/tasks/vera-perfil-risco.md
       layer: L2
       type: task
       purpose: >-
@@ -3819,8 +3819,8 @@ entities:
         extensionPoints: []
       checksum: sha256:69b2b6edb38330234766bef8ed3c27469843e88fb30e130837922541c717432d
       lastVerified: '2026-03-11T00:48:55.840Z'
-    qa-run-tests:
-      path: .raxos-core/development/tasks/qa-run-tests.md
+    vera-rodar-testes:
+      path: .raxos-core/development/tasks/vera-rodar-testes.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -3847,8 +3847,8 @@ entities:
         extensionPoints: []
       checksum: sha256:f40850e70ffea9aecfb266e784575e0aa0483ea390ab8aae59df3829fd5fa6d8
       lastVerified: '2026-03-11T00:48:55.840Z'
-    qa-security-checklist:
-      path: .raxos-core/development/tasks/qa-security-checklist.md
+    vera-checklist-seguranca:
+      path: .raxos-core/development/tasks/vera-checklist-seguranca.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -3869,8 +3869,8 @@ entities:
         extensionPoints: []
       checksum: sha256:e155fba83e78f55830558def7ffe03b23c65dd6c2bbe63733b3966d1df6946ab
       lastVerified: '2026-03-11T00:48:55.840Z'
-    qa-test-design:
-      path: .raxos-core/development/tasks/qa-test-design.md
+    vera-design-testes:
+      path: .raxos-core/development/tasks/vera-design-testes.md
       layer: L2
       type: task
       purpose: >-
@@ -3896,8 +3896,8 @@ entities:
         extensionPoints: []
       checksum: sha256:00e2aac4ec1587949b4bbdbd52f84adb8dc10a06395e9f68cc339c4a6fdb7405
       lastVerified: '2026-03-11T00:48:55.840Z'
-    qa-trace-requirements:
-      path: .raxos-core/development/tasks/qa-trace-requirements.md
+    vera-rastrear-requisitos:
+      path: .raxos-core/development/tasks/vera-rastrear-requisitos.md
       layer: L2
       type: task
       purpose: >-
@@ -3923,8 +3923,8 @@ entities:
         extensionPoints: []
       checksum: sha256:5c4a95d42d33b16ab77606d7a2dd5b18bb78f81f3872150454f10950bc0ee047
       lastVerified: '2026-03-11T00:48:55.841Z'
-    release-management:
-      path: .raxos-core/development/tasks/release-management.md
+    gestao-releases:
+      path: .raxos-core/development/tasks/gestao-releases.md
       layer: L2
       type: task
       purpose: 'To automate the complete software release process, including:'
@@ -3935,7 +3935,7 @@ entities:
         - software
         - releases
       usedBy:
-        - publish-npm
+        - publicar-npm
         - devops
       dependencies:
         - po
@@ -3952,15 +3952,15 @@ entities:
         extensionPoints: []
       checksum: sha256:80a9a1ead93c66bfe59cb75215661052e7b4abccc483cd9d01a07034fca2311c
       lastVerified: '2026-03-11T00:48:55.841Z'
-    remove-mcp:
-      path: .raxos-core/development/tasks/remove-mcp.md
+    remover-mcp:
+      path: .raxos-core/development/tasks/remover-mcp.md
       layer: L2
       type: task
       purpose: Disable and remove an MCP server from the toolkit configuration.
       keywords:
         - remove
         - mcp
-        - remove-mcp
+        - remover-mcp
       usedBy:
         - devops
       dependencies: []
@@ -3973,25 +3973,25 @@ entities:
         extensionPoints: []
       checksum: sha256:3f4bf3f8d4d651109dc783e95598ab21569447295f22a7b868d3973f0848aa4c
       lastVerified: '2026-03-11T00:48:55.841Z'
-    remove-worktree:
-      path: .raxos-core/development/tasks/remove-worktree.md
+    remover-worktree:
+      path: .raxos-core/development/tasks/remover-worktree.md
       layer: L2
       type: task
-      purpose: remove-worktree
+      purpose: remover-worktree
       keywords:
         - remove
         - worktree
-        - remove-worktree
+        - remover-worktree
       usedBy:
-        - create-worktree
-        - list-worktrees
+        - criar-worktree
+        - listar-worktrees
         - dev
         - devops
       dependencies:
         - worktree-manager
-        - create-worktree
-        - list-worktrees
-        - cleanup-worktrees
+        - criar-worktree
+        - listar-worktrees
+        - limpar-worktrees
         - devops
       externalDeps: []
       plannedDeps: []
@@ -4002,8 +4002,8 @@ entities:
         extensionPoints: []
       checksum: sha256:0ac9497e0a85e16f9e0a5357da43ae8571d1bf2ba98028f9968d2656df3ee36f
       lastVerified: '2026-03-11T00:48:55.842Z'
-    resolve-github-issue:
-      path: .raxos-core/development/tasks/resolve-github-issue.md
+    resolver-issue-github:
+      path: .raxos-core/development/tasks/resolver-issue-github.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -4011,14 +4011,14 @@ entities:
         - resolve
         - github
         - issue
-        - resolve-github-issue.md
+        - resolver-issue-github.md
       usedBy:
-        - triage-github-issues
+        - triar-issues-github
         - devops
       dependencies:
-        - triage-github-issues
-        - github-devops-pre-push-quality-gate
-        - github-devops-github-pr-automation
+        - triar-issues-github
+        - holt-gate-pre-push
+        - holt-automacao-pr
         - devops
       externalDeps: []
       plannedDeps: []
@@ -4029,8 +4029,8 @@ entities:
         extensionPoints: []
       checksum: sha256:d1e8f775eee3367f0a553f3e767477bad1833e72a731a2df94cde56d5b5eda97
       lastVerified: '2026-03-11T00:48:55.842Z'
-    review-contributor-pr:
-      path: .raxos-core/development/tasks/review-contributor-pr.md
+    revisar-pr-contribuidor:
+      path: .raxos-core/development/tasks/revisar-pr-contribuidor.md
       layer: L2
       type: task
       purpose: 'Task: Review External Contributor PR'
@@ -4051,8 +4051,8 @@ entities:
         extensionPoints: []
       checksum: sha256:dfb5f03fae16171777742b06a9e54ee25711d1d94cedc2152ef9c9331310b608
       lastVerified: '2026-03-11T00:48:55.842Z'
-    run-design-system-pipeline:
-      path: .raxos-core/development/tasks/run-design-system-pipeline.md
+    rodar-pipeline-design-system:
+      path: .raxos-core/development/tasks/rodar-pipeline-design-system.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -4064,9 +4064,9 @@ entities:
       usedBy:
         - ux-design-expert
       dependencies:
-        - build-component
-        - generate-documentation
-        - calculate-roi
+        - construir-componente
+        - gerar-documentacao
+        - calcular-roi
         - ux-design-expert
       externalDeps: []
       plannedDeps: []
@@ -4077,8 +4077,8 @@ entities:
         extensionPoints: []
       checksum: sha256:ff4c225b922da347b63aeb6d8aa95484c1c9281eb1e4b4c4ab0ecef0a1a54c26
       lastVerified: '2026-03-11T00:48:55.842Z'
-    run-workflow-engine:
-      path: .raxos-core/development/tasks/run-workflow-engine.md
+    rodar-motor-workflow:
+      path: .raxos-core/development/tasks/rodar-motor-workflow.md
       layer: L2
       type: task
       purpose: >-
@@ -4091,7 +4091,7 @@ entities:
         - runtime
         - task
       usedBy:
-        - run-workflow
+        - rodar-workflow
         - raxos
       dependencies:
         - workflow-state-manager.js
@@ -4106,8 +4106,8 @@ entities:
         extensionPoints: []
       checksum: sha256:885b63bbfb3506740398768bc4979947acfc4063c5638d89566f6e6da74aaabb
       lastVerified: '2026-03-11T00:48:55.842Z'
-    run-workflow:
-      path: .raxos-core/development/tasks/run-workflow.md
+    rodar-workflow:
+      path: .raxos-core/development/tasks/rodar-workflow.md
       layer: L2
       type: task
       purpose: >-
@@ -4120,7 +4120,7 @@ entities:
       usedBy:
         - raxos
       dependencies:
-        - run-workflow-engine
+        - rodar-motor-workflow
         - raxos
       externalDeps: []
       plannedDeps:
@@ -4132,8 +4132,8 @@ entities:
         extensionPoints: []
       checksum: sha256:01a7addd0554399249541012f93f3ab2dd46e69336ba4f96737bc4e271b22b4b
       lastVerified: '2026-03-11T00:48:55.842Z'
-    search-mcp:
-      path: .raxos-core/development/tasks/search-mcp.md
+    buscar-mcp:
+      path: .raxos-core/development/tasks/buscar-mcp.md
       layer: L2
       type: task
       purpose: '{full_description}'
@@ -4154,8 +4154,8 @@ entities:
         extensionPoints: []
       checksum: sha256:4c7d9239c740b250baf9d82a5aa3baf1cd0bb8c671f0889c9a6fc6c0a668ac9c
       lastVerified: '2026-03-11T00:48:55.842Z'
-    security-audit:
-      path: .raxos-core/development/tasks/security-audit.md
+    auditoria-seguranca:
+      path: .raxos-core/development/tasks/auditoria-seguranca.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -4168,7 +4168,7 @@ entities:
       dependencies: []
       externalDeps: []
       plannedDeps:
-        - security-scan.js
+        - varredura-seguranca.js
       lifecycle: production
       adaptability:
         score: 0.8
@@ -4176,8 +4176,8 @@ entities:
         extensionPoints: []
       checksum: sha256:8ae6068628080d67c4c981d0c6e87d6347ddcc2e363d985ef578de22e94d6ae1
       lastVerified: '2026-03-11T00:48:55.843Z'
-    security-scan:
-      path: .raxos-core/development/tasks/security-scan.md
+    varredura-seguranca:
+      path: .raxos-core/development/tasks/varredura-seguranca.md
       layer: L2
       type: task
       purpose: >-
@@ -4186,7 +4186,7 @@ entities:
       keywords:
         - security
         - scan
-        - security-scan
+        - varredura-seguranca
       usedBy: []
       dependencies:
         - qa
@@ -4199,8 +4199,8 @@ entities:
         extensionPoints: []
       checksum: sha256:2232ced35524452c49197fb4c09099dfc61c4980f31a8cd7fda3cc1b152068ca
       lastVerified: '2026-03-11T00:48:55.843Z'
-    session-resume:
-      path: .raxos-core/development/tasks/session-resume.md
+    retomar-sessao:
+      path: .raxos-core/development/tasks/retomar-sessao.md
       layer: L2
       type: task
       purpose: Handle session resume when Bob detects an existing `.session-state.yaml` file.
@@ -4222,8 +4222,8 @@ entities:
         extensionPoints: []
       checksum: sha256:0130ea9c24b5c74a7803985f485663dd373edd366c8cbaa5d0143119a4e3cc3e
       lastVerified: '2026-03-11T00:48:55.843Z'
-    setup-database:
-      path: .raxos-core/development/tasks/setup-database.md
+    configurar-banco:
+      path: .raxos-core/development/tasks/configurar-banco.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -4246,8 +4246,8 @@ entities:
         extensionPoints: []
       checksum: sha256:3240013a44d42143a63280f0a1d6a8756a2572027e39b6fe913c1ed956442a38
       lastVerified: '2026-03-11T00:48:55.843Z'
-    setup-design-system:
-      path: .raxos-core/development/tasks/setup-design-system.md
+    configurar-design-system:
+      path: .raxos-core/development/tasks/configurar-design-system.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -4271,8 +4271,8 @@ entities:
         extensionPoints: []
       checksum: sha256:9cb43d28c66a6b7a8d36a16fc0256ea25c9bb49e214e37bce42cae4908450677
       lastVerified: '2026-03-11T00:48:55.843Z'
-    setup-github:
-      path: .raxos-core/development/tasks/setup-github.md
+    configurar-github:
+      path: .raxos-core/development/tasks/configurar-github.md
       layer: L2
       type: task
       purpose: >-
@@ -4281,11 +4281,11 @@ entities:
       keywords:
         - setup
         - github
-        - setup-github
+        - configurar-github
       usedBy:
         - devops
       dependencies:
-        - environment-bootstrap
+        - preparar-ambiente
         - github-cli.yaml
         - devops
       externalDeps: []
@@ -4298,8 +4298,8 @@ entities:
         extensionPoints: []
       checksum: sha256:515cc5f26383c6fde61e38acb4678ead15d701ddc32c668a9b9bcfc9a02f2850
       lastVerified: '2026-03-11T00:48:55.843Z'
-    setup-llm-routing:
-      path: .raxos-core/development/tasks/setup-llm-routing.md
+    configurar-roteamento-llm:
+      path: .raxos-core/development/tasks/configurar-roteamento-llm.md
       layer: L2
       type: task
       purpose: >-
@@ -4309,7 +4309,7 @@ entities:
         - setup
         - llm
         - routing
-        - setup-llm-routing
+        - configurar-roteamento-llm
       usedBy: []
       dependencies:
         - install-llm-routing.js
@@ -4324,8 +4324,8 @@ entities:
         extensionPoints: []
       checksum: sha256:97334fdf1e679d9bd1deecf048f54760c3efdebf38af4daafe82094323f05865
       lastVerified: '2026-03-11T00:48:55.844Z'
-    setup-mcp-docker:
-      path: .raxos-core/development/tasks/setup-mcp-docker.md
+    configurar-mcp-docker:
+      path: .raxos-core/development/tasks/configurar-mcp-docker.md
       layer: L2
       type: task
       purpose: >-
@@ -4350,8 +4350,8 @@ entities:
         extensionPoints: []
       checksum: sha256:b65a663641b6667ac46848eab02ecb75da28e09e2cfa4d7d12f979c423eef999
       lastVerified: '2026-03-11T00:48:55.844Z'
-    setup-project-docs:
-      path: .raxos-core/development/tasks/setup-project-docs.md
+    configurar-docs-projeto:
+      path: .raxos-core/development/tasks/configurar-docs-projeto.md
       layer: L2
       type: task
       purpose: >-
@@ -4382,8 +4382,8 @@ entities:
         extensionPoints: []
       checksum: sha256:5e2969779d62d05a26fb49d5959d25224de748d2c70aaa72b6f219fb149decee
       lastVerified: '2026-03-11T00:48:55.844Z'
-    shard-doc:
-      path: .raxos-core/development/tasks/shard-doc.md
+    fragmentar-doc:
+      path: .raxos-core/development/tasks/fragmentar-doc.md
       layer: L2
       type: task
       purpose: '- Split a large document into multiple smaller documents based on level 2 sections'
@@ -4415,8 +4415,8 @@ entities:
         extensionPoints: []
       checksum: sha256:614fb73a40c4569d30e42a6a5536fbb374f2174bd709a73ad1026df595f50f52
       lastVerified: '2026-03-11T00:48:55.844Z'
-    sm-create-next-story:
-      path: .raxos-core/development/tasks/sm-create-next-story.md
+    sage-criar-proxima-story:
+      path: .raxos-core/development/tasks/sage-criar-proxima-story.md
       layer: L2
       type: task
       purpose: >-
@@ -4453,8 +4453,8 @@ entities:
         extensionPoints: []
       checksum: sha256:86ee70cbe6ac6812dd9bbacc6e591046a9def3455efba19581155258173f91ba
       lastVerified: '2026-03-11T00:48:55.844Z'
-    spec-assess-complexity:
-      path: .raxos-core/development/tasks/spec-assess-complexity.md
+    espec-avaliar-complexidade:
+      path: .raxos-core/development/tasks/espec-avaliar-complexidade.md
       layer: L2
       type: task
       purpose: >-
@@ -4467,7 +4467,7 @@ entities:
         - 'pipeline:'
       usedBy:
         - architect
-        - spec-pipeline
+        - pipeline-espec
       dependencies:
         - architect
       externalDeps: []
@@ -4479,8 +4479,8 @@ entities:
         extensionPoints: []
       checksum: sha256:860d6c4641282a426840ccea8bed766c8eddeb9806e4e0a806a330f70e5b6eca
       lastVerified: '2026-03-11T00:48:55.844Z'
-    spec-critique:
-      path: .raxos-core/development/tasks/spec-critique.md
+    espec-critica:
+      path: .raxos-core/development/tasks/espec-critica.md
       layer: L2
       type: task
       purpose: >-
@@ -4493,7 +4493,7 @@ entities:
         - specification
       usedBy:
         - qa
-        - spec-pipeline
+        - pipeline-espec
       dependencies:
         - qa
         - architect
@@ -4508,8 +4508,8 @@ entities:
         extensionPoints: []
       checksum: sha256:d2c3615b84dff942bb1c36fe1d89d025a5c52eedf15a382e75bba6cee085e7dd
       lastVerified: '2026-03-11T00:48:55.845Z'
-    spec-gather-requirements:
-      path: .raxos-core/development/tasks/spec-gather-requirements.md
+    espec-coletar-requisitos:
+      path: .raxos-core/development/tasks/espec-coletar-requisitos.md
       layer: L2
       type: task
       purpose: >-
@@ -4522,7 +4522,7 @@ entities:
         - 'pipeline:'
       usedBy:
         - pm
-        - spec-pipeline
+        - pipeline-espec
       dependencies:
         - pm
         - architect
@@ -4535,8 +4535,8 @@ entities:
         extensionPoints: []
       checksum: sha256:b2ae9cd6da1233bd610a0a8023dcf1dfece81ab75a1cb6da6b9016e0351a7d40
       lastVerified: '2026-03-11T00:48:55.845Z'
-    spec-research-dependencies:
-      path: .raxos-core/development/tasks/spec-research-dependencies.md
+    espec-pesquisar-dependencias:
+      path: .raxos-core/development/tasks/espec-pesquisar-dependencias.md
       layer: L2
       type: task
       purpose: >-
@@ -4549,7 +4549,7 @@ entities:
         - 'pipeline:'
       usedBy:
         - analyst
-        - spec-pipeline
+        - pipeline-espec
       dependencies:
         - analyst
         - architect
@@ -4562,8 +4562,8 @@ entities:
         extensionPoints: []
       checksum: sha256:c13f6fed7af8e1f8e20295e697637fc6831e559ba9d67d7649786626f2619a43
       lastVerified: '2026-03-11T00:48:55.845Z'
-    spec-write-spec:
-      path: .raxos-core/development/tasks/spec-write-spec.md
+    espec-escrever-spec:
+      path: .raxos-core/development/tasks/espec-escrever-spec.md
       layer: L2
       type: task
       purpose: >-
@@ -4576,7 +4576,7 @@ entities:
         - specification
       usedBy:
         - pm
-        - spec-pipeline
+        - pipeline-espec
       dependencies:
         - pm
         - architect
@@ -4594,8 +4594,8 @@ entities:
         extensionPoints: []
       checksum: sha256:1ecef348cf83403243398c362629e016ff299b4e0634d7a0581b39d779a113bf
       lastVerified: '2026-03-11T00:48:55.845Z'
-    squad-creator-analyze:
-      path: .raxos-core/development/tasks/squad-creator-analyze.md
+    zara-analisar:
+      path: .raxos-core/development/tasks/zara-analisar.md
       layer: L2
       type: task
       purpose: >-
@@ -4621,8 +4621,8 @@ entities:
         extensionPoints: []
       checksum: sha256:8aeeae86b0afd75c4f79e8a5f1cca02b3633c9d925ee39725a66795befecc8a8
       lastVerified: '2026-03-11T00:48:55.845Z'
-    squad-creator-create:
-      path: .raxos-core/development/tasks/squad-creator-create.md
+    zara-criar:
+      path: .raxos-core/development/tasks/zara-criar.md
       layer: L2
       type: task
       purpose: Descricao (opcional, elicitacao)
@@ -4649,8 +4649,8 @@ entities:
         extensionPoints: []
       checksum: sha256:e4a8b8799837fb0ea60eb9baf3bbe57a27f1c1c7dd67ec8fd0c9d5d8a17bbce2
       lastVerified: '2026-03-11T00:48:55.845Z'
-    squad-creator-design:
-      path: .raxos-core/development/tasks/squad-creator-design.md
+    zara-desenhar:
+      path: .raxos-core/development/tasks/zara-desenhar.md
       layer: L2
       type: task
       purpose: Human-readable summary of recommendations
@@ -4674,8 +4674,8 @@ entities:
         extensionPoints: []
       checksum: sha256:b5851f22a2466107bf506707a01be7ff857b27b19d5d4ec4c5d0506cb6719e80
       lastVerified: '2026-03-11T00:48:55.845Z'
-    squad-creator-download:
-      path: .raxos-core/development/tasks/squad-creator-download.md
+    zara-baixar:
+      path: .raxos-core/development/tasks/zara-baixar.md
       layer: L2
       type: task
       purpose: '*download-squad'
@@ -4696,8 +4696,8 @@ entities:
         extensionPoints: []
       checksum: sha256:5d75af6d41624a4c40d6734031ebc2a8f7eb4eb3ec22f10de32c92d600ddf332
       lastVerified: '2026-03-11T00:48:55.845Z'
-    squad-creator-extend:
-      path: .raxos-core/development/tasks/squad-creator-extend.md
+    zara-estender:
+      path: .raxos-core/development/tasks/zara-estender.md
       layer: L2
       type: task
       purpose: >-
@@ -4725,8 +4725,8 @@ entities:
         extensionPoints: []
       checksum: sha256:2d4a0bbe65d21aea5869b8df3a1e1d81a67e027402c4270b8dd1cc8b7c595573
       lastVerified: '2026-03-11T00:48:55.845Z'
-    squad-creator-list:
-      path: .raxos-core/development/tasks/squad-creator-list.md
+    zara-listar:
+      path: .raxos-core/development/tasks/zara-listar.md
       layer: L2
       type: task
       purpose: Squad para automacao de X
@@ -4749,8 +4749,8 @@ entities:
         extensionPoints: []
       checksum: sha256:6bc04c23b31daa2f4e8448a5c28540ed8c35903c1b2c77e3ce7b0986268c8710
       lastVerified: '2026-03-11T00:48:55.846Z'
-    squad-creator-migrate:
-      path: .raxos-core/development/tasks/squad-creator-migrate.md
+    zara-migrar:
+      path: .raxos-core/development/tasks/zara-migrar.md
       layer: L2
       type: task
       purpose: '*migrate-squad'
@@ -4775,8 +4775,8 @@ entities:
         extensionPoints: []
       checksum: sha256:69a15d3db12cc1268740378fcd411a0a011c3f441e3eea6feaaf0b95f4bf8c1e
       lastVerified: '2026-03-11T00:48:55.846Z'
-    squad-creator-publish:
-      path: .raxos-core/development/tasks/squad-creator-publish.md
+    zara-publicar:
+      path: .raxos-core/development/tasks/zara-publicar.md
       layer: L2
       type: task
       purpose: '** {description}'
@@ -4797,8 +4797,8 @@ entities:
         extensionPoints: []
       checksum: sha256:9f744f0c1e70e18945bfdc22ea48a103862cdb7fffcbc36ac61d44473248b124
       lastVerified: '2026-03-11T00:48:55.846Z'
-    squad-creator-sync-ide-command:
-      path: .raxos-core/development/tasks/squad-creator-sync-ide-command.md
+    zara-sincronizar-comando-ide:
+      path: .raxos-core/development/tasks/zara-sincronizar-comando-ide.md
       layer: L2
       type: task
       purpose: 'Files created:  19'
@@ -4843,8 +4843,8 @@ entities:
         extensionPoints: []
       checksum: sha256:dd03f844de8aa1f1caac31b7791ae96b4a221a650728fb13ff6a6245f2e5f75a
       lastVerified: '2026-03-11T00:48:55.846Z'
-    squad-creator-validate:
-      path: .raxos-core/development/tasks/squad-creator-validate.md
+    zara-validar:
+      path: .raxos-core/development/tasks/zara-validar.md
       layer: L2
       type: task
       purpose: '*validate-squad'
@@ -4869,8 +4869,8 @@ entities:
         extensionPoints: []
       checksum: sha256:782cc7e67b8d061475d94eff8312d5ec23d3ea84630797d9190384d3b3fafd8e
       lastVerified: '2026-03-11T00:48:55.846Z'
-    story-checkpoint:
-      path: .raxos-core/development/tasks/story-checkpoint.md
+    checkpoint-story:
+      path: .raxos-core/development/tasks/checkpoint-story.md
       layer: L2
       type: task
       purpose: >-
@@ -4882,7 +4882,7 @@ entities:
         - 'task:'
       usedBy: []
       dependencies:
-        - development-cycle.yaml
+        - ciclo-desenvolvimento.yaml
         - workflow-executor.js
         - po
         - dev
@@ -4895,8 +4895,8 @@ entities:
         extensionPoints: []
       checksum: sha256:467fabe8b0c0c7fcd1bd122fdbdc883992a54656c6774c8cea2963789873ee4a
       lastVerified: '2026-03-11T00:48:55.846Z'
-    sync-documentation:
-      path: .raxos-core/development/tasks/sync-documentation.md
+    sincronizar-documentacao:
+      path: .raxos-core/development/tasks/sincronizar-documentacao.md
       layer: L2
       type: task
       purpose: >-
@@ -4905,7 +4905,7 @@ entities:
       keywords:
         - sync
         - documentation
-        - sync-documentation
+        - sincronizar-documentacao
       usedBy:
         - dev
       dependencies:
@@ -4919,8 +4919,8 @@ entities:
         extensionPoints: []
       checksum: sha256:8be6c2123aa935ddab5e845375c28213f70476cc9dfb10fd0e444c6d40a7e4ae
       lastVerified: '2026-03-11T00:48:55.846Z'
-    sync-registry-intel:
-      path: .raxos-core/development/tasks/sync-registry-intel.md
+    sincronizar-registry-intel:
+      path: .raxos-core/development/tasks/sincronizar-registry-intel.md
       layer: L2
       type: task
       purpose: 'Task: Sync Registry Intel'
@@ -4943,8 +4943,8 @@ entities:
         extensionPoints: []
       checksum: sha256:908df7d093442ccfd15805dabbd9f16e1f34b92ddb692f408a77484bb3d69a53
       lastVerified: '2026-03-11T00:48:55.847Z'
-    tailwind-upgrade:
-      path: .raxos-core/development/tasks/tailwind-upgrade.md
+    atualizar-tailwind:
+      path: .raxos-core/development/tasks/atualizar-tailwind.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -4968,8 +4968,8 @@ entities:
         extensionPoints: []
       checksum: sha256:fa0bea0fc5513e13782bbb0bdb0564f15d7cc2d30b7954f26e52c980767d4469
       lastVerified: '2026-03-11T00:48:55.847Z'
-    test-as-user:
-      path: .raxos-core/development/tasks/test-as-user.md
+    testar-como-usuario:
+      path: .raxos-core/development/tasks/testar-como-usuario.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -4995,12 +4995,12 @@ entities:
         extensionPoints: []
       checksum: sha256:9117f1cf85c63be672b0e0f7207274ad73f384cf0299f5c32f9c2f7ad092a701
       lastVerified: '2026-03-11T00:48:55.847Z'
-    test-validation-task:
-      path: .raxos-core/development/tasks/test-validation-task.md
+    task-validacao-teste:
+      path: .raxos-core/development/tasks/task-validacao-teste.md
       layer: L2
       type: task
       purpose: >-
-        This is a test task created for validating the `create-task` task execution. It provides minimal functionality
+        This is a test task created for validating the `criar-task` task execution. It provides minimal functionality
         to test task creation workflow.
       keywords:
         - test
@@ -5017,8 +5017,8 @@ entities:
         extensionPoints: []
       checksum: sha256:2868bd169192b345cba423f2134d46a0d0337f9fe7135476b593e8e9b81617db
       lastVerified: '2026-03-11T00:48:55.847Z'
-    triage-github-issues:
-      path: .raxos-core/development/tasks/triage-github-issues.md
+    triar-issues-github:
+      path: .raxos-core/development/tasks/triar-issues-github.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -5026,12 +5026,12 @@ entities:
         - triage
         - github
         - issues
-        - triage-github-issues.md
+        - triar-issues-github.md
       usedBy:
-        - resolve-github-issue
+        - resolver-issue-github
         - devops
       dependencies:
-        - resolve-github-issue
+        - resolver-issue-github
         - devops
       externalDeps: []
       plannedDeps: []
@@ -5042,8 +5042,8 @@ entities:
         extensionPoints: []
       checksum: sha256:73e1e42f0998a701f8855de6e8666150a284e44efd41878927defa17eded4cfe
       lastVerified: '2026-03-11T00:48:55.847Z'
-    undo-last:
-      path: .raxos-core/development/tasks/undo-last.md
+    desfazer-ultimo:
+      path: .raxos-core/development/tasks/desfazer-ultimo.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -5093,8 +5093,8 @@ entities:
         extensionPoints: []
       checksum: sha256:a88b1f79f52aad5aaaf2c7d385314718fd5f09316f37b65553b838b2cb445f95
       lastVerified: '2026-03-11T00:48:55.847Z'
-    update-manifest:
-      path: .raxos-core/development/tasks/update-manifest.md
+    atualizar-manifest:
+      path: .raxos-core/development/tasks/atualizar-manifest.md
       layer: L2
       type: task
       purpose: >-
@@ -5119,8 +5119,8 @@ entities:
         extensionPoints: []
       checksum: sha256:0ef0a5ed8638d1fa00317796acbd8419ca1bbbfa0c5e42109dda3d82300d8c12
       lastVerified: '2026-03-11T00:48:55.847Z'
-    update-source-tree:
-      path: .raxos-core/development/tasks/update-source-tree.md
+    atualizar-source-tree:
+      path: .raxos-core/development/tasks/atualizar-source-tree.md
       layer: L2
       type: task
       purpose: >-
@@ -5143,8 +5143,8 @@ entities:
         extensionPoints: []
       checksum: sha256:1d7eb7cbc8fa582375edc0275e98415f110e0507cb77744954fa342592ac1c56
       lastVerified: '2026-03-11T00:48:55.847Z'
-    ux-create-wireframe:
-      path: .raxos-core/development/tasks/ux-create-wireframe.md
+    lyra-criar-wireframe:
+      path: .raxos-core/development/tasks/lyra-criar-wireframe.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -5168,8 +5168,8 @@ entities:
         extensionPoints: []
       checksum: sha256:d3fe6c03050d98d0a46024c6c6aae32d4fb5e6d7b4a06b01401c54b0853469ce
       lastVerified: '2026-03-11T00:48:55.848Z'
-    ux-ds-scan-artifact:
-      path: .raxos-core/development/tasks/ux-ds-scan-artifact.md
+    lyra-escanear-artefato-ds:
+      path: .raxos-core/development/tasks/lyra-escanear-artefato-ds.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -5196,8 +5196,8 @@ entities:
         extensionPoints: []
       checksum: sha256:5a6eb9d40350c3cc15099f8f42beb8a15d64021916e4ec2e82142b33cecb1635
       lastVerified: '2026-03-11T00:48:55.848Z'
-    ux-user-research:
-      path: .raxos-core/development/tasks/ux-user-research.md
+    lyra-pesquisa-usuarios:
+      path: .raxos-core/development/tasks/lyra-pesquisa-usuarios.md
       layer: L2
       type: task
       purpose: '** Validate prerequisites BEFORE task execution (blocking)'
@@ -5222,8 +5222,8 @@ entities:
         extensionPoints: []
       checksum: sha256:0c497783693c6b49d71a99c136f3c016f94afe1fd7556eb6c050aa05a60adade
       lastVerified: '2026-03-11T00:48:55.848Z'
-    validate-agents:
-      path: .raxos-core/development/tasks/validate-agents.md
+    validar-agentes:
+      path: .raxos-core/development/tasks/validar-agentes.md
       layer: L2
       type: task
       purpose: Validate all agent definition files for structural integrity, required fields,
@@ -5242,8 +5242,8 @@ entities:
         extensionPoints: []
       checksum: sha256:b278ba27cf8171d143aba30bd2f708b9226526dae70e9b881f52b5e1e908525f
       lastVerified: '2026-03-11T00:48:55.848Z'
-    validate-next-story:
-      path: .raxos-core/development/tasks/validate-next-story.md
+    validar-proxima-story:
+      path: .raxos-core/development/tasks/validar-proxima-story.md
       layer: L2
       type: task
       purpose: >-
@@ -5255,7 +5255,7 @@ entities:
         - story
         - task
       usedBy:
-        - po-close-story
+        - eden-fechar-story
         - dev
         - po
       dependencies:
@@ -5280,8 +5280,8 @@ entities:
         extensionPoints: []
       checksum: sha256:a7e0dbd89753d72248a6171d6bd4aa88d97e9c5051a5889d566c509d048d113c
       lastVerified: '2026-03-11T00:48:55.848Z'
-    validate-tech-preset:
-      path: .raxos-core/development/tasks/validate-tech-preset.md
+    validar-preset-tech:
+      path: .raxos-core/development/tasks/validar-preset-tech.md
       layer: L2
       type: task
       purpose: 'string # Required - when to use'
@@ -5289,7 +5289,7 @@ entities:
         - validate
         - tech
         - preset
-        - \*validate-tech-preset
+        - \*validar-preset-tech
       usedBy:
         - architect
       dependencies:
@@ -5303,8 +5303,8 @@ entities:
         extensionPoints: []
       checksum: sha256:50a65289c223c1a79b0bebe4120f3f703df45d42522309e658f6d0f5c9fdb54e
       lastVerified: '2026-03-11T00:48:55.848Z'
-    validate-workflow:
-      path: .raxos-core/development/tasks/validate-workflow.md
+    validar-workflow:
+      path: .raxos-core/development/tasks/validar-workflow.md
       layer: L2
       type: task
       purpose: >-
@@ -5328,8 +5328,8 @@ entities:
         extensionPoints: []
       checksum: sha256:e01147feb106d803a298447e5a4988d5310e65cd5b5e291f771923d457056008
       lastVerified: '2026-03-11T00:48:55.848Z'
-    verify-subtask:
-      path: .raxos-core/development/tasks/verify-subtask.md
+    verificar-subtask:
+      path: .raxos-core/development/tasks/verificar-subtask.md
       layer: L2
       type: task
       purpose: >-
@@ -5353,7 +5353,7 @@ entities:
       checksum: sha256:4ad9d89256ed9c34f104ae951e7d3b3739f6c5611f22fcf98ab5b666b60cc39f
       lastVerified: '2026-03-11T00:48:55.848Z'
     waves:
-      path: .raxos-core/development/tasks/waves.md
+      path: .raxos-core/development/tasks/ondas.md
       layer: L2
       type: task
       purpose: 'Task: `*waves` - Wave Analysis'
@@ -5377,15 +5377,15 @@ entities:
         extensionPoints: []
       checksum: sha256:f5bfc1c3d03bf9fbf7c7ac859dd5c388d327abc154f6c064e33dcbae3f94dbd9
       lastVerified: '2026-03-11T00:48:55.848Z'
-    yolo-toggle:
-      path: .raxos-core/development/tasks/yolo-toggle.md
+    alternar-yolo:
+      path: .raxos-core/development/tasks/alternar-yolo.md
       layer: L2
       type: task
       purpose: 'Toggle the permission mode through the cycle: `ask` -> `auto` -> `explore` -> `ask`.'
       keywords:
         - yolo
         - toggle
-        - yolo-toggle
+        - alternar-yolo
       usedBy: []
       dependencies: []
       externalDeps: []
@@ -5401,7 +5401,7 @@ entities:
       checksum: sha256:4fd6b6d8b2dc0130377ab66fcdf328e48df7701fb621cf919932245886642405
       lastVerified: '2026-03-11T00:48:55.849Z'
     README:
-      path: .raxos-core/development/tasks/blocks/README.md
+      path: .raxos-core/development/tasks/blocos/README.md
       layer: L2
       type: task
       purpose: '{One-line description}'
@@ -5424,7 +5424,7 @@ entities:
       checksum: sha256:484409d3b069c30a14ba28873388567f06d613e6feb9acb14537434d1db03446
       lastVerified: '2026-03-11T00:48:55.849Z'
     agent-prompt-template:
-      path: .raxos-core/development/tasks/blocks/agent-prompt-template.md
+      path: .raxos-core/development/tasks/blocos/agent-prompt-template.md
       layer: L2
       type: task
       purpose: >-
@@ -5448,7 +5448,7 @@ entities:
       checksum: sha256:7f61c142e66622159ed2ef119ed0abbc95ed514f21749a957f1aaa3babc57b36
       lastVerified: '2026-03-11T00:48:55.849Z'
     context-loading:
-      path: .raxos-core/development/tasks/blocks/context-loading.md
+      path: .raxos-core/development/tasks/blocos/context-loading.md
       layer: L2
       type: task
       purpose: >-
@@ -5471,7 +5471,7 @@ entities:
       checksum: sha256:281c958fa18a2a104c41a3b4b0d0338298034e4bf4e4f5b5085d10d8f603d797
       lastVerified: '2026-03-11T00:48:55.849Z'
     execution-pattern:
-      path: .raxos-core/development/tasks/blocks/execution-pattern.md
+      path: .raxos-core/development/tasks/blocos/execution-pattern.md
       layer: L2
       type: task
       purpose: >-
@@ -5493,7 +5493,7 @@ entities:
       checksum: sha256:9a29498d6f59be665a1fe494f3d2ce138da1b7f7eb62028f60acbe7a577bb2bd
       lastVerified: '2026-03-11T00:48:55.849Z'
     finalization:
-      path: .raxos-core/development/tasks/blocks/finalization.md
+      path: .raxos-core/development/tasks/blocos/finalization.md
       layer: L2
       type: task
       purpose: >-
@@ -5568,7 +5568,7 @@ entities:
         - raxo
         - raxos
       usedBy:
-        - squad-creator-extend
+        - zara-estender
         - raxos
       dependencies: []
       externalDeps: []
@@ -6847,9 +6847,9 @@ entities:
         - backlog
         - manager
       usedBy:
-        - dev-backlog-debt
-        - po-backlog-add
-        - qa-backlog-add-followup
+        - kai-backlog-debitos
+        - eden-backlog-adicionar
+        - vera-backlog-followup
       dependencies: []
       externalDeps: []
       plannedDeps: []
@@ -6869,8 +6869,8 @@ entities:
         - backup
         - manager
       usedBy:
-        - improve-self
-        - undo-last
+        - auto-melhorar
+        - desfazer-ultimo
       dependencies: []
       externalDeps: []
       plannedDeps: []
@@ -7062,7 +7062,7 @@ entities:
         - decision
         - recorder
       usedBy:
-        - dev-develop-story
+        - kai-desenvolver-story
       dependencies:
         - decision-context
         - decision-log-generator
@@ -7205,7 +7205,7 @@ entities:
         - git
         - wrapper
       usedBy:
-        - improve-self
+        - auto-melhorar
       dependencies: []
       externalDeps: []
       plannedDeps: []
@@ -7341,7 +7341,7 @@ entities:
         - metrics
         - tracker
       usedBy:
-        - improve-self
+        - auto-melhorar
       dependencies: []
       externalDeps: []
       plannedDeps: []
@@ -7404,7 +7404,7 @@ entities:
         - pattern
         - learner
       usedBy:
-        - learn-patterns
+        - aprender-padroes
       dependencies: []
       externalDeps: []
       plannedDeps: []
@@ -7543,7 +7543,7 @@ entities:
         - index
         - generator
       usedBy:
-        - po-stories-index
+        - eden-indice-stories
       dependencies: []
       externalDeps: []
       plannedDeps: []
@@ -7563,10 +7563,10 @@ entities:
         - story
         - manager
       usedBy:
-        - po-pull-story-from-clickup
-        - po-pull-story
-        - po-sync-story-to-clickup
-        - po-sync-story
+        - eden-puxar-story-clickup
+        - eden-puxar-story
+        - eden-sincronizar-story-clickup
+        - eden-sincronizar-story
       dependencies:
         - story-update-hook
         - tool-resolver
@@ -7764,7 +7764,7 @@ entities:
         - usage
         - tracker
       usedBy:
-        - deprecate-component
+        - depreciar-componente
       dependencies: []
       externalDeps: []
       plannedDeps: []
@@ -7892,7 +7892,7 @@ entities:
         - manager
       usedBy:
         - next
-        - run-workflow-engine
+        - rodar-motor-workflow
         - verify-workflow-gaps
       dependencies: []
       externalDeps: []
@@ -7913,8 +7913,8 @@ entities:
         - workflow
         - validator
       usedBy:
-        - run-workflow-engine
-        - validate-workflow
+        - rodar-motor-workflow
+        - validar-workflow
         - verify-workflow-gaps
         - squad-validator
         - framework-analyzer
@@ -7955,7 +7955,7 @@ entities:
       keywords:
         - index
       usedBy:
-        - setup-project-docs
+        - configurar-docs-projeto
       dependencies:
         - squad-loader
         - squad-validator
@@ -7982,7 +7982,7 @@ entities:
         - squad
         - analyzer
       usedBy:
-        - squad-creator-analyze
+        - zara-analisar
       dependencies: []
       externalDeps: []
       plannedDeps: []
@@ -8004,7 +8004,7 @@ entities:
         - generated
         - '*design-squad'
       usedBy:
-        - squad-creator-design
+        - zara-desenhar
         - index
       dependencies: []
       externalDeps: []
@@ -8048,7 +8048,7 @@ entities:
         - extender
         - ${context.componentname}
       usedBy:
-        - squad-creator-extend
+        - zara-estender
       dependencies: []
       externalDeps: []
       plannedDeps: []
@@ -8070,8 +8070,8 @@ entities:
         - '*${taskname.replace(/-/g,'
         - '''-'')}'
       usedBy:
-        - squad-creator-create
-        - squad-creator-list
+        - zara-criar
+        - zara-listar
         - index
       dependencies: []
       externalDeps: []
@@ -8092,10 +8092,10 @@ entities:
         - squad
         - loader
       usedBy:
-        - squad-creator-analyze
-        - squad-creator-create
-        - squad-creator-extend
-        - squad-creator-validate
+        - zara-analisar
+        - zara-criar
+        - zara-estender
+        - zara-validar
         - index
         - squad-downloader
         - squad-publisher
@@ -8118,7 +8118,7 @@ entities:
         - squad
         - migrator
       usedBy:
-        - squad-creator-migrate
+        - zara-migrar
         - index
       dependencies: []
       externalDeps: []
@@ -8161,10 +8161,10 @@ entities:
         - squad
         - validator
       usedBy:
-        - squad-creator-create
-        - squad-creator-extend
-        - squad-creator-migrate
-        - squad-creator-validate
+        - zara-criar
+        - zara-estender
+        - zara-migrar
+        - zara-validar
         - verify-workflow-gaps
         - index
         - squad-downloader
@@ -8317,7 +8317,7 @@ entities:
         - registry
         - syncer
       usedBy:
-        - sync-registry-intel
+        - sincronizar-registry-intel
       dependencies:
         - registry-loader
       externalDeps: []
@@ -8379,7 +8379,7 @@ entities:
         - config
         - resolver
       usedBy:
-        - environment-bootstrap
+        - preparar-ambiente
         - agent-config-loader
         - greeting-builder
         - config-loader
@@ -8659,7 +8659,7 @@ entities:
         - build
         - loop
       usedBy:
-        - build-autonomous
+        - construir-autonomo
         - build-orchestrator
         - dev
       dependencies:
@@ -9130,7 +9130,7 @@ entities:
         - registry
         - healer
       usedBy:
-        - ids-health
+        - ids-saude
       dependencies: []
       externalDeps: []
       plannedDeps: []
@@ -9623,7 +9623,7 @@ entities:
         - executor
         - assignment
       usedBy:
-        - brownfield-create-epic
+        - brownfield-criar-epic
         - bob-orchestrator
         - workflow-executor
       dependencies: []
@@ -9801,7 +9801,7 @@ entities:
         - session
         - state
       usedBy:
-        - session-resume
+        - retomar-sessao
         - greeting-builder
         - bob-orchestrator
         - brownfield-handler
@@ -9954,7 +9954,7 @@ entities:
         - workflow
         - executor
       usedBy:
-        - story-checkpoint
+        - checkpoint-story
         - bob-orchestrator
         - brownfield-handler
         - greenfield-handler
@@ -10453,7 +10453,7 @@ entities:
         - dev
         - helper
       usedBy:
-        - create-service
+        - criar-servico
       dependencies:
         - index
       externalDeps: []
@@ -10474,8 +10474,8 @@ entities:
         - devops
         - helper
       usedBy:
-        - github-devops-github-pr-automation
-        - github-devops-pre-push-quality-gate
+        - holt-automacao-pr
+        - holt-gate-pre-push
       dependencies:
         - index
       externalDeps: []
@@ -10496,11 +10496,11 @@ entities:
         - planning
         - helper
       usedBy:
-        - analyze-project-structure
-        - brownfield-create-epic
-        - create-doc
-        - plan-create-context
-        - plan-create-implementation
+        - analisar-estrutura-projeto
+        - brownfield-criar-epic
+        - criar-doc
+        - plano-criar-contexto
+        - plano-criar-implementacao
       dependencies:
         - index
       externalDeps: []
@@ -10665,14 +10665,14 @@ entities:
         - code
         - intel
       usedBy:
-        - analyze-project-structure
-        - brownfield-create-epic
-        - create-doc
-        - create-service
-        - github-devops-github-pr-automation
-        - github-devops-pre-push-quality-gate
-        - plan-create-context
-        - plan-create-implementation
+        - analisar-estrutura-projeto
+        - brownfield-criar-epic
+        - criar-doc
+        - criar-servico
+        - holt-automacao-pr
+        - holt-gate-pre-push
+        - plano-criar-contexto
+        - plano-criar-implementacao
         - code-intel-source
         - metrics-source
       dependencies: []
@@ -13044,43 +13044,43 @@ entities:
         - master
         - raxos
       usedBy:
-        - environment-bootstrap
-        - ids-governor
-        - run-workflow-engine
-        - run-workflow
-        - sync-registry-intel
+        - preparar-ambiente
+        - ids-governanca
+        - rodar-motor-workflow
+        - rodar-workflow
+        - sincronizar-registry-intel
         - claude-rules
         - codex-rules
       dependencies:
-        - advanced-elicitation
-        - analyze-framework
-        - correct-course
-        - create-agent
-        - create-deep-research-prompt
-        - create-doc
-        - create-next-story
-        - create-task
-        - create-workflow
-        - deprecate-component
-        - document-project
-        - execute-checklist
-        - improve-self
-        - index-docs
-        - kb-mode-interaction
-        - modify-agent
-        - modify-task
-        - modify-workflow
-        - propose-modification
-        - shard-doc
-        - undo-last
-        - update-manifest
-        - update-source-tree
-        - validate-agents
-        - validate-workflow
-        - run-workflow
-        - run-workflow-engine
-        - ids-governor
-        - sync-registry-intel
+        - elicitacao-avancada
+        - analisar-framework
+        - corrigir-rumo
+        - criar-agente
+        - criar-prompt-pesquisa-profunda
+        - criar-doc
+        - criar-proxima-story
+        - criar-task
+        - criar-workflow
+        - depreciar-componente
+        - documentar-projeto
+        - executar-checklist
+        - auto-melhorar
+        - indexar-docs
+        - interacao-modo-kb
+        - modificar-agente
+        - modificar-task
+        - modificar-workflow
+        - propor-modificacao
+        - fragmentar-doc
+        - desfazer-ultimo
+        - atualizar-manifest
+        - atualizar-source-tree
+        - validar-agentes
+        - validar-workflow
+        - rodar-workflow
+        - rodar-motor-workflow
+        - ids-governanca
+        - sincronizar-registry-intel
         - agent-template.yaml
         - architecture-tmpl.yaml
         - brownfield-architecture-tmpl.yaml
@@ -13104,7 +13104,7 @@ entities:
       externalDeps: []
       plannedDeps:
         - add-tech-doc
-        - subagent-step-prompt
+        - prompt-etapa-subagente
       lifecycle: production
       adaptability:
         score: 0.3
@@ -13120,12 +13120,12 @@ entities:
       keywords:
         - analyst
       usedBy:
-        - add-mcp
-        - architect-analyze-impact
-        - brownfield-create-epic
-        - environment-bootstrap
-        - spec-research-dependencies
-        - validate-next-story
+        - adicionar-mcp
+        - nora-analisar-impacto
+        - brownfield-criar-epic
+        - preparar-ambiente
+        - espec-pesquisar-dependencias
+        - validar-proxima-story
         - brownfield-risk-report-tmpl
         - design-story-tmpl
         - story-tmpl
@@ -13134,19 +13134,19 @@ entities:
         - codex-rules
         - cursor-rules
         - entity-registry
-        - brownfield-discovery
-        - brownfield-fullstack
-        - greenfield-fullstack
-        - greenfield-service
-        - greenfield-ui
-        - spec-pipeline
+        - descoberta-brownfield
+        - fullstack-brownfield
+        - fullstack-greenfield
+        - servico-greenfield
+        - ui-greenfield
+        - pipeline-espec
       dependencies:
-        - facilitate-brainstorming-session
-        - create-deep-research-prompt
-        - create-doc
-        - advanced-elicitation
-        - document-project
-        - spec-research-dependencies
+        - facilitar-sessao-brainstorming
+        - criar-prompt-pesquisa-profunda
+        - criar-doc
+        - elicitacao-avancada
+        - documentar-projeto
+        - espec-pesquisar-dependencias
         - project-brief-tmpl.yaml
         - market-research-tmpl.yaml
         - competitor-analysis-tmpl.yaml
@@ -13172,51 +13172,51 @@ entities:
       keywords:
         - architect
       usedBy:
-        - analyze-project-structure
-        - brownfield-create-epic
-        - create-brownfield-story
-        - create-deep-research-prompt
-        - create-next-story
-        - execute-epic-plan
-        - plan-create-context
-        - plan-create-implementation
-        - qa-review-build
-        - spec-assess-complexity
-        - spec-critique
-        - spec-gather-requirements
-        - spec-research-dependencies
-        - spec-write-spec
-        - validate-next-story
-        - validate-tech-preset
-        - verify-subtask
+        - analisar-estrutura-projeto
+        - brownfield-criar-epic
+        - criar-story-brownfield
+        - criar-prompt-pesquisa-profunda
+        - criar-proxima-story
+        - executar-plano-epic
+        - plano-criar-contexto
+        - plano-criar-implementacao
+        - vera-revisar-build
+        - espec-avaliar-complexidade
+        - espec-critica
+        - espec-coletar-requisitos
+        - espec-pesquisar-dependencias
+        - espec-escrever-spec
+        - validar-proxima-story
+        - validar-preset-tech
+        - verificar-subtask
         - design-story-tmpl
         - story-tmpl
         - antigravity-rules
         - claude-rules
         - codex-rules
         - cursor-rules
-        - brownfield-compatibility-checklist
-        - brownfield-discovery
-        - brownfield-fullstack
-        - brownfield-service
-        - brownfield-ui
-        - greenfield-fullstack
-        - greenfield-service
-        - greenfield-ui
-        - spec-pipeline
+        - checklist-compatibilidade-brownfield
+        - descoberta-brownfield
+        - fullstack-brownfield
+        - servico-brownfield
+        - ui-brownfield
+        - fullstack-greenfield
+        - servico-greenfield
+        - ui-greenfield
+        - pipeline-espec
         - story-draft-checklist
       dependencies:
-        - analyze-project-structure
-        - architect-analyze-impact
-        - collaborative-edit
-        - create-deep-research-prompt
-        - create-doc
-        - document-project
-        - execute-checklist
-        - validate-tech-preset
-        - spec-assess-complexity
-        - plan-create-implementation
-        - plan-create-context
+        - analisar-estrutura-projeto
+        - nora-analisar-impacto
+        - edicao-colaborativa
+        - criar-prompt-pesquisa-profunda
+        - criar-doc
+        - documentar-projeto
+        - executar-checklist
+        - validar-preset-tech
+        - espec-avaliar-complexidade
+        - plano-criar-implementacao
+        - plano-criar-contexto
         - architecture-tmpl.yaml
         - front-end-architecture-tmpl.yaml
         - fullstack-architecture-tmpl.yaml
@@ -13248,34 +13248,34 @@ entities:
         - engineer
         - data-engineer
       usedBy:
-        - analyze-project-structure
-        - brownfield-create-epic
-        - validate-next-story
+        - analisar-estrutura-projeto
+        - brownfield-criar-epic
+        - validar-proxima-story
         - story-tmpl
         - claude-rules
         - codex-rules
-        - brownfield-discovery
+        - descoberta-brownfield
       dependencies:
-        - create-doc
-        - db-domain-modeling
-        - setup-database
-        - db-env-check
-        - db-bootstrap
-        - db-apply-migration
-        - db-dry-run
-        - db-seed
-        - db-snapshot
-        - db-rollback
-        - db-smoke-test
-        - security-audit
-        - analyze-performance
-        - db-policy-apply
-        - test-as-user
-        - db-verify-order
-        - db-load-csv
-        - db-run-sql
-        - execute-checklist
-        - create-deep-research-prompt
+        - criar-doc
+        - juno-modelagem-dominio
+        - configurar-banco
+        - juno-verificar-env
+        - juno-iniciar
+        - juno-aplicar-migration
+        - juno-dry-run
+        - juno-seed
+        - juno-snapshot
+        - juno-rollback
+        - juno-smoke-test
+        - auditoria-seguranca
+        - analisar-performance
+        - juno-aplicar-policy
+        - testar-como-usuario
+        - juno-verificar-ordem
+        - juno-carregar-csv
+        - juno-rodar-sql
+        - executar-checklist
+        - criar-prompt-pesquisa-profunda
         - schema-design-tmpl.yaml
         - rls-policies-tmpl.yaml
         - migration-plan-tmpl.yaml
@@ -13313,86 +13313,86 @@ entities:
       keywords:
         - dev
       usedBy:
-        - analyze-project-structure
-        - apply-qa-fixes
-        - brownfield-create-epic
-        - build-autonomous
-        - build-resume
-        - build-status
+        - analisar-estrutura-projeto
+        - aplicar-correcoes-qa
+        - brownfield-criar-epic
+        - construir-autonomo
+        - retomar-construcao
+        - status-construcao
         - build
-        - cleanup-utilities
-        - create-brownfield-story
-        - create-next-story
-        - create-service
-        - create-suite
-        - dev-backlog-debt
-        - dev-develop-story
-        - execute-checklist
-        - execute-epic-plan
-        - extract-patterns
-        - github-devops-github-pr-automation
-        - github-devops-pre-push-quality-gate
+        - limpar-utilitarios
+        - criar-story-brownfield
+        - criar-proxima-story
+        - criar-servico
+        - criar-suite
+        - kai-backlog-debitos
+        - kai-desenvolver-story
+        - executar-checklist
+        - executar-plano-epic
+        - extrair-padroes
+        - holt-automacao-pr
+        - holt-gate-pre-push
         - gotcha
         - gotchas
-        - ids-governor
+        - ids-governanca
         - next
         - patterns
-        - plan-create-context
-        - plan-execute-subtask
-        - qa-backlog-add-followup
-        - qa-create-fix-request
-        - qa-fix-issues
-        - qa-gate
-        - qa-review-build
-        - qa-review-story
-        - qa-run-tests
-        - setup-llm-routing
-        - story-checkpoint
-        - validate-next-story
-        - verify-subtask
+        - plano-criar-contexto
+        - plano-executar-subtask
+        - vera-backlog-followup
+        - vera-criar-pedido-correcao
+        - vera-corrigir-issues
+        - vera-gate
+        - vera-revisar-build
+        - vera-revisar-story
+        - vera-rodar-testes
+        - configurar-roteamento-llm
+        - checkpoint-story
+        - validar-proxima-story
+        - verificar-subtask
         - waves
         - story-tmpl
         - antigravity-rules
         - claude-rules
         - codex-rules
         - cursor-rules
-        - brownfield-compatibility-checklist
-        - brownfield-fullstack
-        - brownfield-service
-        - brownfield-ui
-        - greenfield-fullstack
-        - greenfield-service
-        - greenfield-ui
-        - qa-loop
-        - story-development-cycle
-        - self-critique-checklist
+        - checklist-compatibilidade-brownfield
+        - fullstack-brownfield
+        - servico-brownfield
+        - ui-brownfield
+        - fullstack-greenfield
+        - servico-greenfield
+        - ui-greenfield
+        - loop-qualidade
+        - ciclo-desenvolvimento-story
+        - checklist-autocritica
         - story-draft-checklist
       dependencies:
         - decision-log-generator
-        - apply-qa-fixes
-        - qa-fix-issues
-        - create-service
-        - dev-develop-story
-        - execute-checklist
-        - plan-execute-subtask
-        - verify-subtask
-        - dev-improve-code-quality
-        - po-manage-story-backlog
-        - dev-optimize-performance
-        - dev-suggest-refactoring
-        - sync-documentation
-        - validate-next-story
+        - aplicar-correcoes-qa
+        - vera-corrigir-issues
+        - criar-servico
+        - kai-desenvolver-story
+        - executar-checklist
+        - plano-executar-subtask
+        - verificar-subtask
+        - kai-melhorar-qualidade-codigo
+        - eden-gerenciar-backlog
+        - kai-otimizar-performance
+        - kai-sugerir-refatoracao
+        - sincronizar-documentacao
+        - validar-proxima-story
         - waves
-        - build-resume
-        - build-status
-        - build-autonomous
+        - retomar-construcao
+        - status-construcao
+        - construir-autonomo
         - gotcha
         - gotchas
-        - create-worktree
-        - list-worktrees
-        - remove-worktree
+        - criar-worktree
+        - listar-worktrees
+        - remover-worktree
         - story-dod-checklist
-        - self-critique-checklist
+        - checklist-autocritica
         - context7
         - supabase
         - n8n
@@ -13426,52 +13426,52 @@ entities:
       keywords:
         - devops
       usedBy:
-        - analyze-project-structure
-        - brownfield-create-epic
-        - create-worktree
-        - environment-bootstrap
-        - execute-epic-plan
-        - github-devops-pre-push-quality-gate
-        - github-issue-triage
-        - init-project-status
-        - list-worktrees
-        - qa-gate
-        - qa-review-story
-        - release-management
-        - remove-worktree
-        - resolve-github-issue
-        - setup-github
-        - setup-mcp-docker
-        - triage-github-issues
+        - analisar-estrutura-projeto
+        - brownfield-criar-epic
+        - criar-worktree
+        - preparar-ambiente
+        - executar-plano-epic
+        - holt-gate-pre-push
+        - triagem-issues-github
+        - iniciar-status-projeto
+        - listar-worktrees
+        - vera-gate
+        - vera-revisar-story
+        - gestao-releases
+        - remover-worktree
+        - resolver-issue-github
+        - configurar-github
+        - configurar-mcp-docker
+        - triar-issues-github
         - update-raxos
-        - validate-next-story
+        - validar-proxima-story
         - story-tmpl
         - claude-rules
         - codex-rules
-        - memory-audit-checklist
-        - greenfield-fullstack
+        - checklist-auditoria-memoria
+        - fullstack-greenfield
       dependencies:
-        - environment-bootstrap
-        - setup-github
-        - github-devops-version-management
-        - github-devops-pre-push-quality-gate
-        - github-devops-github-pr-automation
-        - ci-cd-configuration
-        - github-devops-repository-cleanup
-        - release-management
-        - search-mcp
-        - add-mcp
-        - list-mcps
-        - remove-mcp
-        - setup-mcp-docker
-        - check-docs-links
-        - triage-github-issues
-        - resolve-github-issue
-        - create-worktree
-        - list-worktrees
-        - remove-worktree
-        - cleanup-worktrees
-        - merge-worktree
+        - preparar-ambiente
+        - configurar-github
+        - holt-gestao-versoes
+        - holt-gate-pre-push
+        - holt-automacao-pr
+        - configuracao-ci-cd
+        - holt-limpeza-repositorio
+        - gestao-releases
+        - buscar-mcp
+        - adicionar-mcp
+        - listar-mcps
+        - remover-mcp
+        - configurar-mcp-docker
+        - verificar-links-docs
+        - triar-issues-github
+        - resolver-issue-github
+        - criar-worktree
+        - listar-worktrees
+        - remover-worktree
+        - limpar-worktrees
+        - mesclar-worktree
         - github-pr-template
         - github-actions-ci.yml
         - github-actions-cd.yml
@@ -13487,7 +13487,7 @@ entities:
         - git
         - docker-gateway
       plannedDeps:
-        - health-check.yaml
+        - verificacao-saude.yaml
       lifecycle: production
       adaptability:
         score: 0.3
@@ -13503,16 +13503,16 @@ entities:
       keywords:
         - pm
       usedBy:
-        - architect-analyze-impact
-        - brownfield-create-epic
-        - create-deep-research-prompt
-        - environment-bootstrap
-        - execute-epic-plan
-        - po-close-story
-        - spec-critique
-        - spec-gather-requirements
-        - spec-write-spec
-        - validate-next-story
+        - nora-analisar-impacto
+        - brownfield-criar-epic
+        - criar-prompt-pesquisa-profunda
+        - preparar-ambiente
+        - executar-plano-epic
+        - eden-fechar-story
+        - espec-critica
+        - espec-coletar-requisitos
+        - espec-escrever-spec
+        - validar-proxima-story
         - command-rationalization-matrix
         - design-story-tmpl
         - story-tmpl
@@ -13520,28 +13520,28 @@ entities:
         - claude-rules
         - codex-rules
         - cursor-rules
-        - brownfield-discovery
-        - brownfield-fullstack
-        - brownfield-service
-        - brownfield-ui
-        - greenfield-fullstack
-        - greenfield-service
-        - greenfield-ui
-        - spec-pipeline
+        - descoberta-brownfield
+        - fullstack-brownfield
+        - servico-brownfield
+        - ui-brownfield
+        - fullstack-greenfield
+        - servico-greenfield
+        - ui-greenfield
+        - pipeline-espec
       dependencies:
         - data-lifecycle-manager
         - bob-orchestrator
-        - create-doc
-        - correct-course
-        - create-deep-research-prompt
-        - brownfield-create-epic
-        - brownfield-create-story
-        - execute-checklist
-        - shard-doc
-        - spec-gather-requirements
-        - spec-write-spec
-        - session-resume
-        - execute-epic-plan
+        - criar-doc
+        - corrigir-rumo
+        - criar-prompt-pesquisa-profunda
+        - brownfield-criar-epic
+        - brownfield-criar-story
+        - executar-checklist
+        - fragmentar-doc
+        - espec-coletar-requisitos
+        - espec-escrever-spec
+        - retomar-sessao
+        - executar-plano-epic
         - prd-tmpl.yaml
         - brownfield-prd-tmpl.yaml
         - pm-checklist
@@ -13563,46 +13563,46 @@ entities:
       keywords:
         - po
       usedBy:
-        - brownfield-create-story
-        - cleanup-utilities
-        - create-next-story
-        - dev-backlog-debt
-        - dev-develop-story
-        - execute-epic-plan
-        - github-devops-github-pr-automation
-        - po-backlog-add
-        - po-close-story
-        - po-stories-index
-        - qa-backlog-add-followup
-        - qa-fix-issues
-        - qa-gate
-        - release-management
-        - story-checkpoint
+        - brownfield-criar-story
+        - limpar-utilitarios
+        - criar-proxima-story
+        - kai-backlog-debitos
+        - kai-desenvolver-story
+        - executar-plano-epic
+        - holt-automacao-pr
+        - eden-backlog-adicionar
+        - eden-fechar-story
+        - eden-indice-stories
+        - vera-backlog-followup
+        - vera-corrigir-issues
+        - vera-gate
+        - gestao-releases
+        - checkpoint-story
         - design-story-tmpl
         - antigravity-rules
         - claude-rules
         - codex-rules
         - cursor-rules
-        - memory-audit-checklist
-        - brownfield-fullstack
-        - brownfield-service
-        - brownfield-ui
-        - greenfield-fullstack
-        - greenfield-service
-        - greenfield-ui
-        - story-development-cycle
+        - checklist-auditoria-memoria
+        - fullstack-brownfield
+        - servico-brownfield
+        - ui-brownfield
+        - fullstack-greenfield
+        - servico-greenfield
+        - ui-greenfield
+        - ciclo-desenvolvimento-story
       dependencies:
-        - correct-course
-        - create-brownfield-story
-        - execute-checklist
-        - po-manage-story-backlog
-        - po-pull-story
-        - shard-doc
-        - po-sync-story
-        - validate-next-story
-        - po-close-story
-        - po-sync-story-to-clickup
-        - po-pull-story-from-clickup
+        - corrigir-rumo
+        - criar-story-brownfield
+        - executar-checklist
+        - eden-gerenciar-backlog
+        - eden-puxar-story
+        - fragmentar-doc
+        - eden-sincronizar-story
+        - validar-proxima-story
+        - eden-fechar-story
+        - eden-sincronizar-story-clickup
+        - eden-puxar-story-clickup
         - story-tmpl.yaml
         - po-master-checklist
         - change-checklist
@@ -13625,67 +13625,67 @@ entities:
       keywords:
         - qa
       usedBy:
-        - analyze-cross-artifact
-        - analyze-project-structure
-        - apply-qa-fixes
-        - build-autonomous
-        - cleanup-utilities
-        - create-next-story
-        - create-suite
-        - dev-develop-story
-        - execute-checklist
-        - execute-epic-plan
-        - github-devops-github-pr-automation
-        - qa-backlog-add-followup
-        - qa-create-fix-request
-        - qa-evidence-requirements
-        - qa-false-positive-detection
-        - qa-fix-issues
-        - qa-gate
-        - qa-review-build
-        - qa-review-story
-        - qa-run-tests
-        - security-scan
-        - spec-critique
-        - spec-write-spec
-        - validate-next-story
+        - analisar-artefatos-cruzados
+        - analisar-estrutura-projeto
+        - aplicar-correcoes-qa
+        - construir-autonomo
+        - limpar-utilitarios
+        - criar-proxima-story
+        - criar-suite
+        - kai-desenvolver-story
+        - executar-checklist
+        - executar-plano-epic
+        - holt-automacao-pr
+        - vera-backlog-followup
+        - vera-criar-pedido-correcao
+        - vera-requisitos-evidencia
+        - vera-detectar-falsos-positivos
+        - vera-corrigir-issues
+        - vera-gate
+        - vera-revisar-build
+        - vera-revisar-story
+        - vera-rodar-testes
+        - varredura-seguranca
+        - espec-critica
+        - espec-escrever-spec
+        - validar-proxima-story
         - design-story-tmpl
         - story-tmpl
         - antigravity-rules
         - claude-rules
         - codex-rules
         - cursor-rules
-        - brownfield-discovery
-        - brownfield-fullstack
-        - brownfield-service
-        - brownfield-ui
-        - greenfield-fullstack
-        - greenfield-service
-        - greenfield-ui
-        - qa-loop
-        - spec-pipeline
-        - story-development-cycle
+        - descoberta-brownfield
+        - fullstack-brownfield
+        - servico-brownfield
+        - ui-brownfield
+        - fullstack-greenfield
+        - servico-greenfield
+        - ui-greenfield
+        - loop-qualidade
+        - pipeline-espec
+        - ciclo-desenvolvimento-story
         - story-draft-checklist
       dependencies:
-        - qa-create-fix-request
-        - qa-generate-tests
-        - qa-nfr-assess
-        - qa-gate
-        - qa-review-build
-        - qa-review-proposal
-        - qa-review-story
-        - qa-risk-profile
-        - qa-run-tests
-        - qa-test-design
-        - qa-trace-requirements
-        - create-suite
-        - spec-critique
-        - qa-library-validation
-        - qa-security-checklist
-        - qa-migration-validation
-        - qa-evidence-requirements
-        - qa-false-positive-detection
-        - qa-browser-console-check
+        - vera-criar-pedido-correcao
+        - vera-gerar-testes
+        - vera-avaliar-nfr
+        - vera-gate
+        - vera-revisar-build
+        - vera-revisar-proposta
+        - vera-revisar-story
+        - vera-perfil-risco
+        - vera-rodar-testes
+        - vera-design-testes
+        - vera-rastrear-requisitos
+        - criar-suite
+        - espec-critica
+        - vera-validar-bibliotecas
+        - vera-checklist-seguranca
+        - vera-validar-migrations
+        - vera-requisitos-evidencia
+        - vera-detectar-falsos-positivos
+        - vera-verificar-console
         - qa-gate-tmpl.yaml
         - story-tmpl.yaml
         - browser
@@ -13711,26 +13711,26 @@ entities:
       keywords:
         - sm
       usedBy:
-        - brownfield-create-story
-        - dev-develop-story
-        - po-close-story
-        - validate-next-story
+        - brownfield-criar-story
+        - kai-desenvolver-story
+        - eden-fechar-story
+        - validar-proxima-story
         - design-story-tmpl
         - antigravity-rules
         - claude-rules
         - codex-rules
         - cursor-rules
-        - brownfield-fullstack
-        - brownfield-service
-        - brownfield-ui
-        - greenfield-fullstack
-        - greenfield-service
-        - greenfield-ui
-        - story-development-cycle
+        - fullstack-brownfield
+        - servico-brownfield
+        - ui-brownfield
+        - fullstack-greenfield
+        - servico-greenfield
+        - ui-greenfield
+        - ciclo-desenvolvimento-story
       dependencies:
-        - create-next-story
-        - execute-checklist
-        - correct-course
+        - criar-proxima-story
+        - executar-checklist
+        - corrigir-rumo
         - story-tmpl.yaml
         - story-draft-checklist
         - clickup
@@ -13756,15 +13756,15 @@ entities:
         - squad-creator
       usedBy: []
       dependencies:
-        - squad-creator-design
-        - squad-creator-create
-        - squad-creator-validate
-        - squad-creator-list
-        - squad-creator-migrate
-        - squad-creator-analyze
-        - squad-creator-extend
-        - squad-creator-download
-        - squad-creator-publish
+        - zara-desenhar
+        - zara-criar
+        - zara-validar
+        - zara-listar
+        - zara-migrar
+        - zara-analisar
+        - zara-estender
+        - zara-baixar
+        - zara-publicar
         - squad-creator-sync-raxo
         - context7
       externalDeps:
@@ -13795,41 +13795,41 @@ entities:
         - expert
         - ux-design-expert
       usedBy:
-        - brownfield-create-epic
-        - run-design-system-pipeline
-        - validate-next-story
+        - brownfield-criar-epic
+        - rodar-pipeline-design-system
+        - validar-proxima-story
         - design-story-tmpl
         - story-tmpl
         - claude-rules
         - codex-rules
-        - brownfield-discovery
-        - brownfield-ui
-        - design-system-build-quality
-        - greenfield-fullstack
-        - greenfield-ui
+        - descoberta-brownfield
+        - ui-brownfield
+        - qualidade-build-design-system
+        - fullstack-greenfield
+        - ui-greenfield
       dependencies:
-        - ux-user-research
-        - ux-create-wireframe
-        - generate-ai-frontend-prompt
-        - create-doc
-        - audit-codebase
-        - consolidate-patterns
-        - generate-shock-report
-        - extract-tokens
-        - setup-design-system
-        - generate-migration-strategy
-        - tailwind-upgrade
-        - audit-tailwind-config
-        - export-design-tokens-dtcg
-        - bootstrap-shadcn-library
-        - build-component
-        - compose-molecule
-        - extend-pattern
-        - generate-documentation
-        - calculate-roi
-        - ux-ds-scan-artifact
-        - run-design-system-pipeline
-        - execute-checklist
+        - lyra-pesquisa-usuarios
+        - lyra-criar-wireframe
+        - gerar-prompt-frontend-ia
+        - criar-doc
+        - auditar-codebase
+        - consolidar-padroes
+        - gerar-relatorio-impacto
+        - extrair-tokens
+        - configurar-design-system
+        - gerar-estrategia-migracao
+        - atualizar-tailwind
+        - auditar-config-tailwind
+        - exportar-design-tokens-dtcg
+        - iniciar-biblioteca-shadcn
+        - construir-componente
+        - compor-molecula
+        - estender-padrao
+        - gerar-documentacao
+        - calcular-roi
+        - lyra-escanear-artefato-ds
+        - rodar-pipeline-design-system
+        - executar-checklist
         - front-end-spec-tmpl.yaml
         - tokens-schema-tmpl.yaml
         - state-persistence-tmpl.yaml
@@ -13877,8 +13877,8 @@ entities:
       checksum: sha256:b8b52820ba1929ba12403fc437868dd9e8a9c2532abe99296ad05864618693b0
       lastVerified: '2026-03-11T00:48:55.919Z'
   checklists:
-    agent-quality-gate:
-      path: .raxos-core/development/checklists/agent-quality-gate.md
+    gate-qualidade-agente:
+      path: .raxos-core/development/checklists/gate-qualidade-agente.md
       layer: L2
       type: checklist
       purpose: '"Validate agent definitions meet Hybrid Loader quality standard + operational completeness"'
@@ -13898,8 +13898,8 @@ entities:
         extensionPoints: []
       checksum: sha256:46395b5c10794ca98321e4baaaaa1737485bec3f6bc3a616cf948478c0a1c644
       lastVerified: '2026-03-11T00:48:55.920Z'
-    brownfield-compatibility-checklist:
-      path: .raxos-core/development/checklists/brownfield-compatibility-checklist.md
+    checklist-compatibilidade-brownfield:
+      path: .raxos-core/development/checklists/checklist-compatibilidade-brownfield.md
       layer: L2
       type: checklist
       purpose: Brownfield Compatibility Checklist
@@ -13920,8 +13920,8 @@ entities:
         extensionPoints: []
       checksum: sha256:6c5ff5d7cd45395e8766bf5c941ece8b0d5557758ecead7bef3ac3e08abee899
       lastVerified: '2026-03-11T00:48:55.920Z'
-    issue-triage-checklist:
-      path: .raxos-core/development/checklists/issue-triage-checklist.md
+    checklist-triagem-issues:
+      path: .raxos-core/development/checklists/checklist-triagem-issues.md
       layer: L2
       type: checklist
       purpose: Issue Triage Checklist
@@ -13940,8 +13940,8 @@ entities:
         extensionPoints: []
       checksum: sha256:c6dbaae38c0e3030dbffebcbcf95e5e766e0294a7a678531531cbd7ad6e54e2b
       lastVerified: '2026-03-11T00:48:55.920Z'
-    memory-audit-checklist:
-      path: .raxos-core/development/checklists/memory-audit-checklist.md
+    checklist-auditoria-memoria:
+      path: .raxos-core/development/checklists/checklist-auditoria-memoria.md
       layer: L2
       type: checklist
       purpose: Memory Audit Checklist
@@ -13962,8 +13962,8 @@ entities:
         extensionPoints: []
       checksum: sha256:bb3ca4ea56d0294a7acc1e9f5bd690ee70c676c28950b8a7c3c25bef8e428f7e
       lastVerified: '2026-03-11T00:48:55.920Z'
-    self-critique-checklist:
-      path: .raxos-core/development/checklists/self-critique-checklist.md
+    checklist-autocritica:
+      path: .raxos-core/development/checklists/checklist-autocritica.md
       layer: L2
       type: checklist
       purpose: >-
@@ -14341,8 +14341,8 @@ entities:
       checksum: sha256:58422e884e46660216d5389878ae2f0ab619da7d34f34ed1dff917dfd8fed7db
       lastVerified: '2026-03-11T00:48:55.924Z'
   workflows:
-    auto-worktree:
-      path: .raxos-core/development/workflows/auto-worktree.yaml
+    worktree-automatico:
+      path: .raxos-core/development/workflows/worktree-automatico.yaml
       layer: L2
       type: workflow
       purpose: '>-'
@@ -14353,7 +14353,7 @@ entities:
       dependencies:
         - worktree-manager
         - worktree-manager.js
-        - create-worktree
+        - criar-worktree
       externalDeps: []
       plannedDeps: []
       lifecycle: experimental
@@ -14363,8 +14363,8 @@ entities:
         extensionPoints: []
       checksum: sha256:74b0dff78c2b91eda03b9914a73cc99807645c8e0b174e576d22e0b3f5b75be3
       lastVerified: '2026-03-11T00:48:55.925Z'
-    brownfield-discovery:
-      path: .raxos-core/development/workflows/brownfield-discovery.yaml
+    descoberta-brownfield:
+      path: .raxos-core/development/workflows/descoberta-brownfield.yaml
       layer: L2
       type: workflow
       purpose: '>-'
@@ -14388,8 +14388,8 @@ entities:
         extensionPoints: []
       checksum: sha256:a52662b683781546d4585d456aad1cb7d41343a8c934d9a6d6441f8d3dec5385
       lastVerified: '2026-03-11T00:48:55.927Z'
-    brownfield-fullstack:
-      path: .raxos-core/development/workflows/brownfield-fullstack.yaml
+    fullstack-brownfield:
+      path: .raxos-core/development/workflows/fullstack-brownfield.yaml
       layer: L2
       type: workflow
       purpose: '>-'
@@ -14414,8 +14414,8 @@ entities:
         extensionPoints: []
       checksum: sha256:5200308dfa759d6ce37270f63853a6c1424d47ec552142d9ada6174aaf5c22ff
       lastVerified: '2026-03-11T00:48:55.928Z'
-    brownfield-service:
-      path: .raxos-core/development/workflows/brownfield-service.yaml
+    servico-brownfield:
+      path: .raxos-core/development/workflows/servico-brownfield.yaml
       layer: L2
       type: workflow
       purpose: '>-'
@@ -14439,8 +14439,8 @@ entities:
         extensionPoints: []
       checksum: sha256:6ef271e25edd0dfe4235ea5aab14dbf89509250d8471580418ce58d50a1748e8
       lastVerified: '2026-03-11T00:48:55.928Z'
-    brownfield-ui:
-      path: .raxos-core/development/workflows/brownfield-ui.yaml
+    ui-brownfield:
+      path: .raxos-core/development/workflows/ui-brownfield.yaml
       layer: L2
       type: workflow
       purpose: '>-'
@@ -14465,8 +14465,8 @@ entities:
         extensionPoints: []
       checksum: sha256:553a05def42e2a884d59fdeaa1aaf07566e469e3ae30daf43543e8a934c1c67f
       lastVerified: '2026-03-11T00:48:55.928Z'
-    design-system-build-quality:
-      path: .raxos-core/development/workflows/design-system-build-quality.yaml
+    qualidade-build-design-system:
+      path: .raxos-core/development/workflows/qualidade-build-design-system.yaml
       layer: L2
       type: workflow
       purpose: '>-'
@@ -14487,8 +14487,8 @@ entities:
         extensionPoints: []
       checksum: sha256:e9aa8f3e1ae22aa0799627326a3548e78eee805e5652c12a15e84dbdbcd5ffe2
       lastVerified: '2026-03-11T00:48:55.929Z'
-    development-cycle:
-      path: .raxos-core/development/workflows/development-cycle.yaml
+    ciclo-desenvolvimento:
+      path: .raxos-core/development/workflows/ciclo-desenvolvimento.yaml
       layer: L2
       type: workflow
       purpose: '>-'
@@ -14497,7 +14497,7 @@ entities:
         - cycle
         - '============================================'
       usedBy:
-        - story-checkpoint
+        - checkpoint-story
       dependencies: []
       externalDeps: []
       plannedDeps:
@@ -14513,8 +14513,8 @@ entities:
         extensionPoints: []
       checksum: sha256:c22f2700d6c3dcd227efec711ab206b4fa9e268768a15be86eea0405e2c82c4d
       lastVerified: '2026-03-11T00:48:55.930Z'
-    epic-orchestration:
-      path: .raxos-core/development/workflows/epic-orchestration.yaml
+    orquestracao-epic:
+      path: .raxos-core/development/workflows/orquestracao-epic.yaml
       layer: L2
       type: workflow
       purpose: '>-'
@@ -14533,8 +14533,8 @@ entities:
         extensionPoints: []
       checksum: sha256:4bb9d91027036d089ab880e46e4b256290761c4dbf17d716abe61b541161fe05
       lastVerified: '2026-03-11T00:48:55.931Z'
-    greenfield-fullstack:
-      path: .raxos-core/development/workflows/greenfield-fullstack.yaml
+    fullstack-greenfield:
+      path: .raxos-core/development/workflows/fullstack-greenfield.yaml
       layer: L2
       type: workflow
       purpose: '>-'
@@ -14542,7 +14542,7 @@ entities:
         - greenfield
         - fullstack
       usedBy:
-        - environment-bootstrap
+        - preparar-ambiente
       dependencies:
         - devops
         - analyst
@@ -14562,8 +14562,8 @@ entities:
         extensionPoints: []
       checksum: sha256:106b47c4205ac395118a49f5d5fb194125f5c17819780f9a598ef434352013ef
       lastVerified: '2026-03-11T00:48:55.932Z'
-    greenfield-service:
-      path: .raxos-core/development/workflows/greenfield-service.yaml
+    servico-greenfield:
+      path: .raxos-core/development/workflows/servico-greenfield.yaml
       layer: L2
       type: workflow
       purpose: '>-'
@@ -14588,8 +14588,8 @@ entities:
         extensionPoints: []
       checksum: sha256:1b22d2ea83d2079878632f50351a21d7f2a9a8035283abd6fea701033774f9bb
       lastVerified: '2026-03-11T00:48:55.935Z'
-    greenfield-ui:
-      path: .raxos-core/development/workflows/greenfield-ui.yaml
+    ui-greenfield:
+      path: .raxos-core/development/workflows/ui-greenfield.yaml
       layer: L2
       type: workflow
       purpose: '>-'
@@ -14615,8 +14615,8 @@ entities:
         extensionPoints: []
       checksum: sha256:e7818aa9f7c8db4efd6d7fd631fb8ff6f1aac4202c3f6253dfd6d50dd708fc30
       lastVerified: '2026-03-11T00:48:55.935Z'
-    qa-loop:
-      path: .raxos-core/development/workflows/qa-loop.yaml
+    loop-qualidade:
+      path: .raxos-core/development/workflows/loop-qualidade.yaml
       layer: L2
       type: workflow
       purpose: '>-'
@@ -14625,9 +14625,9 @@ entities:
         - loop
       usedBy: []
       dependencies:
-        - qa-review-story
-        - qa-create-fix-request
-        - dev-apply-qa-fixes
+        - vera-revisar-story
+        - vera-criar-pedido-correcao
+        - kai-aplicar-correcoes-qa
         - qa
         - dev
       externalDeps: []
@@ -14640,8 +14640,8 @@ entities:
         extensionPoints: []
       checksum: sha256:585d5e5dd2cf4d5682e8db2a816caa588ecf5ae3b332f4a5ceec9f406b5f0f09
       lastVerified: '2026-03-11T00:48:55.937Z'
-    spec-pipeline:
-      path: .raxos-core/development/workflows/spec-pipeline.yaml
+    pipeline-espec:
+      path: .raxos-core/development/workflows/pipeline-espec.yaml
       layer: L2
       type: workflow
       purpose: '>-'
@@ -14650,11 +14650,11 @@ entities:
         - pipeline
       usedBy: []
       dependencies:
-        - spec-gather-requirements
-        - spec-assess-complexity
-        - spec-research-dependencies
-        - spec-write-spec
-        - spec-critique
+        - espec-coletar-requisitos
+        - espec-avaliar-complexidade
+        - espec-pesquisar-dependencias
+        - espec-escrever-spec
+        - espec-critica
         - pm
         - architect
         - analyst
@@ -14668,8 +14668,8 @@ entities:
         extensionPoints: []
       checksum: sha256:4604ff3e2e945fbbb45006e32d8de81c73cb38782526ca3c87924549ccc29ccf
       lastVerified: '2026-03-11T00:48:55.938Z'
-    story-development-cycle:
-      path: .raxos-core/development/workflows/story-development-cycle.yaml
+    ciclo-desenvolvimento-story:
+      path: .raxos-core/development/workflows/ciclo-desenvolvimento-story.yaml
       layer: L2
       type: workflow
       purpose: '>-'
@@ -14800,7 +14800,7 @@ entities:
         - approval
         - workflow
       usedBy:
-        - architect-analyze-impact
+        - nora-analisar-impacto
       dependencies: []
       externalDeps: []
       plannedDeps: []
@@ -14860,7 +14860,7 @@ entities:
         - backup
         - manager
       usedBy:
-        - improve-self
+        - auto-melhorar
       dependencies: []
       externalDeps: []
       plannedDeps: []
@@ -14923,7 +14923,7 @@ entities:
         - capability
         - analyzer
       usedBy:
-        - improve-self
+        - auto-melhorar
       dependencies:
         - security-checker
       externalDeps: []
@@ -15005,7 +15005,7 @@ entities:
         - quality
         - improver
       usedBy:
-        - dev-improve-code-quality
+        - kai-melhorar-qualidade-codigo
       dependencies: []
       externalDeps: []
       plannedDeps: []
@@ -15087,19 +15087,19 @@ entities:
         - component
         - generator
       usedBy:
-        - build-component
-        - compose-molecule
-        - create-brownfield-story
-        - create-deep-research-prompt
-        - create-doc
-        - create-next-story
-        - create-suite
-        - create-task
-        - create-workflow
-        - generate-ai-frontend-prompt
-        - generate-documentation
-        - generate-migration-strategy
-        - generate-shock-report
+        - construir-componente
+        - compor-molecula
+        - criar-story-brownfield
+        - criar-prompt-pesquisa-profunda
+        - criar-doc
+        - criar-proxima-story
+        - criar-suite
+        - criar-task
+        - criar-workflow
+        - gerar-prompt-frontend-ia
+        - gerar-documentacao
+        - gerar-estrategia-migracao
+        - gerar-relatorio-impacto
         - batch-creator
       dependencies:
         - template-engine
@@ -15151,8 +15151,8 @@ entities:
         - component
         - search
       usedBy:
-        - deprecate-component
-        - qa-generate-tests
+        - depreciar-componente
+        - vera-gerar-testes
       dependencies: []
       externalDeps: []
       plannedDeps: []
@@ -15237,7 +15237,7 @@ entities:
         - coverage
         - analyzer
       usedBy:
-        - qa-generate-tests
+        - vera-gerar-testes
       dependencies: []
       externalDeps: []
       plannedDeps: []
@@ -15301,9 +15301,9 @@ entities:
         - impact
         - analyzer
       usedBy:
-        - architect-analyze-impact
-        - propose-modification
-        - qa-review-proposal
+        - nora-analisar-impacto
+        - propor-modificacao
+        - vera-revisar-proposta
       dependencies: []
       externalDeps: []
       plannedDeps: []
@@ -15323,7 +15323,7 @@ entities:
         - diff
         - generator
       usedBy:
-        - qa-review-proposal
+        - vera-revisar-proposta
         - commit-message-generator
       dependencies: []
       externalDeps: []
@@ -15344,7 +15344,7 @@ entities:
         - documentation
         - synchronizer
       usedBy:
-        - sync-documentation
+        - sincronizar-documentacao
       dependencies: []
       externalDeps: []
       plannedDeps: []
@@ -15364,7 +15364,7 @@ entities:
         - framework
         - analyzer
       usedBy:
-        - analyze-framework
+        - analisar-framework
         - verify-workflow-gaps
       dependencies:
         - workflow-validator
@@ -15469,7 +15469,7 @@ entities:
         - gotchas
         - documenter
       usedBy:
-        - document-gotchas
+        - documentar-pegadinhas
       dependencies: []
       externalDeps: []
       plannedDeps: []
@@ -15489,7 +15489,7 @@ entities:
         - improvement
         - engine
       usedBy:
-        - analyze-framework
+        - analisar-framework
       dependencies: []
       externalDeps: []
       plannedDeps: []
@@ -15509,7 +15509,7 @@ entities:
         - improvement
         - validator
       usedBy:
-        - improve-self
+        - auto-melhorar
       dependencies:
         - security-checker
       externalDeps: []
@@ -15552,7 +15552,7 @@ entities:
         - risk
         - assessment
       usedBy:
-        - architect-analyze-impact
+        - nora-analisar-impacto
       dependencies: []
       externalDeps: []
       plannedDeps: []
@@ -15638,7 +15638,7 @@ entities:
         - pattern
         - extractor
       usedBy:
-        - extract-patterns
+        - extrair-padroes
         - analyst
       dependencies: []
       externalDeps: []
@@ -15659,7 +15659,7 @@ entities:
         - performance
         - analyzer
       usedBy:
-        - analyze-framework
+        - analisar-framework
       dependencies: []
       externalDeps: []
       plannedDeps: []
@@ -15700,7 +15700,7 @@ entities:
         - performance
         - optimizer
       usedBy:
-        - dev-optimize-performance
+        - kai-otimizar-performance
       dependencies: []
       externalDeps: []
       plannedDeps: []
@@ -15740,8 +15740,8 @@ entities:
         - plan
         - tracker
       usedBy:
-        - plan-execute-subtask
-        - qa-fix-issues
+        - plano-executar-subtask
+        - vera-corrigir-issues
         - epic-4-executor
       dependencies: []
       externalDeps: []
@@ -15763,8 +15763,8 @@ entities:
         - adapter
         - factory
       usedBy:
-        - po-pull-story
-        - po-sync-story
+        - eden-puxar-story
+        - eden-sincronizar-story
         - story-manager
       dependencies: []
       externalDeps: []
@@ -15829,7 +15829,7 @@ entities:
         - status
         - loader
       usedBy:
-        - init-project-status
+        - iniciar-status-projeto
         - greeting-builder
         - unified-activation-pipeline
       dependencies:
@@ -15916,7 +15916,7 @@ entities:
         - refactoring
         - suggester
       usedBy:
-        - dev-suggest-refactoring
+        - kai-sugerir-refatoracao
       dependencies: []
       externalDeps: []
       plannedDeps: []
@@ -15936,9 +15936,9 @@ entities:
         - repository
         - detector
       usedBy:
-        - github-devops-github-pr-automation
-        - github-devops-pre-push-quality-gate
-        - github-devops-version-management
+        - holt-automacao-pr
+        - holt-gate-pre-push
+        - holt-gestao-versoes
       dependencies: []
       externalDeps: []
       plannedDeps: []
@@ -15980,7 +15980,7 @@ entities:
         - sandbox
         - tester
       usedBy:
-        - improve-self
+        - auto-melhorar
       dependencies: []
       externalDeps: []
       plannedDeps: []
@@ -16189,7 +16189,7 @@ entities:
         - test
         - generator
       usedBy:
-        - qa-generate-tests
+        - vera-gerar-testes
       dependencies: []
       externalDeps: []
       plannedDeps: []
@@ -16210,7 +16210,7 @@ entities:
         - quality
         - assessment
       usedBy:
-        - qa-generate-tests
+        - vera-gerar-testes
       dependencies: []
       externalDeps: []
       plannedDeps: []
@@ -16314,7 +16314,7 @@ entities:
         - usage
         - analytics
       usedBy:
-        - analyze-framework
+        - analisar-framework
       dependencies: []
       externalDeps: []
       plannedDeps: []
@@ -16325,8 +16325,8 @@ entities:
         extensionPoints: []
       checksum: sha256:5328370f603d7601e7e69b2c19646fad8557394068955fc029b9bc4f70d66bfe
       lastVerified: '2026-03-11T00:48:55.953Z'
-    validate-agents:
-      path: .raxos-core/infrastructure/scripts/validate-agents.js
+    validar-agentes:
+      path: .raxos-core/infrastructure/scripts/validar-agentes.js
       layer: L2
       type: script
       purpose: '''...'' } - explicit format (preferred)'
@@ -16503,7 +16503,7 @@ entities:
         - impact
         - generator
       usedBy:
-        - architect-analyze-impact
+        - nora-analisar-impacto
       dependencies: []
       externalDeps: []
       plannedDeps: []
@@ -16523,13 +16523,13 @@ entities:
         - worktree
         - manager
       usedBy:
-        - create-worktree
-        - list-worktrees
-        - remove-worktree
+        - criar-worktree
+        - listar-worktrees
+        - remover-worktree
         - autonomous-build-loop
         - build-orchestrator
         - dev
-        - auto-worktree
+        - worktree-automatico
         - project-status-loader
         - story-worktree-hooks
       dependencies: []
@@ -16624,7 +16624,7 @@ entities:
         - brownfield
         - analyzer
       usedBy:
-        - analyze-brownfield
+        - analisar-brownfield
       dependencies: []
       externalDeps: []
       plannedDeps: []
@@ -16644,7 +16644,7 @@ entities:
         - config
         - generator
       usedBy:
-        - setup-project-docs
+        - configurar-docs-projeto
       dependencies: []
       externalDeps: []
       plannedDeps: []
@@ -16665,7 +16665,7 @@ entities:
         - config
         - loader
       usedBy:
-        - setup-project-docs
+        - configurar-docs-projeto
       dependencies: []
       externalDeps: []
       plannedDeps: []
@@ -16685,7 +16685,7 @@ entities:
         - doc
         - generator
       usedBy:
-        - setup-project-docs
+        - configurar-docs-projeto
       dependencies: []
       externalDeps: []
       plannedDeps: []
@@ -16706,7 +16706,7 @@ entities:
         - generator
         - '========================================'
       usedBy:
-        - setup-project-docs
+        - configurar-docs-projeto
       dependencies: []
       externalDeps: []
       plannedDeps: []
@@ -16726,8 +16726,8 @@ entities:
         - mode
         - detector
       usedBy:
-        - analyze-brownfield
-        - setup-project-docs
+        - analisar-brownfield
+        - configurar-docs-projeto
       dependencies: []
       externalDeps: []
       plannedDeps: []
@@ -16849,7 +16849,7 @@ entities:
         - llm
         - routing
       usedBy:
-        - setup-llm-routing
+        - configurar-roteamento-llm
       dependencies: []
       externalDeps: []
       plannedDeps: []
@@ -16950,8 +16950,8 @@ entities:
         - integrations
         - directory
       usedBy:
-        - db-supabase-setup
-        - environment-bootstrap
+        - juno-configurar-supabase
+        - preparar-ambiente
       dependencies:
         - tool-resolver
       externalDeps: []
@@ -16974,8 +16974,8 @@ entities:
         - github
         - cli
       usedBy:
-        - environment-bootstrap
-        - setup-github
+        - preparar-ambiente
+        - configurar-github
         - devops
         - po
       dependencies: []
@@ -16999,7 +16999,7 @@ entities:
         - tool
         - definition
       usedBy:
-        - setup-llm-routing
+        - configurar-roteamento-llm
       dependencies: []
       externalDeps: []
       plannedDeps: []
@@ -17019,7 +17019,7 @@ entities:
         - railway
         - cli
       usedBy:
-        - environment-bootstrap
+        - preparar-ambiente
         - architect
       dependencies: []
       externalDeps: []
@@ -17042,7 +17042,7 @@ entities:
         - supabase
         - cli
       usedBy:
-        - environment-bootstrap
+        - preparar-ambiente
         - architect
         - data-engineer
       dependencies: []
@@ -17145,7 +17145,7 @@ entities:
       keywords:
         - context7
       usedBy:
-        - qa-library-validation
+        - vera-validar-bibliotecas
         - analyst
         - architect
         - dev
@@ -17324,14 +17324,14 @@ entities:
         - checklist
         - navigation
       usedBy:
-        - brownfield-create-epic
-        - correct-course
-        - modify-agent
-        - modify-task
-        - modify-workflow
-        - propose-modification
-        - qa-review-proposal
-        - update-manifest
+        - brownfield-criar-epic
+        - corrigir-rumo
+        - modificar-agente
+        - modificar-task
+        - modificar-workflow
+        - propor-modificacao
+        - vera-revisar-proposta
+        - atualizar-manifest
         - raxos
         - pm
         - po
@@ -17511,16 +17511,16 @@ entities:
         - (po)
         - validation
       usedBy:
-        - brownfield-create-epic
-        - brownfield-create-story
-        - create-brownfield-story
-        - create-next-story
-        - dev-validate-next-story
-        - po-pull-story-from-clickup
-        - po-sync-story-to-clickup
-        - qa-trace-requirements
-        - sm-create-next-story
-        - validate-next-story
+        - brownfield-criar-epic
+        - brownfield-criar-story
+        - criar-story-brownfield
+        - criar-proxima-story
+        - kai-validar-proxima-story
+        - eden-puxar-story-clickup
+        - eden-sincronizar-story-clickup
+        - vera-rastrear-requisitos
+        - sage-criar-proxima-story
+        - validar-proxima-story
         - raxos
         - po
       dependencies: []
@@ -17566,7 +17566,7 @@ entities:
         - release
         - checklist
       usedBy:
-        - publish-npm
+        - publicar-npm
         - devops
       dependencies: []
       externalDeps: []
@@ -17578,8 +17578,8 @@ entities:
         extensionPoints: []
       checksum: sha256:a5e66e27d115abd544834a70f3dda429bc486fbcb569870031c4f79fd8ac6187
       lastVerified: '2026-03-11T00:48:55.961Z'
-    self-critique-checklist:
-      path: .raxos-core/product/checklists/self-critique-checklist.md
+    checklist-autocritica:
+      path: .raxos-core/product/checklists/checklist-autocritica.md
       layer: L2
       type: checklist
       purpose: '** Mandatory self-review checkpoints to catch issues before they propagate'
@@ -17589,7 +17589,7 @@ entities:
         - checklist
         - self-critique
       usedBy:
-        - build-autonomous
+        - construir-autonomo
         - dev
       dependencies:
         - dev
@@ -17776,7 +17776,7 @@ entities:
       checksum: sha256:f8e46f90bd0acc1e9697086d7a2008c7794bc767e99d0037c64e6800e9d17ef4
       lastVerified: '2026-03-11T00:48:55.962Z'
     integration-patterns:
-      path: .raxos-core/product/data/integration-patterns.md
+      path: .raxos-core/product/data/integration-padroes.md
       layer: L2
       type: data
       purpose: '** How design system integrates with MMOS, CreatorOS, InnerLens'
@@ -17860,7 +17860,7 @@ entities:
       checksum: sha256:4715262241ae6ba2da311865506781bd7273fa6ee1bd55e15968dfda542c2bec
       lastVerified: '2026-03-11T00:48:55.963Z'
     rls-security-patterns:
-      path: .raxos-core/product/data/rls-security-patterns.md
+      path: .raxos-core/product/data/rls-security-padroes.md
       layer: L2
       type: data
       purpose: '** Reference guide for implementing secure RLS policies'
@@ -17903,7 +17903,7 @@ entities:
       checksum: sha256:f00a3c039297b3cb6e00f68d5feb6534a27c2a0ad02afd14df50e4e0cf285aa4
       lastVerified: '2026-03-11T00:48:55.963Z'
     supabase-patterns:
-      path: .raxos-core/product/data/supabase-patterns.md
+      path: .raxos-core/product/data/supabase-padroes.md
       layer: L2
       type: data
       purpose: '** Reference guide for Supabase implementation patterns'

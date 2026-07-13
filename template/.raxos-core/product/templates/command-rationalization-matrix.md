@@ -44,11 +44,11 @@ This template provides a structured approach to analyze and rationalize agent co
 
 | # | Command | Category | Agent | Usage | Task File | Decision | Rationale | Migration Path |
 |---|---------|----------|-------|-------|-----------|----------|-----------|----------------|
-| 1 | example-command | Framework | raxos | HIGH (15) | create-doc.md | ✅ KEEP | Core meta-framework capability | N/A |
+| 1 | example-command | Framework | raxos | HIGH (15) | criar-doc.md | ✅ KEEP | Core meta-framework capability | N/A |
 | 2 | party-mode | Utility | raxos | ZERO (0) | N/A | ❌ REMOVE | Novelty feature, unused | Removed in v3.0 |
-| 3 | explain | DB Perf | data-engineer | HIGH (12) | db-explain.md | 🔀 MERGE | Into analyze-performance | *analyze-performance query |
-| 4 | analyze-hotpaths | DB Perf | data-engineer | MED (5) | db-analyze-hotpaths.md | 🔀 MERGE | Into analyze-performance | *analyze-performance hotpaths |
-| 5 | create-prd | Docs | raxos | MED (7) | create-doc.md | 🔄 DELEGATE | Better suited for @gerente | Use @gerente *create-prd |
+| 3 | explain | DB Perf | data-engineer | HIGH (12) | juno-explain.md | 🔀 MERGE | Into analisar-performance | *analisar-performance query |
+| 4 | analyze-hotpaths | DB Perf | data-engineer | MED (5) | juno-analisar-hotpaths.md | 🔀 MERGE | Into analisar-performance | *analisar-performance hotpaths |
+| 5 | create-prd | Docs | raxos | MED (7) | criar-doc.md | 🔄 DELEGATE | Better suited for @gerente | Use @gerente *create-prd |
 
 ---
 
@@ -79,17 +79,17 @@ done
 
 **After:** Single command with type parameter
 ```yaml
-- analyze-performance {type}: Query performance analysis
+- analisar-performance {type}: Query performance analysis
   # Types: query, hotpaths, interactive
-  # Example: *analyze-performance query "SELECT * FROM users"
+  # Example: *analisar-performance query "SELECT * FROM users"
 ```
 
 ### Pattern 2: Verb-Noun Consolidation
 **Before:** Multiple create commands
 ```yaml
-- create-agent: Create new agent
-- create-task: Create new task
-- create-workflow: Create new workflow
+- criar-agente: Create new agent
+- criar-task: Create new task
+- criar-workflow: Create new workflow
 ```
 
 **After:** Unified create with type

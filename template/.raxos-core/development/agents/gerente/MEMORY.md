@@ -16,7 +16,7 @@
 
 ### Delegation
 - Story creation → @mestre (`*draft`)
-- Course correction → @raxos (`*correct-course`)
+- Course correction → @raxos (`*corrigir-rumo`)
 - Deep research → @analista (`*research`)
 
 ### Bob Mode (user_profile=bob)

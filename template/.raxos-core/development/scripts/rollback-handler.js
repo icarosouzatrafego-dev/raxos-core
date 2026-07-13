@@ -20,7 +20,7 @@ class RollbackHandler {
   }
 
   /**
-   * Execute undo-last command
+   * Execute desfazer-ultimo command
    * @param {Object} options - Rollback options
    * @returns {Promise<Object>} Rollback result
    */

@@ -212,13 +212,13 @@ class WorkflowStateManager {
 
     const map = {
       blocked: {
-        command: `*orchestrate-status${storyArg}`,
+        command: `*orquestrar-status${storyArg}`,
         agent: '@po',
         rationale: 'Story is blocked. Surface blockers and unblock path first.',
         confidence: 0.95,
       },
       qa_rejected: {
-        command: `*apply-qa-fixes${storyArg}`,
+        command: `*aplicar-correcoes-qa${storyArg}`,
         agent: '@dev',
         rationale: 'QA rejected the story. Apply fixes before progressing.',
         confidence: 0.95,
@@ -520,7 +520,7 @@ class WorkflowStateManager {
     }
 
     lines.push('### Resume Command');
-    lines.push(`\`*run-workflow ${state.workflow_id} continue\``);
+    lines.push(`\`*rodar-workflow ${state.workflow_id} continue\``);
 
     return lines.join('\n');
   }

@@ -269,7 +269,7 @@ sections:
 # ═══════════════════════════════════════════════════════════════════════════════
 
 usage:
-  command: "@analista → *create-doc brownfield-risk-report"
+  command: "@analista → *criar-doc brownfield-risk-report"
   output: "docs/reports/BROWNFIELD-RISK-REPORT-{{phase}}.md"
   triggers:
     - Before each brownfield phase transition

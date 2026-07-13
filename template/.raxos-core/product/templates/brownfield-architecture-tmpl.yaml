@@ -9,7 +9,7 @@ template:
 
 workflow:
   mode: interactive
-  elicitation: advanced-elicitation
+  elicitation: elicitacao-avancada
 
 sections:
   - id: introduction
@@ -19,7 +19,7 @@ sections:
       
       This architecture document is for SIGNIFICANT enhancements to existing projects that require comprehensive architectural planning. Before proceeding:
       
-      1. **Verify Complexity**: Confirm this enhancement requires architectural planning. For simple additions, recommend: "For simpler changes that don't require architectural planning, consider using the brownfield-create-epic or brownfield-create-story task with the Product Owner instead."
+      1. **Verify Complexity**: Confirm this enhancement requires architectural planning. For simple additions, recommend: "For simpler changes that don't require architectural planning, consider using the brownfield-criar-epic or brownfield-criar-story task with the Product Owner instead."
       
       2. **REQUIRED INPUTS**:
          - Completed brownfield-prd.md

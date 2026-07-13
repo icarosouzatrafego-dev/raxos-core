@@ -54,51 +54,51 @@ Parse `## Mission:` from your spawn prompt and match:
 ### Phase 1: Research & Specification
 | Mission Keyword | Task File | Extra Resources |
 |----------------|-----------|-----------------|
-| `user-research` / `research` | `ux-user-research.md` | — |
-| `wireframe` | `ux-create-wireframe.md` | — |
-| `generate-ui-prompt` | `generate-ai-frontend-prompt.md` | — |
-| `create-frontend-spec` | `create-doc.md` | `front-end-spec-tmpl.yaml` (template) |
+| `user-research` / `research` | `lyra-pesquisa-usuarios.md` | — |
+| `wireframe` | `lyra-criar-wireframe.md` | — |
+| `generate-ui-prompt` | `gerar-prompt-frontend-ia.md` | — |
+| `create-frontend-spec` | `criar-doc.md` | `front-end-spec-tmpl.yaml` (template) |
 
 ### Phase 2: Audit & Analysis
 | Mission Keyword | Task File | Extra Resources |
 |----------------|-----------|-----------------|
-| `audit` | `audit-codebase.md` | `pattern-audit-checklist.md` (checklist) |
-| `consolidate` | `consolidate-patterns.md` | — |
-| `shock-report` | `generate-shock-report.md` | `shock-report-tmpl.html` (template) |
+| `audit` | `auditar-codebase.md` | `pattern-audit-checklist.md` (checklist) |
+| `consolidate` | `consolidar-padroes.md` | — |
+| `shock-report` | `gerar-relatorio-impacto.md` | `shock-report-tmpl.html` (template) |
 
 ### Phase 3: Design System Setup
 | Mission Keyword | Task File | Extra Resources |
 |----------------|-----------|-----------------|
-| `tokenize` / `extract-tokens` | `extract-tokens.md` | `tokens-schema-tmpl.yaml` (template) |
-| `setup` / `setup-design-system` | `setup-design-system.md` | — |
-| `migrate` | `generate-migration-strategy.md` | `migration-strategy-tmpl.md` (template), `migration-readiness-checklist.md` (checklist) |
-| `upgrade-tailwind` | `tailwind-upgrade.md` | — |
-| `audit-tailwind-config` | `audit-tailwind-config.md` | — |
-| `export-dtcg` | `export-design-tokens-dtcg.md` | `token-exports-css-tmpl.css`, `token-exports-tailwind-tmpl.js` (templates) |
-| `bootstrap-shadcn` | `bootstrap-shadcn-library.md` | — |
+| `tokenize` / `extrair-tokens` | `extrair-tokens.md` | `tokens-schema-tmpl.yaml` (template) |
+| `setup` / `configurar-design-system` | `configurar-design-system.md` | — |
+| `migrate` | `gerar-estrategia-migracao.md` | `migration-strategy-tmpl.md` (template), `migration-readiness-checklist.md` (checklist) |
+| `upgrade-tailwind` | `atualizar-tailwind.md` | — |
+| `auditar-config-tailwind` | `auditar-config-tailwind.md` | — |
+| `export-dtcg` | `exportar-design-tokens-dtcg.md` | `token-exports-css-tmpl.css`, `token-exports-tailwind-tmpl.js` (templates) |
+| `bootstrap-shadcn` | `iniciar-biblioteca-shadcn.md` | — |
 
 ### Phase 4: Component Building
 | Mission Keyword | Task File | Extra Resources |
 |----------------|-----------|-----------------|
-| `build` / `build-component` | `build-component.md` | `component-react-tmpl.tsx` (template), `component-quality-checklist.md` (checklist) |
-| `compose` / `compose-molecule` | `compose-molecule.md` | — |
-| `extend` / `extend-pattern` | `extend-pattern.md` | — |
+| `build` / `construir-componente` | `construir-componente.md` | `component-react-tmpl.tsx` (template), `component-quality-checklist.md` (checklist) |
+| `compose` / `compor-molecula` | `compor-molecula.md` | — |
+| `extend` / `estender-padrao` | `estender-padrao.md` | — |
 
 ### Phase 5: Validation & Documentation
 | Mission Keyword | Task File | Extra Resources |
 |----------------|-----------|-----------------|
-| `document` | `generate-documentation.md` | — |
+| `document` | `gerar-documentacao.md` | — |
 | `a11y-check` / `accessibility-audit` | Inline audit | `accessibility-wcag-checklist.md` (checklist) |
-| `calculate-roi` | `calculate-roi.md` | — |
-| `scan` / `ds-scan` | `ux-ds-scan-artifact.md` | `ds-artifact-analysis.md` (template) |
-| `check-distinctiveness` | `execute-checklist.md` | `distinctiveness-checklist.md` (checklist) |
+| `calcular-roi` | `calcular-roi.md` | — |
+| `scan` / `ds-scan` | `lyra-escanear-artefato-ds.md` | `ds-artifact-analysis.md` (template) |
+| `check-distinctiveness` | `executar-checklist.md` | `distinctiveness-checklist.md` (checklist) |
 
 ### Shared
 | Mission Keyword | Task File | Extra Resources |
 |----------------|-----------|-----------------|
-| `develop-story` (default) | `dev-develop-story.md` | `story-dod-checklist.md`, `component-quality-checklist.md` (checklists) |
+| `develop-story` (default) | `kai-desenvolver-story.md` | `story-dod-checklist.md`, `component-quality-checklist.md` (checklists) |
 | `integrate` | `integrate-Squad.md` | — |
-| `execute-checklist` | `execute-checklist.md` | Target checklist passed in prompt |
+| `executar-checklist` | `executar-checklist.md` | Target checklist passed in prompt |
 
 **Path resolution**: Tasks at `.raxos-core/development/tasks/`, checklists at `.raxos-core/product/checklists/`, templates at `.raxos-core/product/templates/`, data at `.raxos-core/product/data/` and `.raxos-core/data/`.
 

@@ -183,7 +183,7 @@ def main():
 ║  AÇÃO: Crie um dos documentos acima com o plano aprovado, depois tente       ║
 ║        novamente a operação de código.                                       ║
 ║                                                                              ║
-║  DICA: Use `*create-doc architecture` para criar doc de arquitetura          ║
+║  DICA: Use `*criar-doc architecture` para criar doc de arquitetura          ║
 ║        Ou crie docs/approved-plans/{name}.md com o plano resumido             ║
 ║                                                                              ║
 ╚══════════════════════════════════════════════════════════════════════════════╝

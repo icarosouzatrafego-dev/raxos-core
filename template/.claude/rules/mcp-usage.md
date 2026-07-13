@@ -10,11 +10,11 @@ paths: **/*
 
 | Operation | Agent | Command |
 |-----------|-------|---------|
-| Search MCP catalog | DevOps | `*search-mcp` |
-| Add MCP server | DevOps | `*add-mcp` |
-| List enabled MCPs | DevOps | `*list-mcps` |
-| Remove MCP server | DevOps | `*remove-mcp` |
-| Setup Docker MCP | DevOps | `*setup-mcp-docker` |
+| Search MCP catalog | DevOps | `*buscar-mcp` |
+| Add MCP server | DevOps | `*adicionar-mcp` |
+| List enabled MCPs | DevOps | `*listar-mcps` |
+| Remove MCP server | DevOps | `*remover-mcp` |
+| Setup Docker MCP | DevOps | `*configurar-mcp-docker` |
 
 Other agents (Dev, Architect, etc.) are MCP **consumers**, not administrators. If MCP management is needed, delegate to @devops.
 
@@ -173,4 +173,4 @@ mcp__docker-gateway__fetch-apify-docs              # Fetch documentation page
 
 **Working MCPs:** EXA works because its key is in `~/.docker/mcp/config.yaml` under `apiKeys`
 
-For detailed instructions, see `*add-mcp` task or ask @devops for assistance.
+For detailed instructions, see `*adicionar-mcp` task or ask @devops for assistance.

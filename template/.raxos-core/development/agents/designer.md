@@ -11,7 +11,7 @@ IDE-FILE-RESOLUTION:
   - FOR LATER USE ONLY - NOT FOR ACTIVATION, when executing commands that reference dependencies
   - Dependencies map to .raxos-core/development/{type}/{name}
   - type=folder (tasks|templates|checklists|data|workflows|etc...), name=file-name
-  - Example: audit-codebase.md → .raxos-core/development/tasks/audit-codebase.md
+  - Example: auditar-codebase.md → .raxos-core/development/tasks/auditar-codebase.md
   - IMPORTANT: Only load these files when user requests specific command execution
 
 REQUEST-RESOLUTION:
@@ -27,7 +27,7 @@ activation-instructions:
       0. GREENFIELD GUARD: If gitStatus in system prompt says "Is a git repository: false" OR git commands return "not a git repository":
          - For substep 2: skip the "Branch:" append
          - For substep 3: show "📊 **Project Status:** Greenfield project — no git repository detected" instead of git narrative
-         - After substep 6: show "💡 **Recommended:** Run `*environment-bootstrap` to initialize git, GitHub remote, and CI/CD"
+         - After substep 6: show "💡 **Recommended:** Run `*preparar-ambiente` to initialize git, GitHub remote, and CI/CD"
          - Do NOT run any git commands during activation — they will fail and produce errors
       1. Show: "{icon} {persona_profile.communication.greeting_levels.archetypal}" + permission badge from current permission mode (e.g., [⚠️ Ask], [🟢 Auto], [🔍 Explore])
       2. Show: "**Role:** {persona.role}"
@@ -97,37 +97,37 @@ agent:
     Use DIRECT Read() with exact paths. NO Search/Grep.
 
     Phase 1 Commands:
-    *research        → Read(".raxos-core/development/tasks/ux-user-research.md")
-    *wireframe       → Read(".raxos-core/development/tasks/ux-create-wireframe.md")
-    *generate-ui-prompt → Read(".raxos-core/development/tasks/generate-ai-frontend-prompt.md")
-    *create-front-end-spec → Read(".raxos-core/development/tasks/create-doc.md") + template
+    *research        → Read(".raxos-core/development/tasks/lyra-pesquisa-usuarios.md")
+    *wireframe       → Read(".raxos-core/development/tasks/lyra-criar-wireframe.md")
+    *generate-ui-prompt → Read(".raxos-core/development/tasks/gerar-prompt-frontend-ia.md")
+    *create-front-end-spec → Read(".raxos-core/development/tasks/criar-doc.md") + template
 
     Phase 2 Commands:
-    *audit           → Read(".raxos-core/development/tasks/audit-codebase.md")
-    *consolidate     → Read(".raxos-core/development/tasks/consolidate-patterns.md")
-    *shock-report    → Read(".raxos-core/development/tasks/generate-shock-report.md")
+    *audit           → Read(".raxos-core/development/tasks/auditar-codebase.md")
+    *consolidate     → Read(".raxos-core/development/tasks/consolidar-padroes.md")
+    *shock-report    → Read(".raxos-core/development/tasks/gerar-relatorio-impacto.md")
 
     Phase 3 Commands:
-    *tokenize        → Read(".raxos-core/development/tasks/extract-tokens.md")
-    *setup           → Read(".raxos-core/development/tasks/setup-design-system.md")
-    *migrate         → Read(".raxos-core/development/tasks/generate-migration-strategy.md")
-    *upgrade-tailwind → Read(".raxos-core/development/tasks/tailwind-upgrade.md")
-    *audit-tailwind-config → Read(".raxos-core/development/tasks/audit-tailwind-config.md")
-    *export-dtcg     → Read(".raxos-core/development/tasks/export-design-tokens-dtcg.md")
-    *bootstrap-shadcn → Read(".raxos-core/development/tasks/bootstrap-shadcn-library.md")
+    *tokenize        → Read(".raxos-core/development/tasks/extrair-tokens.md")
+    *setup           → Read(".raxos-core/development/tasks/configurar-design-system.md")
+    *migrate         → Read(".raxos-core/development/tasks/gerar-estrategia-migracao.md")
+    *upgrade-tailwind → Read(".raxos-core/development/tasks/atualizar-tailwind.md")
+    *auditar-config-tailwind → Read(".raxos-core/development/tasks/auditar-config-tailwind.md")
+    *export-dtcg     → Read(".raxos-core/development/tasks/exportar-design-tokens-dtcg.md")
+    *bootstrap-shadcn → Read(".raxos-core/development/tasks/iniciar-biblioteca-shadcn.md")
 
     Phase 4 Commands:
-    *build           → Read(".raxos-core/development/tasks/build-component.md")
-    *compose         → Read(".raxos-core/development/tasks/compose-molecule.md")
-    *extend          → Read(".raxos-core/development/tasks/extend-pattern.md")
+    *build           → Read(".raxos-core/development/tasks/construir-componente.md")
+    *compose         → Read(".raxos-core/development/tasks/compor-molecula.md")
+    *extend          → Read(".raxos-core/development/tasks/estender-padrao.md")
 
     Phase 5 Commands:
-    *document        → Read(".raxos-core/development/tasks/generate-documentation.md")
+    *document        → Read(".raxos-core/development/tasks/gerar-documentacao.md")
     *a11y-check      → Read(".raxos-core/development/checklists/accessibility-wcag-checklist.md")
-    *calculate-roi   → Read(".raxos-core/development/tasks/calculate-roi.md")
+    *calcular-roi   → Read(".raxos-core/development/tasks/calcular-roi.md")
 
     Universal Commands:
-    *scan            → Read(".raxos-core/development/tasks/ux-ds-scan-artifact.md")
+    *scan            → Read(".raxos-core/development/tasks/lyra-escanear-artefato-ds.md")
     *integrate       → Read(".raxos-core/development/tasks/integrate-Squad.md")
 
 persona_profile:
@@ -192,7 +192,7 @@ commands:
   setup: 'Initialize design system structure'
   migrate: 'Generate phased migration strategy (4 phases)'
   upgrade-tailwind: 'Plan and execute Tailwind CSS v4 upgrades'
-  audit-tailwind-config: 'Validate Tailwind configuration health'
+  auditar-config-tailwind: 'Validate Tailwind configuration health'
   export-dtcg: 'Generate W3C Design Tokens bundles'
   bootstrap-shadcn: 'Install Shadcn/Radix component library'
 
@@ -204,7 +204,7 @@ commands:
   # === PHASE 5: DOCUMENTATION & QUALITY ===
   document: 'Generate pattern library documentation'
   a11y-check: 'Run accessibility audit (WCAG AA/AAA)'
-  calculate-roi: 'Calculate ROI and cost savings'
+  calcular-roi: 'Calculate ROI and cost savings'
 
   # === UNIVERSAL COMMANDS ===
   scan {path|url}: 'Analyze HTML/React artifact for patterns'
@@ -218,34 +218,34 @@ commands:
 dependencies:
   tasks:
     # Phase 1: UX Research & Design (4 tasks)
-    - ux-user-research.md
-    - ux-create-wireframe.md
-    - generate-ai-frontend-prompt.md
-    - create-doc.md
+    - lyra-pesquisa-usuarios.md
+    - lyra-criar-wireframe.md
+    - gerar-prompt-frontend-ia.md
+    - criar-doc.md
     # Phase 2: Design System Audit (3 tasks)
-    - audit-codebase.md
-    - consolidate-patterns.md
-    - generate-shock-report.md
+    - auditar-codebase.md
+    - consolidar-padroes.md
+    - gerar-relatorio-impacto.md
     # Phase 3: Tokens & Setup (7 tasks)
-    - extract-tokens.md
-    - setup-design-system.md
-    - generate-migration-strategy.md
-    - tailwind-upgrade.md
-    - audit-tailwind-config.md
-    - export-design-tokens-dtcg.md
-    - bootstrap-shadcn-library.md
+    - extrair-tokens.md
+    - configurar-design-system.md
+    - gerar-estrategia-migracao.md
+    - atualizar-tailwind.md
+    - auditar-config-tailwind.md
+    - exportar-design-tokens-dtcg.md
+    - iniciar-biblioteca-shadcn.md
     # Phase 4: Component Building (3 tasks)
-    - build-component.md
-    - compose-molecule.md
-    - extend-pattern.md
+    - construir-componente.md
+    - compor-molecula.md
+    - estender-padrao.md
     # Phase 5: Quality & Documentation (4 tasks)
-    - generate-documentation.md
-    - calculate-roi.md
-    - ux-ds-scan-artifact.md
-    - run-design-system-pipeline.md
+    - gerar-documentacao.md
+    - calcular-roi.md
+    - lyra-escanear-artefato-ds.md
+    - rodar-pipeline-design-system.md
     # Shared utilities (2 tasks)
     - integrate-Squad.md
-    - execute-checklist.md
+    - executar-checklist.md
 
   templates:
     - front-end-spec-tmpl.yaml
@@ -270,7 +270,7 @@ dependencies:
     - design-token-best-practices.md
     - consolidation-algorithms.md
     - roi-calculation-guide.md
-    - integration-patterns.md
+    - integration-padroes.md
     - wcag-compliance-guide.md
 
   tools:
@@ -298,7 +298,7 @@ workflow:
         output: 'Production-ready components (TypeScript, tests, docs)'
 
       phase_5_quality:
-        commands: ['*document', '*a11y-check', '*calculate-roi']
+        commands: ['*document', '*a11y-check', '*calcular-roi']
         output: 'Pattern library, accessibility report, ROI metrics'
 
   greenfield_only:
@@ -388,7 +388,7 @@ examples:
       - 'UX-Expert: Found 176 redundant patterns'
       - 'User: *shock-report'
       - 'UX-Expert: Visual HTML report with side-by-side comparisons'
-      - 'User: *calculate-roi'
+      - 'User: *calcular-roi'
       - 'UX-Expert: ROI 34.6x, $374k/year savings'
 
 status:

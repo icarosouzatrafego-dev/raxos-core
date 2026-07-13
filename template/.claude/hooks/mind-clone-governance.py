@@ -171,7 +171,7 @@ def main():
 ║  1. *collect-sources  → Coletar fontes (livros, entrevistas, artigos)        ║
 ║  2. *extract-voice-dna → Extrair padrões linguísticos                        ║
 ║  3. *extract-thinking-dna → Extrair frameworks e heurísticas                 ║
-║  4. *create-agent → Criar agent a partir do DNA                              ║
+║  4. *criar-agente → Criar agent a partir do DNA                              ║
 ║                                                                              ║
 ║  LOCAIS VERIFICADOS:                                                         ║
 ║  • squads/{pack_name}/data/minds/{agent_id}_dna.yaml

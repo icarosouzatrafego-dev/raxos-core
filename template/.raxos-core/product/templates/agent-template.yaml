@@ -15,17 +15,17 @@
 #   Scripts:    {{AGENT_ID}}-{script-name}.js
 #
 # Examples for this agent:
-#   ✅ {{AGENT_ID}}-greenfield-ui.yaml (workflow)
+#   ✅ {{AGENT_ID}}-ui-greenfield.yaml (workflow)
 #   ✅ {{AGENT_ID}}-user-research.md (task)
 #   ✅ {{AGENT_ID}}-report-tmpl.yaml (template)
 #   ✅ {{AGENT_ID}}-validation-checklist.md (checklist)
 #   ✅ {{AGENT_ID}}-connection-manager.js (script)
 #
 # SHARED dependencies (used by multiple agents) do NOT use agent prefix:
-#   ✅ create-doc.md (used by pm, po, sm)
-#   ✅ execute-checklist.md (used by qa, dev)
+#   ✅ criar-doc.md (used by pm, po, sm)
+#   ✅ executar-checklist.md (used by qa, dev)
 #
-# Use *create-task command to automatically apply naming convention.
+# Use *criar-task command to automatically apply naming convention.
 #
 ###############################################################################
 

@@ -5,7 +5,7 @@
  * Story: 6.1.7.1 - Task Content Completion
  * Purpose: Resolve {TODO: task identifier} placeholders in all 114 task files
  * 
- * Converts filenames to camelCase format (e.g., dev-develop-story.md → devDevelopStory())
+ * Converts filenames to camelCase format (e.g., kai-desenvolver-story.md → devDevelopStory())
  */
 
 const fs = require('fs');

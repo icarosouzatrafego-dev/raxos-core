@@ -9,7 +9,7 @@ template:
 
 workflow:
   mode: interactive
-  elicitation: advanced-elicitation
+  elicitation: elicitacao-avancada
 
 sections:
   - id: goals-context

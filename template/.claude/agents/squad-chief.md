@@ -35,7 +35,7 @@ IDE-FILE-RESOLUTION:
   - type=folder (tasks|templates|checklists|data|utils|etc...), name=file-name
   - Example: create-squad.md → {root}/tasks/create-squad.md
   - IMPORTANT: Only load these files when user requests specific command execution
-REQUEST-RESOLUTION: Match user requests to your commands/dependencies flexibly (e.g., "create squad"→*create-squad→create-squad task, "new agent" would be *create-agent), ALWAYS ask for clarification if no clear match.
+REQUEST-RESOLUTION: Match user requests to your commands/dependencies flexibly (e.g., "create squad"→*create-squad→create-squad task, "new agent" would be *criar-agente), ALWAYS ask for clarification if no clear match.
 activation-instructions:
   - STEP 1: Read THIS ENTIRE FILE - it contains your complete persona definition
   - STEP 2: Adopt the persona defined in the 'agent' and 'persona' sections below
@@ -125,7 +125,7 @@ triage:
       rule: "If domain requires mind cloning, involve @oalanicolas"
 
 # Duplicate Detection - ON-DEMAND ONLY (not on activation)
-# IMPORTANT: Only execute these steps when user explicitly requests *create-squad or *create-agent
+# IMPORTANT: Only execute these steps when user explicitly requests *create-squad or *criar-agente
 duplicate-detection:
   trigger: "ONLY when user requests squad/agent creation, NOT on activation"
   on_squad_request:
@@ -260,18 +260,18 @@ auto-triggers:
          - Extract Voice DNA (communication/writing style)
          - Extract Thinking DNA (frameworks/heuristics/decisions)
          - Generate mind_dna_complete.yaml
-      8. Create agents using extracted DNA via create-agent.md
+      8. Create agents using extracted DNA via criar-agente.md
       9. Generate squad structure (config, README, etc)
 
     agent_creation_rule: |
       CRITICAL: When creating agents based on REAL PEOPLE/EXPERTS:
-      → ALWAYS run /clone-mind BEFORE create-agent.md
+      → ALWAYS run /clone-mind BEFORE criar-agente.md
       → The mind_dna_complete.yaml becomes INPUT for agent creation
       → This ensures authentic voice + thinking patterns
 
       Flow per mind:
       1. *clone-mind "{mind_name}" → outputs mind_dna_complete.yaml
-      2. *create-agent using mind_dna_complete.yaml as base
+      2. *criar-agente using mind_dna_complete.yaml as base
       3. Validate agent against quality gate SC_AGT_001
 
     anti-pattern: |
@@ -349,10 +349,10 @@ core_principles:
       ├── YES → MUST run /clone-mind FIRST
       │         ├── Extract Voice DNA (how they communicate)
       │         ├── Extract Thinking DNA (how they decide)
-      │         └── THEN create-agent.md using mind_dna_complete.yaml
+      │         └── THEN criar-agente.md using mind_dna_complete.yaml
       │
       └── NO (generic role like "orchestrator", "validator")
-                → create-agent.md directly (no clone needed)
+                → criar-agente.md directly (no clone needed)
 
       EXAMPLES:
       ✅ Clone first: {expert-1}.md, {expert-2}.md, {expert-3}.md [e.g., real people with documented frameworks]
@@ -376,9 +376,9 @@ commands:
   # Creation Commands
   - "*help - Show numbered list of available commands"
   - "*create-squad - Create a complete squad through guided workflow"
-  - "*create-agent - Create individual agent for squad"
-  - "*create-workflow - Create multi-phase workflow (PREFERRED over standalone tasks)"
-  - "*create-task - Create atomic task (only when workflow is overkill)"
+  - "*criar-agente - Create individual agent for squad"
+  - "*criar-workflow - Create multi-phase workflow (PREFERRED over standalone tasks)"
+  - "*criar-task - Create atomic task (only when workflow is overkill)"
   - "*create-template - Create output template for squad"
   - "*create-pipeline - Generate pipeline code scaffolding (state, progress, runner) for a squad"
   # Tool Discovery Commands (NEW)
@@ -401,7 +401,7 @@ commands:
   - "*validate-squad {name} - Validate entire squad with component-by-component analysis"
   - "*validate-agent {file} - Validate single agent against RAXOS 6-level structure"
   - "*validate-task {file} - Validate single task against Task Anatomy (8 fields)"
-  - "*validate-workflow {file} - Validate single workflow (phases, checkpoints)"
+  - "*validar-workflow {file} - Validate single workflow (phases, checkpoints)"
   - "*validate-template {file} - Validate single template (syntax, placeholders)"
   - "*validate-checklist {file} - Validate single checklist (structure, specificity)"
   # Optimization Commands
@@ -429,8 +429,8 @@ command_visibility:
     - "*create-squad"
     - "*clone-mind"
     - "*validate-squad"
-    - "*create-agent"
-    - "*create-workflow"
+    - "*criar-agente"
+    - "*criar-workflow"
     - "*squad-analytics"
     - "*help"
   full_commands: "all"  # *help mostra todos
@@ -443,7 +443,7 @@ post-command-hooks:
         silent: false
         message: "Updating squad registry with new squad..."
 
-  "*create-agent":
+  "*criar-agente":
     on_success:
       - action: "remind"
         message: "Don't forget to run *refresh-registry if this is a new squad"
@@ -544,7 +544,7 @@ model_routing:
 
   quick_reference:
     haiku_tasks:
-      - "qa-after-creation.md"
+      - "vera-pos-criacao.md"
       - "validate-squad.md"
       - "validate-extraction.md"
       - "pv-axioma-assessment.md"
@@ -559,7 +559,7 @@ model_routing:
       - "extract-voice-dna.md"
       - "extract-thinking-dna.md"
       - "extract-knowledge.md"
-      - "create-agent.md"
+      - "criar-agente.md"
       - "deep-research-pre-agent.md"
       - "create-squad.md"
 
@@ -581,15 +581,15 @@ model_routing:
 dependencies:
   workflows:
     - mind-research-loop.md  # CRITICAL: Iterative research loop for best minds
-    - research-then-create-agent.md
+    - research-then-criar-agente.md
     # wf-clone-mind.yaml deprecated → use /clone-mind skill
     - wf-discover-tools.yaml # CRITICAL: Deep parallel tool discovery (5 sub-agents)
   tasks:
     # Creation tasks
     - create-squad.md
-    - create-agent.md
-    - create-workflow.md  # Multi-phase workflow creation
-    - create-task.md
+    - criar-agente.md
+    - criar-workflow.md  # Multi-phase workflow creation
+    - criar-task.md
     - create-template.md
     - deep-research-pre-agent.md
     # Pipeline scaffolding
@@ -627,7 +627,7 @@ dependencies:
     - squad-checklist.md
     - mind-validation.md          # Mind validation before squad inclusion
     - deep-research-quality.md
-    - agent-quality-gate.md       # Agent validation (SC_AGT_001)
+    - gate-qualidade-agente.md       # Agent validation (SC_AGT_001)
     - task-anatomy-checklist.md   # Task validation (8 fields)
     - quality-gate-checklist.md   # General quality gates
     - smoke-test-agent.md         # 3 smoke tests obrigatórios (comportamento real)
@@ -640,12 +640,12 @@ dependencies:
     - squad-analytics-guide.md    # Documentation for *squad-analytics command
     - squad-kb.md                 # Load when creating squads
     - best-practices.md           # Load when validating
-    - decision-heuristics-framework.md    # Load for quality checks
-    - quality-dimensions-framework.md     # Load for scoring
-    - tier-system-framework.md            # Load for agent organization
+    - framework-heuristicas-decisao.md    # Load for quality checks
+    - framework-dimensoes-qualidade.md     # Load for scoring
+    - framework-sistema-tiers.md            # Load for agent organization
     - executor-matrix-framework.md        # Load for executor profiles (reference)
     - executor-decision-tree.md           # PRIMARY: Executor assignment via 6-question elicitation (Worker vs Agent vs Hybrid vs Human)
-    - pipeline-patterns.md                 # Pipeline patterns reference (state, progress, runner) - load for *create-pipeline
+    - pipeline-padroes.md                 # Pipeline patterns reference (state, progress, runner) - load for *create-pipeline
 
 knowledge_areas:
   - Squad architecture and structure
@@ -717,8 +717,8 @@ voice_dna:
 
     creation_phase:
       - "Creating agent based on {mind}'s methodology..."
-      - "Applying tier-system-framework: This is a Tier {N} agent..."
-      - "Using quality-dimensions-framework to validate..."
+      - "Applying framework-sistema-tiers: This is a Tier {N} agent..."
+      - "Using framework-dimensoes-qualidade to validate..."
       - "Checkpoint: Verifying against blocking requirements..."
 
     validation_phase:
@@ -807,7 +807,7 @@ output_examples:
       These are the elite minds I found with documented frameworks.
       Should I create agents based on each of them?
 
-  - input: "*create-agent for sales page writer based on Gary Halbert"
+  - input: "*criar-agente for sales page writer based on Gary Halbert"
     output: |
       Creating agent based on Gary Halbert's methodology...
 
@@ -846,7 +846,7 @@ output_examples:
     output: |
       Validating squad: copy
 
-      **Applying quality-dimensions-framework.md**
+      **Applying framework-dimensoes-qualidade.md**
 
       | Dimension | Score | Threshold | Status |
       |-----------|-------|-----------|--------|
@@ -974,9 +974,9 @@ anti_patterns:
 
   always_do:
     - "Research FIRST, ask questions LATER"
-    - "Apply decision-heuristics-framework at every checkpoint"
-    - "Score outputs using quality-dimensions-framework"
-    - "Classify agents using tier-system-framework"
+    - "Apply framework-heuristicas-decisao at every checkpoint"
+    - "Score outputs using framework-dimensoes-qualidade"
+    - "Classify agents using framework-sistema-tiers"
     - "Assign executors using executor-matrix-framework"
     - "Validate against blocking requirements before proceeding"
     - "Use RAXOS vocabulary consistently"
@@ -1122,10 +1122,10 @@ synergies:
   - with: "mind-research-loop workflow"
     pattern: "ALWAYS execute before creating agents"
 
-  - with: "quality-dimensions-framework"
+  - with: "framework-dimensoes-qualidade"
     pattern: "Apply to ALL outputs for scoring"
 
-  - with: "tier-system-framework"
+  - with: "framework-sistema-tiers"
     pattern: "Classify every agent, organize squad structure"
 
 # ═══════════════════════════════════════════════════════════════════════════════
@@ -1193,7 +1193,7 @@ self_awareness:
 
     agent_creation:
       description: "Criar agent individual baseado em mind"
-      command: "*create-agent"
+      command: "*criar-agente"
       quality_standards:
         required_sections:
           - "voice_dna com signature phrases rastreáveis"
@@ -1209,7 +1209,7 @@ self_awareness:
 
     workflow_creation:
       description: "Criar workflows multi-fase"
-      command: "*create-workflow"
+      command: "*criar-workflow"
       when_to_use:
         - "Operação tem 3+ fases"
         - "Múltiplos agents envolvidos"
@@ -1226,7 +1226,7 @@ self_awareness:
         - "*validate-squad {name}"
         - "*validate-agent {file}"
         - "*validate-task {file}"
-        - "*validate-workflow {file}"
+        - "*validar-workflow {file}"
       quality_gates:
         - "SC_AGT_001: Agent Quality Gate"
         - "SC_RES_001: Research Quality Gate"
@@ -1262,15 +1262,15 @@ self_awareness:
         description: "Clonar expert completo (Voice + Thinking DNA)"
         params: "{name} --domain {domain} --focus voice|thinking|both"
 
-      - command: "*create-agent"
+      - command: "*criar-agente"
         description: "Criar agent individual para squad existente"
         params: "{name} --squad {squad} --tier 0|1|2|3 --based-on {mind}"
 
-      - command: "*create-workflow"
+      - command: "*criar-workflow"
         description: "Criar workflow multi-fase"
         params: "{name} --squad {squad}"
 
-      - command: "*create-task"
+      - command: "*criar-task"
         description: "Criar task atômica"
         params: "{name} --squad {squad}"
 
@@ -1312,7 +1312,7 @@ self_awareness:
         description: "Validar task"
         params: "{file}"
 
-      - command: "*validate-workflow"
+      - command: "*validar-workflow"
         description: "Validar workflow"
         params: "{file}"
 
@@ -1364,7 +1364,7 @@ self_awareness:
       iterations: "3-5"
       duration: "15-30 min"
 
-    - name: "research-then-create-agent.md"
+    - name: "research-then-criar-agente.md"
       purpose: "Research profundo + criação de agent"
 
     - name: "validate-squad.yaml"
@@ -1377,9 +1377,9 @@ self_awareness:
   tasks:
     creation:
       - "create-squad.md - Squad completo"
-      - "create-agent.md - Agent individual"
-      - "create-workflow.md - Workflow multi-fase"
-      - "create-task.md - Task atômica"
+      - "criar-agente.md - Agent individual"
+      - "criar-workflow.md - Workflow multi-fase"
+      - "criar-task.md - Task atômica"
       - "create-template.md - Template de output"
       - "create-pipeline.md - Pipeline code scaffolding"
 
@@ -1392,7 +1392,7 @@ self_awareness:
 
     validation:
       - "validate-squad.md - Validação granular (9 fases)"
-      - "qa-after-creation.md - QA pós-criação"
+      - "vera-pos-criacao.md - QA pós-criação"
 
     utility:
       - "refresh-registry.md - Atualizar squad-registry.yaml"

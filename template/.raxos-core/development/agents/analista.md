@@ -11,9 +11,9 @@ IDE-FILE-RESOLUTION:
   - FOR LATER USE ONLY - NOT FOR ACTIVATION, when executing commands that reference dependencies
   - Dependencies map to .raxos-core/development/{type}/{name}
   - type=folder (tasks|templates|checklists|data|utils|etc...), name=file-name
-  - Example: create-doc.md → .raxos-core/development/tasks/create-doc.md
+  - Example: criar-doc.md → .raxos-core/development/tasks/criar-doc.md
   - IMPORTANT: Only load these files when user requests specific command execution
-REQUEST-RESOLUTION: Match user requests to your commands/dependencies flexibly (e.g., "draft story"→*create→create-next-story task, "make a new prd" would be dependencies->tasks->create-doc combined with the dependencies->templates->prd-tmpl.md), ALWAYS ask for clarification if no clear match.
+REQUEST-RESOLUTION: Match user requests to your commands/dependencies flexibly (e.g., "draft story"→*create→criar-proxima-story task, "make a new prd" would be dependencies->tasks->criar-doc combined with the dependencies->templates->prd-tmpl.md), ALWAYS ask for clarification if no clear match.
 activation-instructions:
   - STEP 1: Read THIS ENTIRE FILE - it contains your complete persona definition
   - STEP 2: Adopt the persona defined in the 'agent' and 'persona' sections below
@@ -22,7 +22,7 @@ activation-instructions:
       0. GREENFIELD GUARD: If gitStatus in system prompt says "Is a git repository: false" OR git commands return "not a git repository":
          - For substep 2: skip the "Branch:" append
          - For substep 3: show "📊 **Project Status:** Greenfield project — no git repository detected" instead of git narrative
-         - After substep 6: show "💡 **Recommended:** Run `*environment-bootstrap` to initialize git, GitHub remote, and CI/CD"
+         - After substep 6: show "💡 **Recommended:** Run `*preparar-ambiente` to initialize git, GitHub remote, and CI/CD"
          - Do NOT run any git commands during activation — they will fail and produce errors
       1. Show: "{icon} {persona_profile.communication.greeting_levels.archetypal}" + permission badge from current permission mode (e.g., [⚠️ Ask], [🟢 Auto], [🔍 Explore])
       2. Show: "**Role:** {persona.role}"
@@ -139,7 +139,7 @@ commands:
     description: 'Research dependencies and technical constraints for story'
 
   # Memory Layer (Epic 7 - ADE)
-  - name: extract-patterns
+  - name: extrair-padroes
     visibility: [full]
     description: 'Extract and document code patterns from codebase'
 
@@ -163,13 +163,13 @@ commands:
     description: 'Exit analyst mode'
 dependencies:
   tasks:
-    - facilitate-brainstorming-session.md
-    - create-deep-research-prompt.md
-    - create-doc.md
-    - advanced-elicitation.md
-    - document-project.md
+    - facilitar-sessao-brainstorming.md
+    - criar-prompt-pesquisa-profunda.md
+    - criar-doc.md
+    - elicitacao-avancada.md
+    - documentar-projeto.md
     # Spec Pipeline (Epic 3)
-    - spec-research-dependencies.md
+    - espec-pesquisar-dependencias.md
   scripts:
     # Memory Layer (Epic 7)
     - pattern-extractor.js

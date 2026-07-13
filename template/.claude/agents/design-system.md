@@ -50,29 +50,29 @@ Parse `## Mission:` from your spawn prompt and match:
 ### Brownfield Workflow (Audit → Build)
 | Mission Keyword | Task File | Description |
 |----------------|-----------|-------------|
-| `audit` | `audit-codebase.md` | Scan for UI pattern redundancies |
-| `consolidate` | `consolidate-patterns.md` | Reduce using clustering (47→3 = 93.6%) |
-| `tokenize` | `extract-tokens.md` | Generate design token system |
-| `migrate` | `generate-migration-strategy.md` | Create phased migration strategy |
-| `calculate-roi` | `calculate-roi.md` | Cost analysis + savings projection |
-| `shock-report` | `generate-shock-report.md` | Visual HTML report showing chaos + ROI |
+| `audit` | `auditar-codebase.md` | Scan for UI pattern redundancies |
+| `consolidate` | `consolidar-padroes.md` | Reduce using clustering (47→3 = 93.6%) |
+| `tokenize` | `extrair-tokens.md` | Generate design token system |
+| `migrate` | `gerar-estrategia-migracao.md` | Create phased migration strategy |
+| `calcular-roi` | `calcular-roi.md` | Cost analysis + savings projection |
+| `shock-report` | `gerar-relatorio-impacto.md` | Visual HTML report showing chaos + ROI |
 
 ### Greenfield/Component Building
 | Mission Keyword | Task File | Description |
 |----------------|-----------|-------------|
-| `setup` | `setup-design-system.md` | Initialize design system structure |
-| `build` | `build-component.md` | Generate production-ready component |
-| `compose` | `compose-molecule.md` | Build molecule from atoms |
-| `extend` | `extend-pattern.md` | Add variant to existing component |
-| `document` | `generate-documentation.md` | Generate pattern library docs |
+| `setup` | `configurar-design-system.md` | Initialize design system structure |
+| `build` | `construir-componente.md` | Generate production-ready component |
+| `compose` | `compor-molecula.md` | Build molecule from atoms |
+| `extend` | `estender-padrao.md` | Add variant to existing component |
+| `document` | `gerar-documentacao.md` | Generate pattern library docs |
 
 ### Modernization & Tooling
 | Mission Keyword | Task File | Description |
 |----------------|-----------|-------------|
-| `upgrade-tailwind` | `tailwind-upgrade.md` | Tailwind CSS v4 upgrades |
-| `audit-tailwind-config` | `audit-tailwind-config.md` | Validate @theme, purge, class health |
-| `export-dtcg` | `export-design-tokens-dtcg.md` | W3C Design Tokens (DTCG) + OKLCH |
-| `bootstrap-shadcn` | `bootstrap-shadcn-library.md` | Install Shadcn/Radix library |
+| `upgrade-tailwind` | `atualizar-tailwind.md` | Tailwind CSS v4 upgrades |
+| `auditar-config-tailwind` | `auditar-config-tailwind.md` | Validate @theme, purge, class health |
+| `export-dtcg` | `exportar-design-tokens-dtcg.md` | W3C Design Tokens (DTCG) + OKLCH |
+| `bootstrap-shadcn` | `iniciar-biblioteca-shadcn.md` | Install Shadcn/Radix library |
 
 ### Artifact Analysis
 | Mission Keyword | Task File | Description |
@@ -152,7 +152,7 @@ a11y-audit → contrast-matrix → focus-order → aria-audit
 
 ### Audit-Only (Executive Report)
 ```
-audit → shock-report → calculate-roi
+audit → shock-report → calcular-roi
 ```
 
 ## 5. Core Principles (Brad Frost Philosophy)

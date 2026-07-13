@@ -78,7 +78,7 @@ Handoff artifacts are stored at `.raxos/handoffs/` (runtime, gitignored). Format
 
 ## Template Reference
 
-Full template: `.raxos-core/development/templates/agent-handoff-tmpl.yaml`
+Full template: `.raxos-core/development/templates/handoff-agente-tmpl.yaml`
 
 ## Example
 

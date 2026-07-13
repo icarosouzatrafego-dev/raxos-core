@@ -72,7 +72,7 @@ Parse `## Mission:` from your spawn prompt and match:
 | `appsec-audit` / `code-audit` | `appsec-code-audit.md` | @jim-manico |
 | `secure-coding` | `secure-coding-review.md` | @jim-manico |
 | `owasp-check` | `owasp-top10-audit.md` | @jim-manico |
-| `api-security` | `api-security-audit.md` | @jim-manico |
+| `api-security` | `api-auditoria-seguranca.md` | @jim-manico |
 | `auth-review` | `authentication-review.md` | @jim-manico |
 
 ### Defensive Security (Blue Team)

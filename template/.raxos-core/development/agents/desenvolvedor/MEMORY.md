@@ -13,7 +13,7 @@
 ### Project Structure
 - `.raxos-core/core/` — Core modules (cortex, session, code-intel, orchestration)
 - `.raxos-core/development/` — Agents, tasks, templates, scripts
-- `.raxos-core/infrastructure/` — CI/CD, git detection, project-status
+- `.raxos-core/infrastructure/` — CI/CD, git detection, status-projeto
 - `tests/` — Test suites (mirrors source structure)
 - `docs/stories/` — Story files (active development)
 

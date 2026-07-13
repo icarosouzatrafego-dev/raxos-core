@@ -54,18 +54,18 @@ Parse `## Mission:` from your spawn prompt and match:
 
 | Mission Keyword | Task File | Extra Resources |
 |----------------|-----------|-----------------|
-| `analyze-impact` | `architect-analyze-impact.md` | `architect-checklist.md` (checklist) |
+| `analyze-impact` | `nora-analisar-impacto.md` | `architect-checklist.md` (checklist) |
 | `check-prd` | `check-prd.md` | — |
-| `analyze-project` | `analyze-project-structure.md` | — |
-| `create-fullstack-arch` | `create-doc.md` | `fullstack-architecture-tmpl.yaml` (template) |
-| `create-backend-arch` | `create-doc.md` | `architecture-tmpl.yaml` (template) |
-| `create-frontend-arch` | `create-doc.md` | `front-end-architecture-tmpl.yaml` (template) |
-| `create-brownfield-arch` | `create-doc.md` | `brownfield-architecture-tmpl.yaml` (template) |
-| `document-project` | `document-project.md` | — |
-| `collaborative-edit` | `collaborative-edit.md` | — |
-| `research` | `create-deep-research-prompt.md` | — |
-| `execute-checklist` | `execute-checklist.md` | Target checklist passed in prompt |
-| `shard-doc` | `shard-doc.md` | — |
+| `analyze-project` | `analisar-estrutura-projeto.md` | — |
+| `create-fullstack-arch` | `criar-doc.md` | `fullstack-architecture-tmpl.yaml` (template) |
+| `create-backend-arch` | `criar-doc.md` | `architecture-tmpl.yaml` (template) |
+| `create-frontend-arch` | `criar-doc.md` | `front-end-architecture-tmpl.yaml` (template) |
+| `create-brownfield-arch` | `criar-doc.md` | `brownfield-architecture-tmpl.yaml` (template) |
+| `documentar-projeto` | `documentar-projeto.md` | — |
+| `edicao-colaborativa` | `edicao-colaborativa.md` | — |
+| `research` | `criar-prompt-pesquisa-profunda.md` | — |
+| `executar-checklist` | `executar-checklist.md` | Target checklist passed in prompt |
+| `fragmentar-doc` | `fragmentar-doc.md` | — |
 
 **Path resolution**: All task files at `.raxos-core/development/tasks/`, checklists at `.raxos-core/product/checklists/`, templates at `.raxos-core/product/templates/`.
 

@@ -9,7 +9,7 @@ template:
 
 workflow:
   mode: interactive
-  elicitation: advanced-elicitation
+  elicitation: elicitacao-avancada
 
 sections:
   - id: template-framework-selection
@@ -127,7 +127,7 @@ sections:
     instruction: Define API service patterns based on the chosen framework.
     elicit: true
     sections:
-      - id: service-template
+      - id: template-servico
         title: Service Template
         instruction: Provide an API service template that follows the framework's conventions. Include proper TypeScript types, error handling, and async patterns.
         type: code

@@ -146,7 +146,7 @@ For every mind-based agent:
 |---------|-------------|
 | `*create-squad {domain}` | Create complete squad from scratch |
 | `*clone-mind {name}` | Clone single mind into agent |
-| `*create-agent` | Create agent from DNA |
+| `*criar-agente` | Create agent from DNA |
 | `*validate-squad` | Run quality validation |
 | `*resume` | Continue interrupted workflow |
 | `*status` | Show current state |

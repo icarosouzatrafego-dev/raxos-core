@@ -52,17 +52,17 @@ Parse `## Mission:` from your spawn prompt and match:
 
 | Mission Keyword | Task File | Extra Resources |
 |----------------|-----------|-----------------|
-| `validate-story` | `validate-next-story.md` | `po-master-checklist.md` (checklist), `change-checklist.md` (checklist) |
-| `backlog-review` | `po-manage-story-backlog.md` | — |
-| `backlog-add` | `po-manage-story-backlog.md` | — (use add mode) |
+| `validate-story` | `validar-proxima-story.md` | `po-master-checklist.md` (checklist), `change-checklist.md` (checklist) |
+| `backlog-review` | `eden-gerenciar-backlog.md` | — |
+| `backlog-add` | `eden-gerenciar-backlog.md` | — (use add mode) |
 | `epic-context` | `po-epic-context.md` | — |
-| `create-story` | `create-brownfield-story.md` | `story-tmpl.yaml` (template) |
-| `pull-story` | `po-pull-story.md` | — |
-| `sync-story` | `po-sync-story.md` | — |
-| `stories-index` | `po-stories-index.md` | — |
-| `correct-course` | `correct-course.md` | — |
-| `execute-checklist` | `execute-checklist.md` | Target checklist passed in prompt |
-| `shard-doc` | `shard-doc.md` | — |
+| `create-story` | `criar-story-brownfield.md` | `story-tmpl.yaml` (template) |
+| `pull-story` | `eden-puxar-story.md` | — |
+| `sync-story` | `eden-sincronizar-story.md` | — |
+| `stories-index` | `eden-indice-stories.md` | — |
+| `corrigir-rumo` | `corrigir-rumo.md` | — |
+| `executar-checklist` | `executar-checklist.md` | Target checklist passed in prompt |
+| `fragmentar-doc` | `fragmentar-doc.md` | — |
 | `retrospective` | Inline retrospective protocol | — |
 
 **Path resolution**: All task files at `.raxos-core/development/tasks/`, checklists at `.raxos-core/product/checklists/`, templates at `.raxos-core/product/templates/`.

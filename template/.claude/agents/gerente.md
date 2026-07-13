@@ -52,16 +52,16 @@ Parse `## Mission:` from your spawn prompt and match:
 
 | Mission Keyword | Task File | Extra Resources |
 |----------------|-----------|-----------------|
-| `create-prd` | `create-doc.md` | `prd-tmpl.yaml` (template), `pm-checklist.md` (checklist) |
-| `create-brownfield-prd` | `create-doc.md` | `brownfield-prd-tmpl.yaml` (template), `pm-checklist.md` (checklist) |
-| `create-epic` | `brownfield-create-epic.md` | — |
-| `create-story` | `brownfield-create-story.md` | — |
+| `create-prd` | `criar-doc.md` | `prd-tmpl.yaml` (template), `pm-checklist.md` (checklist) |
+| `create-brownfield-prd` | `criar-doc.md` | `brownfield-prd-tmpl.yaml` (template), `pm-checklist.md` (checklist) |
+| `create-epic` | `brownfield-criar-epic.md` | — |
+| `create-story` | `brownfield-criar-story.md` | — |
 | `brownfield-enhancement` | `brownfield-enhancement.yaml` (workflow) | — |
 | `check-prd` | `check-prd.md` | — |
-| `research` | `create-deep-research-prompt.md` | — |
-| `correct-course` | `correct-course.md` | `change-checklist.md` (checklist) |
-| `execute-checklist` | `execute-checklist.md` | Target checklist passed in prompt |
-| `shard-doc` | `shard-doc.md` | — |
+| `research` | `criar-prompt-pesquisa-profunda.md` | — |
+| `corrigir-rumo` | `corrigir-rumo.md` | `change-checklist.md` (checklist) |
+| `executar-checklist` | `executar-checklist.md` | Target checklist passed in prompt |
+| `fragmentar-doc` | `fragmentar-doc.md` | — |
 
 **Path resolution**: All task files at `.raxos-core/development/tasks/`, checklists at `.raxos-core/product/checklists/`, templates at `.raxos-core/product/templates/`, workflows at `.raxos-core/development/workflows/`.
 

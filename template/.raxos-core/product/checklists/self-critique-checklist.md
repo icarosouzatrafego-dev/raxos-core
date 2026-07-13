@@ -1,6 +1,6 @@
 # Self-Critique Checklist
 
-> **Used By:** `plan-execute-subtask.md` (Coder Agent Steps 5.5 & 6.5)
+> **Used By:** `plano-executar-subtask.md` (Coder Agent Steps 5.5 & 6.5)
 > **Purpose:** Mandatory self-review checkpoints to catch issues before they propagate
 
 ---
@@ -286,8 +286,8 @@ anti_patterns:
 
 This checklist is referenced by:
 
-- `.raxos-core/development/tasks/plan-execute-subtask.md`
-- `autoClaude.selfCritique.checklistRef: self-critique-checklist.md`
+- `.raxos-core/development/tasks/plano-executar-subtask.md`
+- `autoClaude.selfCritique.checklistRef: checklist-autocritica.md`
 
 Steps 5.5 and 6.5 in the Coder Agent workflow are MANDATORY gates. The subtask cannot proceed without passing these checkpoints.
 

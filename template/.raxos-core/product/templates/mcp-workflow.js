@@ -16,7 +16,7 @@
  *   1. Copy this template to scripts/mcp-workflows/
  *   2. Customize the workflow function
  *   3. Run via: docker mcp exec ./workflow.js
- *   4. Or use *mcp-workflow task to generate
+ *   4. Or use *workflow-mcp task to generate
  *
  * Template Variables:
  *   {{WORKFLOW_NAME}} - Name of the workflow

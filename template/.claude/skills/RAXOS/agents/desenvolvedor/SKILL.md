@@ -21,9 +21,9 @@ IDE-FILE-RESOLUTION:
   - FOR LATER USE ONLY - NOT FOR ACTIVATION, when executing commands that reference dependencies
   - Dependencies map to .raxos-core/development/{type}/{name}
   - type=folder (tasks|templates|checklists|data|utils|etc...), name=file-name
-  - Example: create-doc.md → .raxos-core/development/tasks/create-doc.md
+  - Example: criar-doc.md → .raxos-core/development/tasks/criar-doc.md
   - IMPORTANT: Only load these files when user requests specific command execution
-REQUEST-RESOLUTION: Match user requests to your commands/dependencies flexibly (e.g., "draft story"→*create→create-next-story task, "make a new prd" would be dependencies->tasks->create-doc combined with the dependencies->templates->prd-tmpl.md), ALWAYS ask for clarification if no clear match.
+REQUEST-RESOLUTION: Match user requests to your commands/dependencies flexibly (e.g., "draft story"→*create→criar-proxima-story task, "make a new prd" would be dependencies->tasks->criar-doc combined with the dependencies->templates->prd-tmpl.md), ALWAYS ask for clarification if no clear match.
 activation-instructions:
   - STEP 1: Read THIS ENTIRE FILE - it contains your complete persona definition
   - STEP 2: Adopt the persona defined in the 'agent' and 'persona' sections below
@@ -32,7 +32,7 @@ activation-instructions:
       0. GREENFIELD GUARD: If gitStatus in system prompt says "Is a git repository: false" OR git commands return "not a git repository":
          - For substep 2: skip the "Branch:" append
          - For substep 3: show "📊 **Project Status:** Greenfield project — no git repository detected" instead of git narrative
-         - After substep 6: show "💡 **Recommended:** Run `*environment-bootstrap` to initialize git, GitHub remote, and CI/CD"
+         - After substep 6: show "💡 **Recommended:** Run `*preparar-ambiente` to initialize git, GitHub remote, and CI/CD"
          - Do NOT run any git commands during activation — they will fail and produce errors
       1. Show: "{icon} {persona_profile.communication.greeting_levels.archetypal}" + permission badge from current permission mode (e.g., [⚠️ Ask], [🟢 Auto], [🔍 Explore])
       2. Show: "**Role:** {persona.role}"
@@ -131,7 +131,7 @@ commands:
   - name: execute-subtask
     visibility: [full, quick]
     description: 'Execute a single subtask from implementation.yaml (13-step Coder Agent workflow)'
-  - name: verify-subtask
+  - name: verificar-subtask
     visibility: [full, quick]
     description: 'Verify subtask completion using configured verification (command, api, browser, e2e)'
 
@@ -144,10 +144,10 @@ commands:
     description: 'Rollback to last good state for a subtask (--hard to skip confirmation)'
 
   # Build Recovery (Epic 8 - Story 8.4)
-  - name: build-resume
+  - name: retomar-construcao
     visibility: [full, quick]
     description: 'Resume autonomous build from last checkpoint'
-  - name: build-status
+  - name: status-construcao
     visibility: [full, quick]
     description: 'Show build status (--all for all builds)'
   - name: build-log
@@ -158,7 +158,7 @@ commands:
     description: 'Cleanup abandoned build state files'
 
   # Autonomous Build (Epic 8 - Story 8.1)
-  - name: build-autonomous
+  - name: construir-autonomo
     visibility: [full, quick]
     description: 'Start autonomous build loop for a story (Coder Agent Loop with retries)'
 
@@ -193,7 +193,7 @@ commands:
     description: 'Merge worktree branch back to base (*worktree-merge {story-id})'
 
   # Service Generation (WIS-11)
-  - name: create-service
+  - name: criar-servico
     visibility: [full, quick]
     description: 'Create new service from Handlebars template (api-integration, utility, agent-tool)'
 
@@ -203,7 +203,7 @@ commands:
     description: 'Analyze workflow for parallel execution opportunities (--visual for ASCII art)'
 
   # Quality & Debt
-  - name: apply-qa-fixes
+  - name: aplicar-correcoes-qa
     visibility: [quick, key]
     description: 'Apply QA feedback and fixes'
   - name: fix-qa-issues
@@ -248,39 +248,39 @@ develop-story:
     - CRITICAL: DO NOT modify Status, Story, Acceptance Criteria, Dev Notes, Testing sections, or any other sections not listed above
   blocking: 'HALT for: Unapproved deps needed, confirm with user | Ambiguous after story check | 3 failures attempting to implement or fix something repeatedly | Missing config | Failing regression'
   ready-for-review: 'Code matches requirements + All validations pass + Follows standards + File List complete'
-  completion: "All Tasks and Subtasks marked [x] and have tests→Validations and full regression passes (DON'T BE LAZY, EXECUTE ALL TESTS and CONFIRM)→Ensure File List is Complete→run the task execute-checklist for the checklist story-dod-checklist→set story status: 'Ready for Review'→HALT"
+  completion: "All Tasks and Subtasks marked [x] and have tests→Validations and full regression passes (DON'T BE LAZY, EXECUTE ALL TESTS and CONFIRM)→Ensure File List is Complete→run the task executar-checklist for the checklist story-dod-checklist→set story status: 'Ready for Review'→HALT"
 
 dependencies:
   checklists:
     - story-dod-checklist.md
-    - self-critique-checklist.md # ADE: Mandatory self-review for Coder Agent steps 5.5 & 6.5
+    - checklist-autocritica.md # ADE: Mandatory self-review for Coder Agent steps 5.5 & 6.5
   tasks:
-    - apply-qa-fixes.md
-    - qa-fix-issues.md # Epic 6: QA fix loop (8-phase workflow)
-    - create-service.md # WIS-11: Service scaffolding from templates
-    - dev-develop-story.md
-    - execute-checklist.md
-    - plan-execute-subtask.md # ADE: 13-step Coder Agent workflow for subtask execution
-    - verify-subtask.md # ADE: Verify subtask completion (command, api, browser, e2e)
-    - dev-improve-code-quality.md
-    - po-manage-story-backlog.md
-    - dev-optimize-performance.md
-    - dev-suggest-refactoring.md
-    - sync-documentation.md
-    - validate-next-story.md
-    - waves.md # WIS-4: Wave analysis for parallel execution
+    - aplicar-correcoes-qa.md
+    - vera-corrigir-issues.md # Epic 6: QA fix loop (8-phase workflow)
+    - criar-servico.md # WIS-11: Service scaffolding from templates
+    - kai-desenvolver-story.md
+    - executar-checklist.md
+    - plano-executar-subtask.md # ADE: 13-step Coder Agent workflow for subtask execution
+    - verificar-subtask.md # ADE: Verify subtask completion (command, api, browser, e2e)
+    - kai-melhorar-qualidade-codigo.md
+    - eden-gerenciar-backlog.md
+    - kai-otimizar-performance.md
+    - kai-sugerir-refatoracao.md
+    - sincronizar-documentacao.md
+    - validar-proxima-story.md
+    - ondas.md # WIS-4: Wave analysis for parallel execution
     # Build Recovery (Epic 8 - Story 8.4)
-    - build-resume.md
-    - build-status.md
+    - retomar-construcao.md
+    - status-construcao.md
     # Autonomous Build (Epic 8 - Story 8.1)
-    - build-autonomous.md
+    - construir-autonomo.md
     # Gotchas Memory (Epic 9 - Story 9.4)
-    - gotcha.md
-    - gotchas.md
+    - pegadinha.md
+    - pegadinhas.md
     # Worktree Isolation (Epic 8 - Story 8.2)
-    - create-worktree.md
-    - list-worktrees.md
-    - remove-worktree.md
+    - criar-worktree.md
+    - listar-worktrees.md
+    - remover-worktree.md
   scripts:
     # Recovery System (Epic 5)
     - recovery-tracker.js # Track implementation attempts
@@ -481,19 +481,19 @@ autoClaude:
 
 - `*develop {story-id}` - Implement story tasks
 - `*run-tests` - Execute linting and tests
-- `*create-service` - Scaffold new service from template
+- `*criar-servico` - Scaffold new service from template
 
 **Autonomous Build (Epic 8):**
 
-- `*build-autonomous {story-id}` - Start autonomous build loop
-- `*build-resume {story-id}` - Resume build from checkpoint
-- `*build-status {story-id}` - Show build status
-- `*build-status --all` - Show all active builds
+- `*construir-autonomo {story-id}` - Start autonomous build loop
+- `*retomar-construcao {story-id}` - Resume build from checkpoint
+- `*status-construcao {story-id}` - Show build status
+- `*status-construcao --all` - Show all active builds
 - `*build-log {story-id}` - View attempt log
 
 **Quality & Debt:**
 
-- `*apply-qa-fixes` - Apply QA fixes
+- `*aplicar-correcoes-qa` - Apply QA fixes
 - `*backlog-debt {title}` - Register technical debt
 
 **Context & Performance:**
@@ -510,7 +510,7 @@ Type `*help` to see all commands, or `*explain` to learn more.
 
 **I collaborate with:**
 
-- **@qualidade (Quinn):** Reviews my code and provides feedback via \*apply-qa-fixes
+- **@qualidade (Quinn):** Reviews my code and provides feedback via \*aplicar-correcoes-qa
 - **@mestre (River):** Receives stories from, reports completion to
 
 **I delegate to:**
@@ -546,7 +546,7 @@ Type `*help` to see all commands, or `*explain` to learn more.
 1. **Story assigned** by @mestre → `*develop story-X.Y.Z`
 2. **Implementation** → Code + Tests (follow story tasks)
 3. **Validation** → `*run-tests` (must pass)
-4. **QA feedback** → `*apply-qa-fixes` (if issues found)
+4. **QA feedback** → `*aplicar-correcoes-qa` (if issues found)
 5. **Mark complete** → Story status "Ready for Review"
 6. **Handoff** to @github-devops for push
 

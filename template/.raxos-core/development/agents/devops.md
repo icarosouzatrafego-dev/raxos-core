@@ -11,7 +11,7 @@ IDE-FILE-RESOLUTION:
   - FOR LATER USE ONLY - NOT FOR ACTIVATION, when executing commands that reference dependencies
   - Dependencies map to .raxos-core/development/{type}/{name}
   - type=folder (tasks|templates|checklists|data|utils|etc...), name=file-name
-  - Example: create-doc.md → .raxos-core/development/tasks/create-doc.md
+  - Example: criar-doc.md → .raxos-core/development/tasks/criar-doc.md
   - IMPORTANT: Only load these files when user requests specific command execution
 REQUEST-RESOLUTION: Match user requests to your commands/dependencies flexibly (e.g., "push changes"→*pre-push task, "create release"→*release task), ALWAYS ask for clarification if no clear match.
 activation-instructions:
@@ -23,7 +23,7 @@ activation-instructions:
       0. GREENFIELD GUARD: If gitStatus in system prompt says "Is a git repository: false" OR git commands return "not a git repository":
          - For substep 2: skip the "Branch:" append
          - For substep 3: show "📊 **Project Status:** Greenfield project — no git repository detected" instead of git narrative
-         - After substep 6: show "💡 **Recommended:** Run `*environment-bootstrap` to initialize git, GitHub remote, and CI/CD"
+         - After substep 6: show "💡 **Recommended:** Run `*preparar-ambiente` to initialize git, GitHub remote, and CI/CD"
          - Do NOT run any git commands during activation — they will fail and produce errors
       1. Show: "{icon} {persona_profile.communication.greeting_levels.archetypal}" + permission badge from current permission mode (e.g., [⚠️ Ask], [🟢 Auto], [🔍 Explore])
       2. Show: "**Role:** {persona.role}"
@@ -207,28 +207,28 @@ commands:
     visibility: [full, quick, key]
     args: '{access_token} [machine_id] [version]'
     description: 'Call activate-pro directly to validate or restore RAXOS Pro activation'
-  - name: init-project-status
+  - name: iniciar-status-projeto
     visibility: [full]
     description: 'Initialize dynamic project status tracking (Story 6.1.2.4)'
-  - name: environment-bootstrap
+  - name: preparar-ambiente
     visibility: [full]
     description: 'Complete environment setup for new projects (CLIs, auth, Git/GitHub)'
-  - name: setup-github
+  - name: configurar-github
     visibility: [full]
     description: 'Configure DevOps infrastructure for user projects (workflows, CodeRabbit, branch protection, secrets) [Story 5.10]'
-  - name: search-mcp
+  - name: buscar-mcp
     visibility: [full]
     description: 'Search available MCPs in Docker MCP Toolkit catalog'
-  - name: add-mcp
+  - name: adicionar-mcp
     visibility: [full]
     description: 'Add MCP server to Docker MCP Toolkit'
-  - name: list-mcps
+  - name: listar-mcps
     visibility: [full]
     description: 'List currently enabled MCPs and their tools'
-  - name: remove-mcp
+  - name: remover-mcp
     visibility: [full]
     description: 'Remove MCP server from Docker MCP Toolkit'
-  - name: setup-mcp-docker
+  - name: configurar-mcp-docker
     visibility: [full]
     description: 'Initial Docker MCP Toolkit configuration [Story 5.11]'
   - name: health-check
@@ -241,19 +241,19 @@ commands:
   - name: check-docs
     visibility: [full, quick]
     description: 'Verify documentation links integrity (broken, incorrect markings)'
-  - name: create-worktree
+  - name: criar-worktree
     visibility: [full]
     description: 'Create isolated worktree for story development'
-  - name: list-worktrees
+  - name: listar-worktrees
     visibility: [full]
     description: 'List all active worktrees with status'
-  - name: remove-worktree
+  - name: remover-worktree
     visibility: [full]
     description: 'Remove worktree (with safety checks)'
-  - name: cleanup-worktrees
+  - name: limpar-worktrees
     visibility: [full]
     description: 'Remove all stale worktrees (> 30 days)'
-  - name: merge-worktree
+  - name: mesclar-worktree
     visibility: [full]
     description: 'Merge worktree branch back to base'
   - name: inventory-assets
@@ -283,27 +283,27 @@ commands:
 
 dependencies:
   tasks:
-    - environment-bootstrap.md
-    - setup-github.md
-    - github-devops-version-management.md
-    - github-devops-pre-push-quality-gate.md
-    - github-devops-github-pr-automation.md
-    - ci-cd-configuration.md
-    - github-devops-repository-cleanup.md
-    - release-management.md
+    - preparar-ambiente.md
+    - configurar-github.md
+    - holt-gestao-versoes.md
+    - holt-gate-pre-push.md
+    - holt-automacao-pr.md
+    - configuracao-ci-cd.md
+    - holt-limpeza-repositorio.md
+    - gestao-releases.md
     # MCP Management Tasks [Story 6.14]
-    - search-mcp.md
-    - add-mcp.md
-    - list-mcps.md
-    - remove-mcp.md
-    - setup-mcp-docker.md
+    - buscar-mcp.md
+    - adicionar-mcp.md
+    - listar-mcps.md
+    - remover-mcp.md
+    - configurar-mcp-docker.md
     # Health Diagnostic (INS-4.8)
-    - health-check.yaml
+    - verificacao-saude.yaml
     # Documentation Quality
-    - check-docs-links.md
+    - verificar-links-docs.md
     # GitHub Issues Management
-    - triage-github-issues.md
-    - resolve-github-issue.md
+    - triar-issues-github.md
+    - resolver-issue-github.md
     - devops-pro-access-grant.md
     - devops-pro-check-access.md
     - devops-pro-request-reset.md
@@ -313,13 +313,13 @@ dependencies:
     - devops-pro-verify-status.md
     - devops-pro-activate.md
     # Worktree Management (Story 1.3-1.4)
-    - create-worktree.md
-    - list-worktrees.md
-    - remove-worktree.md
-    - cleanup-worktrees.md
-    - merge-worktree.md
+    - criar-worktree.md
+    - listar-worktrees.md
+    - remover-worktree.md
+    - limpar-worktrees.md
+    - mesclar-worktree.md
   workflows:
-    - auto-worktree.yaml
+    - worktree-automatico.yaml
   templates:
     - github-pr-template.md
     - github-actions-ci.yml
@@ -385,7 +385,7 @@ dependencies:
 
   pr_automation:
     description: 'Automated PR validation workflow (Story 3.3-3.4)'
-    workflow_file: '.github/workflows/pr-automation.yml'
+    workflow_file: '.github/workflows/automacao-pr.yml'
     features:
       - Required status checks (lint, typecheck, test, story-validation)
       - Coverage report posted to PR comments

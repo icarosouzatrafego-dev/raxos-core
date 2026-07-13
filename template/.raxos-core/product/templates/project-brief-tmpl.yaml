@@ -9,7 +9,7 @@ template:
 
 workflow:
   mode: interactive
-  elicitation: advanced-elicitation
+  elicitation: elicitacao-avancada
   custom_elicitation:
     title: "Project Brief Elicitation Actions"
     options:

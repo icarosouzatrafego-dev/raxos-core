@@ -15,24 +15,24 @@ Uma task validada é lei: deve ser executada conforme configurada, com todas as 
 **Full 4-phase workflow for all development work.**
 
 #### Phase 1: Create (@mestre)
-- **Task:** `create-next-story.md`
+- **Task:** `criar-proxima-story.md`
 - **Inputs:** PRD sharded, epic context
 - **Output:** `{epicNum}.{storyNum}.story.md`
 - **Status:** Draft
 
 #### Phase 2: Validate (@produto)
-- **Task:** `validate-next-story.md`
+- **Task:** `validar-proxima-story.md`
 - **10-point checklist** (see `story-lifecycle.md`)
 - **Decision:** GO (>=7) or NO-GO (required fixes listed)
 
 #### Phase 3: Implement (@desenvolvedor)
-- **Task:** `dev-develop-story.md`
+- **Task:** `kai-desenvolver-story.md`
 - **Modes:** Interactive / YOLO / Pre-Flight
 - **CodeRabbit:** Self-healing max 2 iterations
 - **Status:** Ready → InProgress
 
 #### Phase 4: QA Gate (@qualidade)
-- **Task:** `qa-gate.md`
+- **Task:** `vera-gate.md`
 - **7 quality checks** (see `story-lifecycle.md`)
 - **Decision:** PASS / CONCERNS / FAIL / WAIVED
 - **Status:** InProgress → InReview → Done
@@ -48,7 +48,7 @@ Uma task validada é lei: deve ser executada conforme configurada, com todas as 
 ```
 
 **Commands:**
-- `*qa-loop {storyId}` — Start loop
+- `*loop-qualidade {storyId}` — Start loop
 - `*qa-loop-review` — Resume from review
 - `*qa-loop-fix` — Resume from fix
 - `*stop-qa-loop` — Pause, save state

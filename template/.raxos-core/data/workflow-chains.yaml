@@ -12,19 +12,19 @@ workflows:
       - step: 1
         agent: "@mestre"
         command: "*draft"
-        task: create-next-story.md
+        task: criar-proxima-story.md
         output: Story file (Draft)
         condition: Epic context available
       - step: 2
         agent: "@produto"
         command: "*validate-story-draft {story-id}"
-        task: validate-next-story.md
+        task: validar-proxima-story.md
         output: GO/NO-GO decision
         condition: Story status is Draft
       - step: 3
         agent: "@desenvolvedor"
         command: "*develop {story-id}"
-        task: dev-develop-story.md
+        task: kai-desenvolver-story.md
         output: Implementation complete
         condition: Story status is Approved
         alternatives:
@@ -34,7 +34,7 @@ workflows:
       - step: 4
         agent: "@qualidade"
         command: "*review {story-id}"
-        task: qa-gate.md
+        task: vera-gate.md
         output: PASS/CONCERNS/FAIL/WAIVED
         condition: Story status is Ready for Review
         alternatives:
@@ -44,12 +44,12 @@ workflows:
       - step: 5
         agent: "@devops"
         command: "*push"
-        task: github-devops-pre-push-quality-gate.md
+        task: holt-gate-pre-push.md
         output: Code pushed to remote
         condition: QA gate PASS
 
   # 2. QA Loop — ITERATIVE REVIEW
-  - id: qa-loop
+  - id: loop-qualidade
     name: QA Loop
     description: Automated review-fix cycle after initial QA gate
     max_iterations: 5
@@ -57,13 +57,13 @@ workflows:
       - step: 1
         agent: "@qualidade"
         command: "*review {story-id}"
-        task: qa-review-story.md
+        task: vera-revisar-story.md
         output: APPROVE/REJECT/BLOCKED verdict
         condition: Story has code changes to review
       - step: 2
         agent: "@desenvolvedor"
-        command: "*apply-qa-fixes"
-        task: apply-qa-fixes.md
+        command: "*aplicar-correcoes-qa"
+        task: aplicar-correcoes-qa.md
         output: Fixes applied
         condition: QA verdict is REJECT
         alternatives:
@@ -73,49 +73,49 @@ workflows:
       - step: 3
         agent: "@qualidade"
         command: "*review {story-id}"
-        task: qa-review-story.md
+        task: vera-revisar-story.md
         output: Re-review verdict
         condition: Fixes applied, re-review needed
 
   # 3. Spec Pipeline — PRE-IMPLEMENTATION
-  - id: spec-pipeline
+  - id: pipeline-espec
     name: Spec Pipeline
     description: Transform informal requirements into executable spec
     chain:
       - step: 1
         agent: "@gerente"
         command: "*gather-requirements"
-        task: spec-gather-requirements.md
+        task: espec-coletar-requisitos.md
         output: requirements.json
         condition: New feature or complex change
       - step: 2
         agent: "@arquiteto"
         command: "*analyze-impact"
-        task: architect-analyze-impact.md
+        task: nora-analisar-impacto.md
         output: complexity.json
         condition: Complexity assessment needed (skip if SIMPLE)
       - step: 3
         agent: "@analista"
         command: "*research {topic}"
-        task: create-deep-research-prompt.md
+        task: criar-prompt-pesquisa-profunda.md
         output: research.json
         condition: STANDARD or COMPLEX class (skip if SIMPLE)
       - step: 4
         agent: "@gerente"
         command: "*write-spec"
-        task: spec-write-spec.md
+        task: espec-escrever-spec.md
         output: spec.md
         condition: Requirements gathered
       - step: 5
         agent: "@qualidade"
         command: "*critique-spec {story-id}"
-        task: spec-critique.md
+        task: espec-critica.md
         output: APPROVED/NEEDS_REVISION/BLOCKED
         condition: Spec written
       - step: 6
         agent: "@arquiteto"
         command: "*plan"
-        task: architect-analyze-impact.md
+        task: nora-analisar-impacto.md
         output: implementation.yaml
         condition: Critique verdict is APPROVED
 
@@ -126,31 +126,31 @@ workflows:
     chain:
       - step: 1
         agent: "@arquiteto"
-        command: "*analyze-brownfield"
-        task: analyze-brownfield.md
+        command: "*analisar-brownfield"
+        task: analisar-brownfield.md
         output: system-architecture.md
         condition: Existing codebase to assess
       - step: 2
         agent: "@dados"
-        command: "*db-schema-audit"
-        task: db-schema-audit.md
+        command: "*juno-auditar-schema"
+        task: juno-auditar-schema.md
         output: SCHEMA.md + DB-AUDIT.md
         condition: Database exists in project
       - step: 3
         agent: "@designer"
         command: "*audit-frontend"
-        task: audit-codebase.md
+        task: auditar-codebase.md
         output: frontend-spec.md
         condition: Frontend exists in project
       - step: 4
         agent: "@qualidade"
         command: "*review"
-        task: qa-review-story.md
+        task: vera-revisar-story.md
         output: APPROVED/NEEDS WORK
         condition: All specialist reviews complete
       - step: 5
         agent: "@gerente"
         command: "*create-epic"
-        task: brownfield-create-epic.md
+        task: brownfield-criar-epic.md
         output: Epic + stories ready for development
         condition: QA gate APPROVED

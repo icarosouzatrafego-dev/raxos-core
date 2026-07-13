@@ -19,7 +19,7 @@ Location: `.raxos-core/data/tech-presets/`
 ### How to Use Presets
 
 1. **During Architecture Creation:**
-   - When using `@arquiteto *create-doc architecture`, the template will prompt for preset selection
+   - When using `@arquiteto *criar-doc architecture`, the template will prompt for preset selection
    - Load the preset file to get detailed patterns, standards, and templates
 
 2. **During Development:**

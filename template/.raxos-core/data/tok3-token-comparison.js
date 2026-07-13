@@ -20,7 +20,7 @@ const TOOL_CALL_OVERHEAD = 150; // tokens per tool call (schema + response frami
 const BASH_TOOL_COST = 300;     // from tool-registry.yaml
 
 const workflows = {
-  'qa-gate': {
+  'vera-gate': {
     description: 'QA Gate: lint + typecheck + test',
     direct: {
       calls: 3,

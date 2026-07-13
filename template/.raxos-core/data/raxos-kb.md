@@ -75,7 +75,7 @@ RAXOS transforms you into a "Vibe CEO" - directing a team of specialized AI agen
 **Best for**: ChatGPT, Claude, Gemini users who want to start immediately
 
 1. Navigate to `dist/teams/`
-2. Copy `team-fullstack.txt` content
+2. Copy `time-fullstack.txt` content
 3. Create new Gemini Gem or CustomGPT
 4. Upload file with instructions: "Your critical operating instructions are attached, do not break character as directed"
 5. Type `/help` to see available commands
@@ -305,14 +305,14 @@ You are the "Vibe CEO" - thinking like a CEO with unlimited resources and a sing
 - `*help` - Show available commands
 - `*status` - Show current context/progress
 - `*exit` - Exit the agent mode
-- `*shard-doc docs/prd.md prd` - Shard PRD into manageable pieces
-- `*shard-doc docs/architecture.md architecture` - Shard architecture document
-- `*create` - Run create-next-story task (SM agent)
+- `*fragmentar-doc docs/prd.md prd` - Shard PRD into manageable pieces
+- `*fragmentar-doc docs/architecture.md architecture` - Shard architecture document
+- `*create` - Run criar-proxima-story task (SM agent)
 
 **In Web UI**:
 
 ```text
-/pm create-doc prd
+/pm criar-doc prd
 /architect review system design
 /dev implement story 1.2
 /help - Show available commands
@@ -327,19 +327,19 @@ You are the "Vibe CEO" - thinking like a CEO with unlimited resources and a sing
 
 - **Includes**: All 10 agents + orchestrator
 - **Use Case**: Complete projects requiring all roles
-- **Bundle**: `team-all.txt`
+- **Bundle**: `time-completo.txt`
 
 #### Team Fullstack
 
 - **Includes**: PM, Architect, Developer, QA, UX Expert
 - **Use Case**: End-to-end web/mobile development
-- **Bundle**: `team-fullstack.txt`
+- **Bundle**: `time-fullstack.txt`
 
 #### Team No-UI
 
 - **Includes**: PM, Architect, Developer, QA (no UX Expert)
 - **Use Case**: Backend services, APIs, system development
-- **Bundle**: `team-no-ui.txt`
+- **Bundle**: `time-sem-ui.txt`
 
 ## Core Architecture
 
@@ -359,7 +359,7 @@ The RAXOS-Method is built around a modular architecture centered on the `raxos-c
 #### 2. Agent Teams (`raxos-core/agent-teams/`)
 
 - **Purpose**: Define collections of agents bundled together for specific purposes
-- **Examples**: `team-all.yaml` (comprehensive bundle), `team-fullstack.yaml` (full-stack development)
+- **Examples**: `time-completo.yaml` (comprehensive bundle), `time-fullstack.yaml` (full-stack development)
 - **Usage**: Creates pre-packaged contexts for web UI environments
 
 #### 3. Workflows (`raxos-core/workflows/`)
@@ -371,7 +371,7 @@ The RAXOS-Method is built around a modular architecture centered on the `raxos-c
 #### 4. Reusable Resources
 
 - **Templates** (`raxos-core/templates/`): Markdown templates for PRDs, architecture specs, user stories
-- **Tasks** (`raxos-core/tasks/`): Instructions for specific repeatable actions like "shard-doc" or "create-next-story"
+- **Tasks** (`raxos-core/tasks/`): Instructions for specific repeatable actions like "fragmentar-doc" or "criar-proxima-story"
 - **Checklists** (`raxos-core/checklists/`): Quality assurance checklists for validation and review
 - **Data** (`raxos-core/data/`): Core knowledge base and technical preferences
 
@@ -396,8 +396,8 @@ The RAXOS-Method is built around a modular architecture centered on the `raxos-c
 RAXOS employs a sophisticated template system with three key components:
 
 1. **Template Format** (`utils/raxos-doc-template.md`): Defines markup language for variable substitution and AI processing directives from yaml templates
-2. **Document Creation** (`tasks/create-doc.md`): Orchestrates template selection and user interaction to transform yaml spec to final markdown output
-3. **Advanced Elicitation** (`tasks/advanced-elicitation.md`): Provides interactive refinement through structured brainstorming
+2. **Document Creation** (`tasks/criar-doc.md`): Orchestrates template selection and user interaction to transform yaml spec to final markdown output
+3. **Advanced Elicitation** (`tasks/elicitacao-avancada.md`): Provides interactive refinement through structured brainstorming
 
 ### Technical Preferences Integration
 
@@ -428,15 +428,15 @@ This architecture enables seamless operation across environments while maintaini
 **For Brownfield Projects - Start Here!**:
 
 1. **Upload entire project to Gemini Web** (GitHub URL, files, or zip)
-2. **Document existing system**: `/analyst` → `*document-project`
+2. **Document existing system**: `/analyst` → `*documentar-projeto`
 3. **Creates comprehensive docs** from entire codebase analysis
 
 **For All Projects**:
 
 1. **Optional Analysis**: `/analyst` - Market research, competitive analysis
 2. **Project Brief**: Create foundation document (Analyst or user)
-3. **PRD Creation**: `/pm create-doc prd` - Comprehensive product requirements
-4. **Architecture Design**: `/architect create-doc architecture` - Technical foundation
+3. **PRD Creation**: `/pm criar-doc prd` - Comprehensive product requirements
+4. **Architecture Design**: `/architect criar-doc architecture` - Technical foundation
 5. **Validation & Alignment**: `/po` run master checklist to ensure document consistency
 6. **Document Preparation**: Copy final documents to project as `docs/prd.md` and `docs/architecture.md`
 
@@ -471,7 +471,7 @@ that can handle [specific requirements]."
 1. **Document Sharding** (CRITICAL STEP):
    - Documents created by PM/Architect (in Web or IDE) MUST be sharded for development
    - Two methods to shard:
-     a) **Manual**: Drag `shard-doc` task + document file into chat
+     a) **Manual**: Drag `fragmentar-doc` task + document file into chat
      b) **Agent**: Ask `@raxos` or `@produto` to shard documents
    - Shards `docs/prd.md` → `docs/prd/` folder
    - Shards `docs/architecture.md` → `docs/architecture/` folder
@@ -497,7 +497,7 @@ Resulting Folder Structure:
 
    **Step 1 - Story Creation**:
    - **NEW CLEAN CHAT** → Select powerful model → `@mestre` → `*create`
-   - SM executes create-next-story task
+   - SM executes criar-proxima-story task
    - Review generated story in `docs/stories/`
    - Update status from "Draft" to "Approved"
 
@@ -548,8 +548,8 @@ Each status change requires user verification and approval before proceeding.
 **Option 1: PRD-First (Recommended for Large Codebases/Monorepos)**:
 
 1. **Upload project to Gemini Web** (GitHub URL, files, or zip)
-2. **Create PRD first**: `@gerente` → `*create-doc brownfield-prd`
-3. **Focused documentation**: `@analista` → `*document-project`
+2. **Create PRD first**: `@gerente` → `*criar-doc brownfield-prd`
+3. **Focused documentation**: `@analista` → `*documentar-projeto`
    - Analyst asks for focus if no PRD provided
    - Choose "single document" format for Web UI
    - Uses PRD to document ONLY relevant areas
@@ -559,8 +559,8 @@ Each status change requires user verification and approval before proceeding.
 **Option 2: Document-First (Good for Smaller Projects)**:
 
 1. **Upload project to Gemini Web**
-2. **Document everything**: `@analista` → `*document-project`
-3. **Then create PRD**: `@gerente` → `*create-doc brownfield-prd`
+2. **Document everything**: `@analista` → `*documentar-projeto`
+3. **Then create PRD**: `@gerente` → `*criar-doc brownfield-prd`
    - More thorough but can create excessive documentation
 
 4. **Requirements Gathering**:
@@ -584,9 +584,9 @@ Each status change requires user verification and approval before proceeding.
 
 **Tasks**:
 
-- `document-project`: Generates comprehensive documentation from existing codebase
-- `brownfield-create-epic`: Creates single epic for focused enhancements (when full PRD is overkill)
-- `brownfield-create-story`: Creates individual story for small, isolated changes
+- `documentar-projeto`: Generates comprehensive documentation from existing codebase
+- `brownfield-criar-epic`: Creates single epic for focused enhancements (when full PRD is overkill)
+- `brownfield-criar-story`: Creates individual story for small, isolated changes
 
 **When to Use Each Approach**:
 
@@ -606,7 +606,7 @@ Each status change requires user verification and approval before proceeding.
 
 **Critical Success Factors**:
 
-1. **Documentation First**: Always run `document-project` if docs are outdated/missing
+1. **Documentation First**: Always run `documentar-projeto` if docs are outdated/missing
 2. **Context Matters**: Provide agents access to relevant code sections
 3. **Integration Focus**: Emphasize compatibility and non-breaking changes
 4. **Incremental Approach**: Plan for gradual rollout and testing
@@ -655,13 +655,13 @@ Templates with Level 2 headings (`##`) can be automatically sharded:
 - `docs/prd/user-interface-design-goals.md`
 - `docs/prd/success-metrics.md`
 
-Use the `shard-doc` task or `@kayvan/markdown-tree-parser` tool for automatic sharding.
+Use the `fragmentar-doc` task or `@kayvan/markdown-tree-parser` tool for automatic sharding.
 
 ## ClickUp Integration Workflow
 
 ### Overview
 
-RAXOS integrates with ClickUp for project management and story tracking. When creating stories using the `create-next-story` task, agents must follow a specific workflow to correctly interact with the ClickUp MCP server.
+RAXOS integrates with ClickUp for project management and story tracking. When creating stories using the `criar-proxima-story` task, agents must follow a specific workflow to correctly interact with the ClickUp MCP server.
 
 ### Critical Workflow Pattern
 
@@ -756,7 +756,7 @@ custom_fields:
 
 **Where to find examples:**
 - Complete workflow: `raxos-core/tools/mcp/clickup.yaml` (story_creation_workflow section)
-- Task instructions: `raxos-core/tasks/create-next-story.md` (sections 5.1 and 5.3)
+- Task instructions: `raxos-core/tasks/criar-proxima-story.md` (sections 5.1 and 5.3)
 - Validators: `raxos-core/tools/mcp/clickup.yaml` (executable_knowledge section)
 
 **Response Handling:**
@@ -811,7 +811,7 @@ clickup:
 
 ## Success Tips
 
-- **Use Gemini for big picture planning** - The team-fullstack bundle provides collaborative expertise
+- **Use Gemini for big picture planning** - The time-fullstack bundle provides collaborative expertise
 - **Use raxos for document organization** - Sharding creates manageable chunks
 - **Follow the SM → Dev cycle religiously** - This ensures systematic progress
 - **Keep conversations focused** - One agent, one task per conversation

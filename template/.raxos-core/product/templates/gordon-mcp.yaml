@@ -3,7 +3,7 @@
 # Version: 1.0.0
 #
 # Usage:
-#   This template is used by the *setup-mcp-docker task to generate
+#   This template is used by the *configurar-mcp-docker task to generate
 #   project-specific Docker MCP configurations.
 #
 # Variables:
@@ -130,11 +130,11 @@ networks:
 # 2. Template variables: {{VAR_NAME}} (replaced at generation time)
 #
 # To generate a configuration:
-#   *setup-mcp-docker --project /path/to/project
+#   *configurar-mcp-docker --project /path/to/project
 #
 # To add MCPs dynamically:
 #   docker mcp server add <name>
-#   *add-mcp <name>
+#   *adicionar-mcp <name>
 #
 # To create custom presets:
 #   docker mcp preset create <name> --servers fs,github

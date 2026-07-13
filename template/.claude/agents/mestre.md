@@ -52,10 +52,10 @@ Parse `## Mission:` from your spawn prompt and match:
 
 | Mission Keyword | Task File | Extra Resources |
 |----------------|-----------|-----------------|
-| `create-story` / `draft` | `create-next-story.md` | `story-draft-checklist.md` (checklist), `story-tmpl.yaml` (template) |
+| `create-story` / `draft` | `criar-proxima-story.md` | `story-draft-checklist.md` (checklist), `story-tmpl.yaml` (template) |
 | `expand-story` | Use story expansion protocol (extract from epic → implementation-ready) | `story-tmpl.yaml` (template) |
-| `correct-course` | `correct-course.md` | — |
-| `execute-checklist` | `execute-checklist.md` | Target checklist passed in prompt |
+| `corrigir-rumo` | `corrigir-rumo.md` | — |
+| `executar-checklist` | `executar-checklist.md` | Target checklist passed in prompt |
 
 **Path resolution**: All task files at `.raxos-core/development/tasks/`, checklists at `.raxos-core/product/checklists/`, templates at `.raxos-core/product/templates/`.
 

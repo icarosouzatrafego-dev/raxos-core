@@ -476,7 +476,7 @@ class GreetingBuilder {
     }
     
     if (prevAgentId === 'qa' && agentId === 'dev') {
-      return '*apply-qa-fixes';
+      return '*aplicar-correcoes-qa';
     }
     
     if (prevAgentId === 'po' && agentId === 'dev') {

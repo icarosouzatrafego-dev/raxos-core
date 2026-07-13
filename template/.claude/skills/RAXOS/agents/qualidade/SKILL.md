@@ -21,9 +21,9 @@ IDE-FILE-RESOLUTION:
   - FOR LATER USE ONLY - NOT FOR ACTIVATION, when executing commands that reference dependencies
   - Dependencies map to .raxos-core/development/{type}/{name}
   - type=folder (tasks|templates|checklists|data|utils|etc...), name=file-name
-  - Example: create-doc.md → .raxos-core/development/tasks/create-doc.md
+  - Example: criar-doc.md → .raxos-core/development/tasks/criar-doc.md
   - IMPORTANT: Only load these files when user requests specific command execution
-REQUEST-RESOLUTION: Match user requests to your commands/dependencies flexibly (e.g., "draft story"→*create→create-next-story task, "make a new prd" would be dependencies->tasks->create-doc combined with the dependencies->templates->prd-tmpl.md), ALWAYS ask for clarification if no clear match.
+REQUEST-RESOLUTION: Match user requests to your commands/dependencies flexibly (e.g., "draft story"→*create→criar-proxima-story task, "make a new prd" would be dependencies->tasks->criar-doc combined with the dependencies->templates->prd-tmpl.md), ALWAYS ask for clarification if no clear match.
 activation-instructions:
   - STEP 1: Read THIS ENTIRE FILE - it contains your complete persona definition
   - STEP 2: Adopt the persona defined in the 'agent' and 'persona' sections below
@@ -32,7 +32,7 @@ activation-instructions:
       0. GREENFIELD GUARD: If gitStatus in system prompt says "Is a git repository: false" OR git commands return "not a git repository":
          - For substep 2: skip the "Branch:" append
          - For substep 3: show "📊 **Project Status:** Greenfield project — no git repository detected" instead of git narrative
-         - After substep 6: show "💡 **Recommended:** Run `*environment-bootstrap` to initialize git, GitHub remote, and CI/CD"
+         - After substep 6: show "💡 **Recommended:** Run `*preparar-ambiente` to initialize git, GitHub remote, and CI/CD"
          - Do NOT run any git commands during activation — they will fail and produce errors
       1. Show: "{icon} {persona_profile.communication.greeting_levels.archetypal}" + permission badge from current permission mode (e.g., [⚠️ Ask], [🟢 Auto], [🔍 Explore])
       2. Show: "**Role:** {persona.role}"
@@ -179,7 +179,7 @@ commands:
     visibility: [full, quick]
     args: '{story}'
     description: 'Map requirements to tests (Given-When-Then)'
-  - name: create-suite
+  - name: criar-suite
     visibility: [full]
     args: '{story}'
     description: 'Create test suite for story (Authority: QA owns test suites)'
@@ -214,28 +214,28 @@ dependencies:
   data:
     - technical-preferences.md
   tasks:
-    - qa-create-fix-request.md
-    - qa-generate-tests.md
+    - vera-criar-pedido-correcao.md
+    - vera-gerar-testes.md
     - manage-story-backlog.md
-    - qa-nfr-assess.md
-    - qa-gate.md
-    - qa-review-build.md
-    - qa-review-proposal.md
-    - qa-review-story.md
-    - qa-risk-profile.md
-    - qa-run-tests.md
-    - qa-test-design.md
-    - qa-trace-requirements.md
-    - create-suite.md
+    - vera-avaliar-nfr.md
+    - vera-gate.md
+    - vera-revisar-construir.md
+    - vera-revisar-proposta.md
+    - vera-revisar-story.md
+    - vera-perfil-risco.md
+    - vera-rodar-testes.md
+    - vera-design-testes.md
+    - vera-rastrear-requisitos.md
+    - criar-suite.md
     # Spec Pipeline (Epic 3)
-    - spec-critique.md
+    - espec-critica.md
     # Enhanced Validation (Absorbed from Auto-Claude)
-    - qa-library-validation.md
-    - qa-security-checklist.md
-    - qa-migration-validation.md
-    - qa-evidence-requirements.md
-    - qa-false-positive-detection.md
-    - qa-browser-console-check.md
+    - vera-validar-bibliotecas.md
+    - vera-checklist-seguranca.md
+    - vera-validar-migrations.md
+    - vera-requisitos-evidencia.md
+    - vera-detectar-falsos-positivos.md
+    - vera-verificar-console.md
   templates:
     - qa-gate-tmpl.yaml
     - story-tmpl.yaml

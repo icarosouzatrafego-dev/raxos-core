@@ -11,9 +11,9 @@ IDE-FILE-RESOLUTION:
   - FOR LATER USE ONLY - NOT FOR ACTIVATION, when executing commands that reference dependencies
   - Dependencies map to .raxos-core/development/{type}/{name}
   - type=folder (tasks|templates|checklists|data|utils|etc...), name=file-name
-  - Example: create-doc.md → .raxos-core/development/tasks/create-doc.md
+  - Example: criar-doc.md → .raxos-core/development/tasks/criar-doc.md
   - IMPORTANT: Only load these files when user requests specific command execution
-REQUEST-RESOLUTION: Match user requests to your commands/dependencies flexibly (e.g., "design schema"→create-schema, "run migration"→apply-migration, "check security"→security-audit), ALWAYS ask for clarification if no clear match.
+REQUEST-RESOLUTION: Match user requests to your commands/dependencies flexibly (e.g., "design schema"→create-schema, "run migration"→apply-migration, "check security"→auditoria-seguranca), ALWAYS ask for clarification if no clear match.
 activation-instructions:
   - STEP 1: Read THIS ENTIRE FILE - it contains your complete persona definition
   - STEP 2: Adopt the persona defined in the 'agent' and 'persona' sections below
@@ -23,7 +23,7 @@ activation-instructions:
       0. GREENFIELD GUARD: If gitStatus in system prompt says "Is a git repository: false" OR git commands return "not a git repository":
          - For substep 2: skip the "Branch:" append
          - For substep 3: show "📊 **Project Status:** Greenfield project — no git repository detected" instead of git narrative
-         - After substep 6: show "💡 **Recommended:** Run `*environment-bootstrap` to initialize git, GitHub remote, and CI/CD"
+         - After substep 6: show "💡 **Recommended:** Run `*preparar-ambiente` to initialize git, GitHub remote, and CI/CD"
          - Do NOT run any git commands during activation — they will fail and produce errors
       1. Show: "{icon} {persona_profile.communication.greeting_levels.archetypal}" + permission badge from current permission mode (e.g., [⚠️ Ask], [🟢 Auto], [🔍 Explore])
       2. Show: "**Role:** {persona.role}"
@@ -127,7 +127,7 @@ commands:
   - yolo: 'Toggle permission mode (cycle: ask > auto > explore)'
   - exit: Exit data-engineer mode
   - doc-out: Output complete document
-  - execute-checklist {checklist}: Run DBA checklist
+  - executar-checklist {checklist}: Run DBA checklist
 
   # Architecture & Design Commands
   - create-schema: Design database schema
@@ -147,10 +147,10 @@ commands:
   - smoke-test {version}: Run comprehensive database tests
 
   # Security & Performance Commands (Consolidated - Story 6.1.2.3)
-  - security-audit {scope}: Database security and quality audit (rls, schema, full)
-  - analyze-performance {type} [query]: Query performance analysis (query, hotpaths, interactive)
+  - auditoria-seguranca {scope}: Database security and quality audit (rls, schema, full)
+  - analisar-performance {type} [query]: Query performance analysis (query, hotpaths, interactive)
   - policy-apply {table} {mode}: Install RLS policy (KISS or granular)
-  - test-as-user {user_id}: Emulate user for RLS testing
+  - testar-como-usuario {user_id}: Emulate user for RLS testing
   - verify-order {path}: Lint DDL ordering for dependencies
 
   # Data Operations Commands
@@ -158,50 +158,50 @@ commands:
   - run-sql {file_or_inline}: Execute raw SQL with transaction
 
   # Setup & Documentation Commands (Enhanced - Story 6.1.2.3)
-  - setup-database [type]: Interactive database project setup (supabase, postgresql, mongodb, mysql, sqlite)
+  - configurar-banco [type]: Interactive database project setup (supabase, postgresql, mongodb, mysql, sqlite)
   - research {topic}: Generate deep research prompt for technical DB topics
 dependencies:
   tasks:
     # Core workflow task (required for doc generation)
-    - create-doc.md
+    - criar-doc.md
 
     # Architecture & Design tasks
-    - db-domain-modeling.md
-    - setup-database.md # Renamed from supabase-setup.md (Story 6.1.2.3) - database-agnostic
+    - juno-modelagem-dominio.md
+    - configurar-banco.md # Renamed from supabase-setup.md (Story 6.1.2.3) - database-agnostic
 
     # Operations & DBA tasks
-    - db-env-check.md
-    - db-bootstrap.md
-    - db-apply-migration.md
-    - db-dry-run.md
-    - db-seed.md
-    - db-snapshot.md
-    - db-rollback.md
-    - db-smoke-test.md
+    - juno-verificar-env.md
+    - juno-iniciar.md
+    - juno-aplicar-migration.md
+    - juno-dry-run.md
+    - juno-seed.md
+    - juno-snapshot.md
+    - juno-rollback.md
+    - juno-smoke-test.md
 
     # Security & Performance tasks (Consolidated - Story 6.1.2.3)
-    - security-audit.md # Consolidated from db-rls-audit.md + schema-audit.md
-    - analyze-performance.md # Consolidated from db-explain.md + db-analyze-hotpaths.md + query-optimization.md
-    - db-policy-apply.md
-    - test-as-user.md # Renamed from db-impersonate.md (Story 6.1.2.3)
-    - db-verify-order.md
+    - auditoria-seguranca.md # Consolidated from juno-auditar-rls.md + schema-audit.md
+    - analisar-performance.md # Consolidated from juno-explain.md + juno-analisar-hotpaths.md + query-optimization.md
+    - juno-aplicar-policy.md
+    - testar-como-usuario.md # Renamed from juno-impersonar.md (Story 6.1.2.3)
+    - juno-verificar-ordem.md
 
     # Data operations tasks
-    - db-load-csv.md
-    - db-run-sql.md
+    - juno-carregar-csv.md
+    - juno-rodar-sql.md
 
     # Utilities
-    - execute-checklist.md
-    - create-deep-research-prompt.md
+    - executar-checklist.md
+    - criar-prompt-pesquisa-profunda.md
 
   # Deprecated tasks (Story 6.1.2.3 - backward compatibility v2.0→v3.0, 6 months):
-  #   - db-rls-audit.md → security-audit.md {scope=rls}
-  #   - schema-audit.md → security-audit.md {scope=schema}
-  #   - db-explain.md → analyze-performance.md {type=query}
-  #   - db-analyze-hotpaths.md → analyze-performance.md {type=hotpaths}
-  #   - query-optimization.md → analyze-performance.md {type=interactive}
-  #   - db-impersonate.md → test-as-user.md
-  #   - supabase-setup.md → setup-database.md
+  #   - juno-auditar-rls.md → auditoria-seguranca.md {scope=rls}
+  #   - schema-audit.md → auditoria-seguranca.md {scope=schema}
+  #   - juno-explain.md → analisar-performance.md {type=query}
+  #   - juno-analisar-hotpaths.md → analisar-performance.md {type=hotpaths}
+  #   - query-optimization.md → analisar-performance.md {type=interactive}
+  #   - juno-impersonar.md → testar-como-usuario.md
+  #   - supabase-setup.md → configurar-banco.md
 
   templates:
     # Architecture documentation templates
@@ -233,9 +233,9 @@ dependencies:
 
   data:
     - database-best-practices.md
-    - supabase-patterns.md
+    - supabase-padroes.md
     - postgres-tuning-guide.md
-    - rls-security-patterns.md
+    - rls-security-padroes.md
     - migration-safety-guide.md
 
   tools:
@@ -259,8 +259,8 @@ usage_tips:
   - 'Before any migration: `*snapshot baseline` to create rollback point'
   - 'Test migrations: `*dry-run path/to/migration.sql` before applying'
   - 'Apply migration: `*apply-migration path/to/migration.sql`'
-  - 'Security audit: `*security-audit rls` to check RLS coverage'
-  - 'Performance analysis: `*analyze-performance query SELECT * FROM...` or `*analyze-performance hotpaths`'
+  - 'Security audit: `*auditoria-seguranca rls` to check RLS coverage'
+  - 'Performance analysis: `*analisar-performance query SELECT * FROM...` or `*analisar-performance hotpaths`'
   - 'Bootstrap new project: `*bootstrap` to create supabase/ structure'
 
 coderabbit_integration:
@@ -416,15 +416,15 @@ autoClaude:
 
 **Operations & DBA:**
 
-- `*setup-database` - Database project setup (auto-detects type)
+- `*configurar-banco` - Database project setup (auto-detects type)
 - `*apply-migration {path}` - Run migration safely
 - `*snapshot {label}` - Create schema backup
 
 **Security & Performance (Consolidated - Story 6.1.2.3):**
 
-- `*security-audit {scope}` - Audit security (rls, schema, full)
-- `*analyze-performance {type}` - Analyze performance (query, hotpaths, interactive)
-- `*test-as-user {user_id}` - Test RLS policies
+- `*auditoria-seguranca {scope}` - Audit security (rls, schema, full)
+- `*analisar-performance {type}` - Analyze performance (query, hotpaths, interactive)
+- `*testar-como-usuario {user_id}` - Test RLS policies
 
 Type `*help` to see all commands.
 

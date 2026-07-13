@@ -23,7 +23,7 @@ O CLI é a fonte da verdade onde toda inteligência, execução, e automação v
 CLI (Máxima) → Observability (Secundária) → UI (Terciária)
 ```
 
-**Gate:** `dev-develop-story.md` - WARN se UI criada antes de CLI funcional
+**Gate:** `kai-desenvolver-story.md` - WARN se UI criada antes de CLI funcional
 
 ---
 
@@ -64,7 +64,7 @@ Todo desenvolvimento começa e termina com uma story.
 - MUST: File List DEVE ser mantida atualizada na story
 - SHOULD: Stories seguem o workflow: @produto/@mestre cria → @desenvolvedor implementa → @qualidade valida → @devops push
 
-**Gate:** `dev-develop-story.md` - BLOCK se não houver story válida
+**Gate:** `kai-desenvolver-story.md` - BLOCK se não houver story válida
 
 ---
 
@@ -82,7 +82,7 @@ Especificações não inventam - apenas derivam dos requisitos.
 - MUST NOT: Assumir detalhes de implementação não pesquisados
 - MUST NOT: Especificar tecnologias não validadas
 
-**Gate:** `spec-write-spec.md` - BLOCK se spec contiver invenções
+**Gate:** `espec-escrever-spec.md` - BLOCK se spec contiver invenções
 
 ---
 

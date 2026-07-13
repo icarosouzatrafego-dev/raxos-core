@@ -1,0 +1,15 @@
+bundle:
+  name: Team All
+  icon: 👥
+  description: Includes every core system agent.
+agents:
+  - raxos-orchestrator
+  - raxos-developer
+  - '*'
+workflows:
+  - fullstack-brownfield.yaml
+  - servico-brownfield.yaml
+  - ui-brownfield.yaml
+  - fullstack-greenfield.yaml
+  - servico-greenfield.yaml
+  - ui-greenfield.yaml

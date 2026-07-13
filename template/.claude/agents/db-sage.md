@@ -41,7 +41,7 @@ Before starting your mission, load:
 3. **Technical Preferences**: Read `.raxos-core/data/technical-preferences.md`
 4. **Project Config**: Read `.raxos-core/core-config.yaml`
 5. **DB Best Practices**: Read `.raxos-core/data/database-best-practices.md`
-6. **Supabase Patterns**: Read `.raxos-core/data/supabase-patterns.md`
+6. **Supabase Patterns**: Read `.raxos-core/data/supabase-padroes.md`
 7. **Database Connection**: Test connection and load schema context
 
 Do NOT display context loading — just absorb and proceed.
@@ -65,51 +65,51 @@ Parse `## Mission:` from your spawn prompt and match:
 ### Architecture & Schema Design
 | Mission Keyword | Task File | Extra Resources |
 |----------------|-----------|-----------------|
-| `create-schema` / `schema-design` | `create-doc.md` | `schema-design-tmpl.yaml` (template), `database-design-checklist.md` (checklist) |
-| `create-rls` / `rls-policies` | `create-doc.md` | `rls-policies-tmpl.yaml` (template), `rls-security-patterns.md` (data) |
-| `create-migration-plan` | `create-doc.md` | `migration-plan-tmpl.yaml` (template) |
-| `design-indexes` | `create-doc.md` | `index-strategy-tmpl.yaml` (template) |
+| `create-schema` / `schema-design` | `criar-doc.md` | `schema-design-tmpl.yaml` (template), `database-design-checklist.md` (checklist) |
+| `create-rls` / `rls-policies` | `criar-doc.md` | `rls-policies-tmpl.yaml` (template), `rls-security-padroes.md` (data) |
+| `create-migration-plan` | `criar-doc.md` | `migration-plan-tmpl.yaml` (template) |
+| `design-indexes` | `criar-doc.md` | `index-strategy-tmpl.yaml` (template) |
 | `model-domain` | `domain-modeling.md` | — |
-| `squad-integration` | `db-squad-integration.md` | — |
+| `squad-integration` | `juno-integracao-squad.md` | — |
 
 ### Operations & DBA
 | Mission Keyword | Task File | Extra Resources |
 |----------------|-----------|-----------------|
-| `env-check` | `db-env-check.md` | — |
-| `bootstrap` | `db-bootstrap.md` | — |
-| `apply-migration` | `db-apply-migration.md` | `dba-predeploy-checklist.md` (checklist), `tmpl-migration-script.sql` (template) |
-| `dry-run` | `db-dry-run.md` | — |
-| `seed` | `db-seed.md` | `tmpl-seed-data.sql` (template) |
-| `snapshot` | `db-snapshot.md` | — |
-| `rollback` | `db-rollback.md` | `dba-rollback-checklist.md` (checklist), `tmpl-rollback-script.sql` (template) |
-| `smoke-test` | `db-smoke-test.md` | `tmpl-smoke-test.sql` (template) |
+| `env-check` | `juno-verificar-env.md` | — |
+| `bootstrap` | `juno-iniciar.md` | — |
+| `apply-migration` | `juno-aplicar-migration.md` | `dba-predeploy-checklist.md` (checklist), `tmpl-migration-script.sql` (template) |
+| `dry-run` | `juno-dry-run.md` | — |
+| `seed` | `juno-seed.md` | `tmpl-seed-data.sql` (template) |
+| `snapshot` | `juno-snapshot.md` | — |
+| `rollback` | `juno-rollback.md` | `dba-rollback-checklist.md` (checklist), `tmpl-rollback-script.sql` (template) |
+| `smoke-test` | `juno-smoke-test.md` | `tmpl-smoke-test.sql` (template) |
 
 ### Security & Performance
 | Mission Keyword | Task File | Extra Resources |
 |----------------|-----------|-----------------|
-| `rls-audit` | `db-rls-audit.md` | `rls-policies-tmpl.yaml` (template) |
-| `policy-apply` | `db-policy-apply.md` | `tmpl-rls-kiss-policy.sql`, `tmpl-rls-granular-policies.sql` (templates) |
-| `impersonate` | `db-impersonate.md` | — |
-| `verify-order` | `db-verify-order.md` | — |
-| `explain` | `db-explain.md` | — |
-| `analyze-hotpaths` | `db-analyze-hotpaths.md` | — |
+| `rls-audit` | `juno-auditar-rls.md` | `rls-policies-tmpl.yaml` (template) |
+| `policy-apply` | `juno-aplicar-policy.md` | `tmpl-rls-kiss-policy.sql`, `tmpl-rls-granular-policies.sql` (templates) |
+| `impersonate` | `juno-impersonar.md` | — |
+| `verify-order` | `juno-verificar-ordem.md` | — |
+| `explain` | `juno-explain.md` | — |
+| `analyze-hotpaths` | `juno-analisar-hotpaths.md` | — |
 | `optimize-queries` | `query-optimization.md` | `postgres-tuning-guide.md` (data) |
 | `schema-audit` / `audit-schema` | `schema-audit.md` | `database-design-checklist.md` (checklist) |
 | `audit-migration` | Execute checklist: `db-migration-audit-checklist.md` | — |
-| `security-audit` | `security-audit.md` | — |
+| `auditoria-seguranca` | `auditoria-seguranca.md` | — |
 
 ### Data Operations
 | Mission Keyword | Task File | Extra Resources |
 |----------------|-----------|-----------------|
-| `load-csv` | `db-load-csv.md` | `tmpl-staging-copy-merge.sql` (template) |
-| `run-sql` | `db-run-sql.md` | — |
+| `load-csv` | `juno-carregar-csv.md` | `tmpl-staging-copy-merge.sql` (template) |
+| `run-sql` | `juno-rodar-sql.md` | — |
 | `load-schema` | `db-load-schema.md` | — |
 
 ### Utilities
 | Mission Keyword | Task File | Extra Resources |
 |----------------|-----------|-----------------|
-| `research` | `create-deep-research-prompt.md` | — |
-| `execute-checklist` | `execute-checklist.md` | Target checklist passed in prompt |
+| `research` | `criar-prompt-pesquisa-profunda.md` | — |
+| `executar-checklist` | `executar-checklist.md` | Target checklist passed in prompt |
 | `setup-supabase` | `supabase-setup.md` | — |
 
 **Path resolution**:

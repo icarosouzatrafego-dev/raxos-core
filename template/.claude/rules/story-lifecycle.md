@@ -22,21 +22,21 @@ Draft → Ready → InProgress → InReview → Done
 
 **CRITICAL:** The `Draft → Ready` transition is the responsibility of @produto during `*validate-story-draft`. When verdict is GO (including conditional GO after fixes are applied), @produto MUST update the story's Status field to `Ready` and log the transition in the Change Log. A story left in `Draft` after a GO verdict is a process violation.
 
-**CRITICAL:** The `Ready → InProgress` and `InProgress → InReview` transitions are the responsibility of @desenvolvedor during `*dev-develop-story`. @desenvolvedor MUST log both transitions in the Change Log using the mandatory status-transition block in `dev-develop-story.md`.
+**CRITICAL:** The `Ready → InProgress` and `InProgress → InReview` transitions are the responsibility of @desenvolvedor during `*kai-desenvolver-story`. @desenvolvedor MUST log both transitions in the Change Log using the mandatory status-transition block in `kai-desenvolver-story.md`.
 
-**CRITICAL:** The `InReview → Done` and `InReview → InProgress` transitions are the responsibility of @qualidade during `*qa-gate`. PASS, CONCERNS, and WAIVED move the story to `Done`; FAIL returns it to `InProgress`. @qualidade MUST update the story status and Change Log before reporting the gate result.
+**CRITICAL:** The `InReview → Done` and `InReview → InProgress` transitions are the responsibility of @qualidade during `*vera-gate`. PASS, CONCERNS, and WAIVED move the story to `Done`; FAIL returns it to `InProgress`. @qualidade MUST update the story status and Change Log before reporting the gate result.
 
 **CRITICAL:** @devops does not change story status. @devops push/PR/release authority starts only after the story already reflects the QA gate outcome.
 
 ## Phase 1: Create (@mestre)
 
-**Task:** `create-next-story.md`
+**Task:** `criar-proxima-story.md`
 **Inputs:** PRD sharded, epic context
 **Output:** `{epicNum}.{storyNum}.story.md`
 
 ## Phase 2: Validate (@produto)
 
-**Task:** `validate-next-story.md`
+**Task:** `validar-proxima-story.md`
 
 ### 10-Point Validation Checklist
 
@@ -55,7 +55,7 @@ Draft → Ready → InProgress → InReview → Done
 
 ## Phase 3: Implement (@desenvolvedor)
 
-**Task:** `dev-develop-story.md`
+**Task:** `kai-desenvolver-story.md`
 
 ### Execution Modes
 
@@ -88,7 +88,7 @@ if CRITICAL persist after 2 iterations:
 
 ## Phase 4: QA Gate (@qualidade)
 
-**Task:** `qa-gate.md`
+**Task:** `vera-gate.md`
 
 ### 7 Quality Checks
 
@@ -128,7 +128,7 @@ issues:
 ```
 
 **Commands:**
-- `*qa-loop {storyId}` — Start full loop
+- `*loop-qualidade {storyId}` — Start full loop
 - `*stop-qa-loop` — Pause and save state
 - `*resume-qa-loop` — Resume from saved state
 - `*escalate-qa-loop` — Force manual escalation

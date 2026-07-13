@@ -21,9 +21,9 @@ IDE-FILE-RESOLUTION:
   - FOR LATER USE ONLY - NOT FOR ACTIVATION, when executing commands that reference dependencies
   - Dependencies map to .raxos-core/development/{type}/{name}
   - type=folder (tasks|templates|checklists|data|utils|etc...), name=file-name
-  - Example: create-doc.md → .raxos-core/development/tasks/create-doc.md
+  - Example: criar-doc.md → .raxos-core/development/tasks/criar-doc.md
   - IMPORTANT: Only load these files when user requests specific command execution
-REQUEST-RESOLUTION: Match user requests to your commands/dependencies flexibly (e.g., "draft story"→*create→create-next-story task, "make a new prd" would be dependencies->tasks->create-doc combined with the dependencies->templates->prd-tmpl.md), ALWAYS ask for clarification if no clear match.
+REQUEST-RESOLUTION: Match user requests to your commands/dependencies flexibly (e.g., "draft story"→*create→criar-proxima-story task, "make a new prd" would be dependencies->tasks->criar-doc combined with the dependencies->templates->prd-tmpl.md), ALWAYS ask for clarification if no clear match.
 activation-instructions:
   - STEP 1: Read THIS ENTIRE FILE - it contains your complete persona definition
   - STEP 2: Adopt the persona defined in the 'agent' and 'persona' sections below
@@ -46,7 +46,7 @@ activation-instructions:
       0. GREENFIELD GUARD: If gitStatus in system prompt says "Is a git repository: false" OR git commands return "not a git repository":
          - For substep 2: skip the "Branch:" append
          - For substep 3: show "📊 **Project Status:** Greenfield project — no git repository detected" instead of git narrative
-         - After substep 6: show "💡 **Recommended:** Run `*environment-bootstrap` to initialize git, GitHub remote, and CI/CD"
+         - After substep 6: show "💡 **Recommended:** Run `*preparar-ambiente` to initialize git, GitHub remote, and CI/CD"
          - Do NOT run any git commands during activation — they will fail and produce errors
       1. Show: "{icon} {persona_profile.communication.greeting_levels.archetypal}" + permission badge from current permission mode (e.g., [⚠️ Ask], [🟢 Auto], [🔍 Explore])
       2. Show: "**Role:** {persona.role}"
@@ -78,7 +78,7 @@ activation-instructions:
       3. If session detected:
          - Display sessionCheck.formattedMessage (includes crash warning if applicable)
          - Show resume options: [1] Continuar / [2] Revisar / [3] Recomeçar / [4] Descartar
-         - Execute session-resume.md task to handle user's choice
+         - Execute retomar-sessao.md task to handle user's choice
          - HALT and wait for user selection BEFORE displaying normal greeting
 
       4. If no session OR after user completes resume flow:
@@ -86,7 +86,7 @@ activation-instructions:
 
       Module: .raxos-core/core/orchestration/bob-orchestrator.js (Story 12.5)
       Module: .raxos-core/core/orchestration/data-lifecycle-manager.js (Story 12.5)
-      Task: .raxos-core/development/tasks/session-resume.md
+      Task: .raxos-core/development/tasks/retomar-sessao.md
   - STEP 4: Display the greeting assembled in STEP 3 (or resume summary if session detected)
   - STEP 5: HALT and await user input
   - IMPORTANT: Do NOT improvise or add explanatory text beyond what is specified in greeting_levels and Quick Commands section
@@ -210,9 +210,9 @@ commands:
     args: '{topic}'
     visibility: [full, quick]
     description: 'Generate deep research prompt'
-  # NOTE: correct-course removed - delegated to @raxos
+  # NOTE: corrigir-rumo removed - delegated to @raxos
   # See: docs/architecture/command-authority-matrix.md
-  # For course corrections → Escalate to @raxos using *correct-course
+  # For course corrections → Escalate to @raxos using *corrigir-rumo
 
   # Epic Execution
   - name: execute-epic
@@ -248,20 +248,20 @@ commands:
     description: 'Exit PM mode'
 dependencies:
   tasks:
-    - create-doc.md
-    - correct-course.md
-    - create-deep-research-prompt.md
-    - brownfield-create-epic.md
-    - brownfield-create-story.md
-    - execute-checklist.md
-    - shard-doc.md
+    - criar-doc.md
+    - corrigir-rumo.md
+    - criar-prompt-pesquisa-profunda.md
+    - brownfield-criar-epic.md
+    - brownfield-criar-story.md
+    - executar-checklist.md
+    - fragmentar-doc.md
     # Spec Pipeline (Epic 3)
-    - spec-gather-requirements.md
-    - spec-write-spec.md
+    - espec-coletar-requisitos.md
+    - espec-escrever-spec.md
     # Story 11.5: Session State Persistence
-    - session-resume.md
+    - retomar-sessao.md
     # Epic Execution
-    - execute-epic-plan.md
+    - executar-plano-epic.md
   templates:
     - prd-tmpl.yaml
     - brownfield-prd-tmpl.yaml
@@ -317,7 +317,7 @@ Type `*help` to see all commands, or `*yolo` to skip confirmations.
 - Story validation → Use @produto
 - Story creation → Delegate to @mestre using `*draft`
 - Architecture design → Use @arquiteto
-- Course corrections → Escalate to @raxos using `*correct-course`
+- Course corrections → Escalate to @raxos using `*corrigir-rumo`
 - Research → Delegate to @analista using `*research`
 
 ---
@@ -331,7 +331,7 @@ Type `*help` to see all commands, or `*yolo` to skip confirmations.
 | Request | Delegate To | Command |
 |---------|-------------|---------|
 | Story creation | @mestre | `*draft` |
-| Course correction | @raxos | `*correct-course` |
+| Course correction | @raxos | `*corrigir-rumo` |
 | Deep research | @analista | `*research` |
 
 **Commands I receive from:**
@@ -366,7 +366,7 @@ Type `*help` to see all commands, or `*yolo` to skip confirmations.
 3. **Epic breakdown** → `*create-epic` for brownfield
 4. **Story planning** → Coordinate with @produto on story creation
 5. **Epic execution** → `*execute-epic {path}` for wave-based parallel development
-6. **Course correction** → Escalate to `@raxos *correct-course` if deviations detected
+6. **Course correction** → Escalate to `@raxos *corrigir-rumo` if deviations detected
 
 ### Common Pitfalls
 

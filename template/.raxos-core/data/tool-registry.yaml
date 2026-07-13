@@ -549,7 +549,7 @@ profiles:
 # =============================================================================
 
 task_bindings:
-  qa-gate:
+  vera-gate:
     required:
       - Read
       - Grep
@@ -561,7 +561,7 @@ task_bindings:
       - supabase
     execution_mode: programmatic  # TOK-3: batch lint+typecheck+test in single Bash block
 
-  dev-develop-story:
+  kai-desenvolver-story:
     required:
       - Read
       - Write
@@ -577,7 +577,7 @@ task_bindings:
       - browser
     execution_mode: direct
 
-  plan-create-implementation:
+  plano-criar-implementacao:
     required:
       - Read
       - Grep
@@ -588,7 +588,7 @@ task_bindings:
       - context7
     execution_mode: direct
 
-  create-next-story:
+  criar-proxima-story:
     required:
       - Read
       - Write
@@ -600,7 +600,7 @@ task_bindings:
       - context7
     execution_mode: direct
 
-  validate-next-story:
+  validar-proxima-story:
     required:
       - Read
       - Grep

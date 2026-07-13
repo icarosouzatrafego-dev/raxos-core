@@ -2,7 +2,7 @@
 
 **Purpose:** Validate audit results before consolidation
 **Agent:** Brad (Design System Architect)
-**References:** audit-codebase.md task
+**References:** auditar-codebase.md task
 
 ---
 

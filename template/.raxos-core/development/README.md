@@ -45,11 +45,11 @@ Pre-configured agent team compositions:
 
 | Team | Agents | Use Case |
 |------|--------|----------|
-| `team-all` | All 11 agents | Full development team |
-| `team-fullstack` | dev, qa, architect, devops | Full-stack projects |
-| `team-ide-minimal` | dev, qa | Minimal IDE setup |
-| `team-no-ui` | dev, architect, devops, data-engineer | Backend/API projects |
-| `team-qa-focused` | qa, dev, architect | Quality-focused work |
+| `time-completo` | All 11 agents | Full development team |
+| `time-fullstack` | dev, qa, architect, devops | Full-stack projects |
+| `time-ide-minimo` | dev, qa | Minimal IDE setup |
+| `time-sem-ui` | dev, architect, devops, data-engineer | Backend/API projects |
+| `time-foco-qa` | qa, dev, architect | Quality-focused work |
 
 ## Tasks (115+ files)
 
@@ -59,8 +59,8 @@ Task definitions for agent workflows. Each task is a Markdown file with YAML fro
 
 - **Story Management:** create-story, validate-story, sync-story
 - **Code Operations:** review-code, generate-tests, refactor
-- **Documentation:** create-doc, update-readme, document-api
-- **Process:** execute-checklist, correct-course, handoff
+- **Documentation:** criar-doc, update-readme, document-api
+- **Process:** executar-checklist, corrigir-rumo, handoff
 
 ### Example Usage
 
@@ -76,12 +76,12 @@ Multi-step development workflows:
 
 | Workflow | Description |
 |----------|-------------|
-| `greenfield-fullstack.yaml` | New full-stack project |
-| `greenfield-service.yaml` | New backend service |
-| `greenfield-ui.yaml` | New frontend project |
-| `brownfield-fullstack.yaml` | Existing full-stack enhancement |
-| `brownfield-service.yaml` | Existing backend enhancement |
-| `brownfield-ui.yaml` | Existing frontend enhancement |
+| `fullstack-greenfield.yaml` | New full-stack project |
+| `servico-greenfield.yaml` | New backend service |
+| `ui-greenfield.yaml` | New frontend project |
+| `fullstack-brownfield.yaml` | Existing full-stack enhancement |
+| `servico-brownfield.yaml` | Existing backend enhancement |
+| `ui-brownfield.yaml` | Existing frontend enhancement |
 
 ## Scripts (24 files)
 

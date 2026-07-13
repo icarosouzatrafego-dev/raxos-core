@@ -55,49 +55,49 @@ function section(title) {
 function verifyGap1() {
   section('GAP 1: Context Targeting');
 
-  // 1.1 create-workflow.md has target_context and squad_name
-  const createWf = fs.readFileSync(path.join(ROOT, '.raxos-core/development/tasks/create-workflow.md'), 'utf-8');
+  // 1.1 criar-workflow.md has target_context and squad_name
+  const createWf = fs.readFileSync(path.join(ROOT, '.raxos-core/development/tasks/criar-workflow.md'), 'utf-8');
   assert(
     createWf.includes('campo: target_context'),
-    '1.1a create-workflow.md has target_context field',
+    '1.1a criar-workflow.md has target_context field',
     'Missing "campo: target_context" in Entrada',
   );
   assert(
     createWf.includes('campo: squad_name'),
-    '1.1b create-workflow.md has squad_name field',
+    '1.1b criar-workflow.md has squad_name field',
     'Missing "campo: squad_name" in Entrada',
   );
   assert(
     createWf.includes('target_context="squad"'),
-    '1.1c create-workflow.md has squad pre-condition',
+    '1.1c criar-workflow.md has squad pre-condition',
     'Missing squad existence pre-condition',
   );
   assert(
     createWf.includes('squads/{squad_name}/workflows/'),
-    '1.1d create-workflow.md has squad path resolution',
+    '1.1d criar-workflow.md has squad path resolution',
     'Missing squad path in step 4',
   );
   assert(
     createWf.includes('Update Squad Manifest'),
-    '1.1e create-workflow.md has step 4.5',
+    '1.1e criar-workflow.md has step 4.5',
     'Missing step 4.5 for squad manifest update',
   );
 
-  // 1.2 modify-workflow.md
-  const modifyWf = fs.readFileSync(path.join(ROOT, '.raxos-core/development/tasks/modify-workflow.md'), 'utf-8');
+  // 1.2 modificar-workflow.md
+  const modifyWf = fs.readFileSync(path.join(ROOT, '.raxos-core/development/tasks/modificar-workflow.md'), 'utf-8');
   assert(
     modifyWf.includes('campo: target_context'),
-    '1.2a modify-workflow.md has target_context field',
+    '1.2a modificar-workflow.md has target_context field',
     'Missing "campo: target_context" in Entrada',
   );
   assert(
     modifyWf.includes('campo: squad_name'),
-    '1.2b modify-workflow.md has squad_name field',
+    '1.2b modificar-workflow.md has squad_name field',
     'Missing "campo: squad_name" in Entrada',
   );
   assert(
     modifyWf.includes('Resolve workflow path based on target_context'),
-    '1.2c modify-workflow.md has conditional path resolution',
+    '1.2c modificar-workflow.md has conditional path resolution',
     'Missing path resolution in step 1',
   );
 
@@ -202,15 +202,15 @@ async function verifyGap2() {
   );
 
   // 2.3 Validate known-good workflow
-  const goodResult = await validator.validate(path.join(ROOT, '.raxos-core/development/workflows/greenfield-service.yaml'));
+  const goodResult = await validator.validate(path.join(ROOT, '.raxos-core/development/workflows/servico-greenfield.yaml'));
   assert(
     goodResult.valid === true,
-    '2.3a greenfield-service.yaml validates as valid',
+    '2.3a servico-greenfield.yaml validates as valid',
     `Expected valid=true, got valid=${goodResult.valid}. Errors: ${JSON.stringify(goodResult.errors)}`,
   );
   assert(
     goodResult.errors.length === 0,
-    '2.3b greenfield-service.yaml has 0 errors',
+    '2.3b servico-greenfield.yaml has 0 errors',
     `Has ${goodResult.errors.length} errors: ${goodResult.errors.map((e) => e.code).join(', ')}`,
   );
   assert(
@@ -220,9 +220,9 @@ async function verifyGap2() {
   );
 
   // 2.4 formatResult works
-  const formatted = validator.formatResult(goodResult, 'greenfield-service.yaml');
+  const formatted = validator.formatResult(goodResult, 'servico-greenfield.yaml');
   assert(
-    formatted.includes('greenfield-service.yaml'),
+    formatted.includes('servico-greenfield.yaml'),
     '2.4 formatResult includes filename',
     'Missing filename in formatted output',
   );
@@ -281,7 +281,7 @@ async function verifyGap2() {
 
   // 2.8 Strict mode — warnings become errors
   const strictValidator = new WorkflowValidator({ strict: true });
-  const strictResult = await strictValidator.validate(path.join(ROOT, '.raxos-core/development/workflows/greenfield-service.yaml'));
+  const strictResult = await strictValidator.validate(path.join(ROOT, '.raxos-core/development/workflows/servico-greenfield.yaml'));
   assert(
     strictResult.warnings.length === 0,
     '2.8 Strict mode moves all warnings to errors',
@@ -334,23 +334,23 @@ async function verifyGap2() {
     'Missing valid field in result',
   );
 
-  // 2.12 validate-workflow.md task exists
+  // 2.12 validar-workflow.md task exists
   assert(
-    fs.existsSync(path.join(ROOT, '.raxos-core/development/tasks/validate-workflow.md')),
-    '2.12 validate-workflow.md task file exists',
+    fs.existsSync(path.join(ROOT, '.raxos-core/development/tasks/validar-workflow.md')),
+    '2.12 validar-workflow.md task file exists',
     'File not found',
   );
 
-  // 2.13 raxos has validate-workflow command
+  // 2.13 raxos has validar-workflow command
   const masterMd = fs.readFileSync(path.join(ROOT, '.raxos-core/development/agents/raxos.md'), 'utf-8');
   assert(
-    masterMd.includes('name: validate-workflow'),
-    '2.13a raxos has validate-workflow command',
+    masterMd.includes('name: validar-workflow'),
+    '2.13a raxos has validar-workflow command',
     'Command not found in raxos.md',
   );
   assert(
-    masterMd.includes('validate-workflow.md'),
-    '2.13b raxos has validate-workflow.md in dependencies',
+    masterMd.includes('validar-workflow.md'),
+    '2.13b raxos has validar-workflow.md in dependencies',
     'Dependency not found',
   );
 }
@@ -376,7 +376,7 @@ async function verifyGap3() {
   try {
 
     // 3.2 Load real workflow and create state
-    const wfContent = fs.readFileSync(path.join(ROOT, '.raxos-core/development/workflows/greenfield-service.yaml'), 'utf-8');
+    const wfContent = fs.readFileSync(path.join(ROOT, '.raxos-core/development/workflows/servico-greenfield.yaml'), 'utf-8');
     const wfData = yaml.load(wfContent);
 
     const state = await mgr.createState(wfData, { target_context: 'core' });
@@ -401,7 +401,7 @@ async function verifyGap3() {
       `Got: ${state.current_step_index}`,
     );
     assert(
-      state.workflow_id === 'greenfield-service',
+      state.workflow_id === 'servico-greenfield',
       '3.2e workflow_id matches',
       `Got: ${state.workflow_id}`,
     );
@@ -504,7 +504,7 @@ async function verifyGap3() {
       'Missing header',
     );
     assert(
-      handoff.includes('*run-workflow'),
+      handoff.includes('*rodar-workflow'),
       '3.9b Handoff has resume command',
       'Missing resume command',
     );
@@ -598,7 +598,7 @@ async function verifyGap3() {
       'Got null',
     );
     assert(
-      navState && navState.workflow === 'greenfield-service',
+      navState && navState.workflow === 'servico-greenfield',
       '3.16b Detected correct workflow',
       `Got: ${navState?.workflow}`,
     );
@@ -611,8 +611,8 @@ async function verifyGap3() {
       'No suggestions',
     );
     assert(
-      suggestions.some((s) => s.command.includes('run-workflow')),
-      '3.17b Suggestions include run-workflow continue',
+      suggestions.some((s) => s.command.includes('rodar-workflow')),
+      '3.17b Suggestions include rodar-workflow continue',
       `Commands: ${suggestions.map((s) => s.command).join(', ')}`,
     );
 
@@ -661,23 +661,23 @@ async function verifyGap3() {
       'Missing steps field',
     );
 
-    // 3.21 run-workflow.md task exists
+    // 3.21 rodar-workflow.md task exists
     assert(
-      fs.existsSync(path.join(ROOT, '.raxos-core/development/tasks/run-workflow.md')),
-      '3.21 run-workflow.md task file exists',
+      fs.existsSync(path.join(ROOT, '.raxos-core/development/tasks/rodar-workflow.md')),
+      '3.21 rodar-workflow.md task file exists',
       'File not found',
     );
 
-    // 3.22 raxos has run-workflow command
+    // 3.22 raxos has rodar-workflow command
     const masterMd = fs.readFileSync(path.join(ROOT, '.raxos-core/development/agents/raxos.md'), 'utf-8');
     assert(
-      masterMd.includes('name: run-workflow'),
-      '3.22a raxos has run-workflow command',
+      masterMd.includes('name: rodar-workflow'),
+      '3.22a raxos has rodar-workflow command',
       'Command not found',
     );
     assert(
-      masterMd.includes('run-workflow.md'),
-      '3.22b raxos has run-workflow.md in dependencies',
+      masterMd.includes('rodar-workflow.md'),
+      '3.22b raxos has rodar-workflow.md in dependencies',
       'Dependency not found',
     );
 
@@ -924,10 +924,10 @@ async function verifyGap4() {
 
     // 4.15 All 4 task docs mention hybrid
     const taskFiles = [
-      'create-workflow.md',
-      'modify-workflow.md',
-      'validate-workflow.md',
-      'run-workflow.md',
+      'criar-workflow.md',
+      'modificar-workflow.md',
+      'validar-workflow.md',
+      'rodar-workflow.md',
     ];
     for (const taskFile of taskFiles) {
       const content = fs.readFileSync(path.join(ROOT, '.raxos-core/development/tasks', taskFile), 'utf-8');

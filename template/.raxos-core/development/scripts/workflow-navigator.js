@@ -274,9 +274,9 @@ class WorkflowNavigator {
 
     // Primary: continue the workflow
     suggestions.push({
-      command: `*run-workflow ${state.workflow_id} continue`,
+      command: `*rodar-workflow ${state.workflow_id} continue`,
       description: `Continue workflow — ${currentStep.phase}`,
-      raw_command: 'run-workflow',
+      raw_command: 'rodar-workflow',
       args: `${state.workflow_id} continue`,
     });
 
@@ -293,18 +293,18 @@ class WorkflowNavigator {
     // If current step is optional, offer skip
     if (currentStep.optional) {
       suggestions.push({
-        command: `*run-workflow ${state.workflow_id} skip`,
+        command: `*rodar-workflow ${state.workflow_id} skip`,
         description: 'Skip optional step',
-        raw_command: 'run-workflow',
+        raw_command: 'rodar-workflow',
         args: `${state.workflow_id} skip`,
       });
     }
 
     // Status check
     suggestions.push({
-      command: `*run-workflow ${state.workflow_id} status`,
+      command: `*rodar-workflow ${state.workflow_id} status`,
       description: 'View workflow progress',
-      raw_command: 'run-workflow',
+      raw_command: 'rodar-workflow',
       args: `${state.workflow_id} status`,
     });
 

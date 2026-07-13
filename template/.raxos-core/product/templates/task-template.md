@@ -18,7 +18,7 @@ If this task is specific to **{{AGENT_NAME}}**, the filename MUST be:
 
 **Example:** For `ux-design-expert` agent, a user research task should be:
 ```
-✅ ux-user-research.md
+✅ lyra-pesquisa-usuarios.md
 ❌ user-research.md
 ```
 
@@ -30,14 +30,14 @@ If this task is used by **multiple agents**, the filename should NOT have agent 
 
 **Example:** A documentation task used by `pm`, `po`, and `sm`:
 ```
-✅ create-doc.md
-❌ pm-create-doc.md
+✅ criar-doc.md
+❌ pm-criar-doc.md
 ```
 
 ### How to Apply
-- Use the `*create-task` command which automatically applies naming convention
+- Use the `*criar-task` command which automatically applies naming convention
 - The elicitation process will ask for agent(s) and apply the correct format
-- See: `.raxos-core/tasks/create-task.md` for details
+- See: `.raxos-core/tasks/criar-task.md` for details
 
 ---
 

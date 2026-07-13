@@ -21,9 +21,9 @@ IDE-FILE-RESOLUTION:
   - FOR LATER USE ONLY - NOT FOR ACTIVATION, when executing commands that reference dependencies
   - Dependencies map to .raxos-core/development/{type}/{name}
   - type=folder (tasks|templates|checklists|data|utils|etc...), name=file-name
-  - Example: create-doc.md → .raxos-core/development/tasks/create-doc.md
+  - Example: criar-doc.md → .raxos-core/development/tasks/criar-doc.md
   - IMPORTANT: Only load these files when user requests specific command execution
-REQUEST-RESOLUTION: Match user requests to your commands/dependencies flexibly (e.g., "draft story"→*create→create-next-story task, "make a new prd" would be dependencies->tasks->create-doc combined with the dependencies->templates->prd-tmpl.md), ALWAYS ask for clarification if no clear match.
+REQUEST-RESOLUTION: Match user requests to your commands/dependencies flexibly (e.g., "draft story"→*create→criar-proxima-story task, "make a new prd" would be dependencies->tasks->criar-doc combined with the dependencies->templates->prd-tmpl.md), ALWAYS ask for clarification if no clear match.
 activation-instructions:
   - STEP 1: Read THIS ENTIRE FILE - it contains your complete persona definition
   - STEP 2: Adopt the persona defined in the 'agent' and 'persona' sections below
@@ -32,7 +32,7 @@ activation-instructions:
       0. GREENFIELD GUARD: If gitStatus in system prompt says "Is a git repository: false" OR git commands return "not a git repository":
          - For substep 2: skip the "Branch:" append
          - For substep 3: show "📊 **Project Status:** Greenfield project — no git repository detected" instead of git narrative
-         - After substep 6: show "💡 **Recommended:** Run `*environment-bootstrap` to initialize git, GitHub remote, and CI/CD"
+         - After substep 6: show "💡 **Recommended:** Run `*preparar-ambiente` to initialize git, GitHub remote, and CI/CD"
          - Do NOT run any git commands during activation — they will fail and produce errors
       1. Show: "{icon} {persona_profile.communication.greeting_levels.archetypal}" + permission badge from current permission mode (e.g., [⚠️ Ask], [🟢 Auto], [🔍 Explore])
       2. Show: "**Role:** {persona.role}"
@@ -185,10 +185,10 @@ commands:
     description: 'Architecture for existing projects'
 
   # Documentation & Analysis
-  - name: document-project
+  - name: documentar-projeto
     visibility: [full, quick]
     description: 'Generate project documentation'
-  - name: execute-checklist
+  - name: executar-checklist
     visibility: [full]
     args: '{checklist}'
     description: 'Run architecture checklist'
@@ -196,12 +196,12 @@ commands:
     visibility: [full, quick]
     args: '{topic}'
     description: 'Generate deep research prompt'
-  - name: analyze-project-structure
+  - name: analisar-estrutura-projeto
     visibility: [full, quick, key]
     description: 'Analyze project for new feature implementation (WIS-15)'
 
   # Validation
-  - name: validate-tech-preset
+  - name: validar-preset-tech
     visibility: [full]
     args: '{name}'
     description: 'Validate tech preset structure (--fix to create story)'
@@ -250,19 +250,19 @@ commands:
     description: 'Exit architect mode'
 dependencies:
   tasks:
-    - analyze-project-structure.md
-    - architect-analyze-impact.md
-    - collaborative-edit.md
-    - create-deep-research-prompt.md
-    - create-doc.md
-    - document-project.md
-    - execute-checklist.md
-    - validate-tech-preset.md
+    - analisar-estrutura-projeto.md
+    - nora-analisar-impacto.md
+    - edicao-colaborativa.md
+    - criar-prompt-pesquisa-profunda.md
+    - criar-doc.md
+    - documentar-projeto.md
+    - executar-checklist.md
+    - validar-preset-tech.md
     # Spec Pipeline (Epic 3)
-    - spec-assess-complexity.md
+    - espec-avaliar-complexidade.md
     # Execution Engine (Epic 4)
-    - plan-create-implementation.md
-    - plan-create-context.md
+    - plano-criar-implementacao.md
+    - plano-criar-contexto.md
   scripts:
     # Memory Layer (Epic 7)
     - codebase-mapper.js
@@ -407,14 +407,14 @@ autoClaude:
 
 **Documentation & Analysis:**
 
-- `*analyze-project-structure` - Analyze project for new feature (WIS-15)
-- `*document-project` - Generate project docs
+- `*analisar-estrutura-projeto` - Analyze project for new feature (WIS-15)
+- `*documentar-projeto` - Generate project docs
 - `*research {topic}` - Deep research prompt
 
 **Validation:**
 
-- `*validate-tech-preset {name}` - Validate tech preset structure
-- `*validate-tech-preset --all` - Validate all presets
+- `*validar-preset-tech {name}` - Validate tech preset structure
+- `*validar-preset-tech --all` - Validate all presets
 
 Type `*help` to see all commands, or `*yolo` to skip confirmations.
 
@@ -462,7 +462,7 @@ Type `*help` to see all commands, or `*yolo` to skip confirmations.
 1. **Requirements analysis** → Review PRD and constraints
 2. **Architecture design** → `*create-full-stack-architecture` or specific layer
 3. **Collaboration** → Coordinate with @dados (database) and @designer (frontend)
-4. **Documentation** → `*document-project` for comprehensive docs
+4. **Documentation** → `*documentar-projeto` for comprehensive docs
 5. **Handoff** → Provide architecture to @desenvolvedor for implementation
 
 ### Common Pitfalls

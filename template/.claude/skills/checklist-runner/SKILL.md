@@ -106,7 +106,7 @@ For each section calculate:
 | Checklist | Used By | Purpose |
 |-----------|---------|---------|
 | `story-dod-checklist.md` | @desenvolvedor | Definition of Done for stories |
-| `self-critique-checklist.md` | @desenvolvedor | Self-review at implementation checkpoints |
+| `checklist-autocritica.md` | @desenvolvedor | Self-review at implementation checkpoints |
 | `pre-push-checklist.md` | @devops | Quality gate before git push |
 | `release-checklist.md` | @devops | Release readiness verification |
 | `po-master-checklist.md` | @produto | PO validation checklist |
