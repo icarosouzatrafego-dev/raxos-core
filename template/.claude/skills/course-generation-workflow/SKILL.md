@@ -1,3 +1,8 @@
+---
+name: course-generation-workflow
+description: Workflow padrão do CreatorOS para geração de cursos, do briefing à estrutura final de módulos e aulas.
+---
+
 # Skill: Course Generation Workflow
 
 **Type:** CreatorOS Standard Workflow

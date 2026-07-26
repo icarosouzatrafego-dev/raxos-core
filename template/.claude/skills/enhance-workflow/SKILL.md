@@ -1,3 +1,8 @@
+---
+name: enhance-workflow
+description: Pipeline de enhancement multi-agente: análise de determinismo, discovery, research, roundtable por domínio e validação QA.
+---
+
 # Enhance Workflow v2.0 - Multi-Agent Orchestration
 
 Pipeline de enhancement com análise de determinismo, roundtable dinâmico por domínio, e validação QA.

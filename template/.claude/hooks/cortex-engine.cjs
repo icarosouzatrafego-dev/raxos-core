@@ -15,9 +15,15 @@
  */
 
 const path = require('path');
-const { resolveHookRuntime, buildHookOutput } = require(
-  path.join(__dirname, '..', '..', '.raxos-core', 'core', 'cortex', 'runtime', 'hook-runtime.js'),
-);
+const fs = require('fs');
+
+// O runtime do CÓRTEX pode não estar presente (instalação parcial, ou pacote
+// distribuído sem `.raxos-core/core/`). Sem esta checagem o require lança e o
+// hook morre de forma opaca — o wrapper engole o erro e nada explica o silêncio.
+const RUNTIME_PATH = path.join(__dirname, '..', '..', '.raxos-core', 'core', 'cortex', 'runtime', 'hook-runtime.js');
+if (!fs.existsSync(RUNTIME_PATH)) process.exit(0);
+
+const { resolveHookRuntime, buildHookOutput } = require(RUNTIME_PATH);
 
 /** Safety timeout (ms) — defense-in-depth; Claude Code also manages hook timeout. */
 const HOOK_TIMEOUT_MS = 5000;
