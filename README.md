@@ -20,7 +20,7 @@ O RAXOS instala no seu projeto um time completo de agentes especializados (em po
 Rode (direto do GitHub) — **instala globalmente por padrão**:
 
 ```bash
-npx github:ohmyjahh/raxos-core install
+npx github:icarosouzatrafego-dev/raxos-core install
 ```
 
 Pronto. O RAXOS é instalado na sua config global do Claude Code (`~/.claude/`), então os agentes ficam disponíveis em **todos os seus projetos**. Reinicie o Claude Code e, em qualquer projeto, digite `/` ou `@` — os agentes RAXOS aparecem.
@@ -34,18 +34,18 @@ Arquivos existentes da sua config (CLAUDE.md, settings.json…) **são preservad
 Se preferir instalar apenas no projeto atual (em vez de global):
 
 ```bash
-npx github:ohmyjahh/raxos-core install --local
+npx github:icarosouzatrafego-dev/raxos-core install --local
 ```
 
 Alternativa — clonar e rodar localmente:
 
 ```bash
-git clone https://github.com/ohmyjahh/raxos-core.git
+git clone https://github.com/icarosouzatrafego-dev/raxos-core.git
 cd seu-projeto
 node /caminho/para/raxos-core/bin/raxos.js install
 ```
 
-> ⚠️ O nome `raxos` no npm já pertence a um pacote de terceiro sem relação com este projeto — **não use `npx raxos install`**. A forma oficial é sempre `npx github:ohmyjahh/raxos-core`.
+> ⚠️ O nome `raxos` no npm já pertence a um pacote de terceiro sem relação com este projeto — **não use `npx raxos install`**. A forma oficial é sempre `npx github:icarosouzatrafego-dev/raxos-core`.
 
 Depois de instalar, abra o projeto no Claude Code e digite `@raxos` para ativar o orquestrador.
 
@@ -115,16 +115,16 @@ seu-projeto/
 ## Comandos da CLI
 
 ```bash
-npx github:ohmyjahh/raxos-core install          # Instala (preserva arquivos existentes)
-npx github:ohmyjahh/raxos-core install --force  # Instala sobrescrevendo
-npx github:ohmyjahh/raxos-core update           # Atualiza os arquivos do framework
-npx github:ohmyjahh/raxos-core info             # Informações do sistema e da instalação
-npx github:ohmyjahh/raxos-core logo             # Exibe a logo
-npx github:ohmyjahh/raxos-core version          # Versão do pacote
-npx github:ohmyjahh/raxos-core help             # Ajuda
+npx github:icarosouzatrafego-dev/raxos-core install          # Instala (preserva arquivos existentes)
+npx github:icarosouzatrafego-dev/raxos-core install --force  # Instala sobrescrevendo
+npx github:icarosouzatrafego-dev/raxos-core update           # Atualiza os arquivos do framework
+npx github:icarosouzatrafego-dev/raxos-core info             # Informações do sistema e da instalação
+npx github:icarosouzatrafego-dev/raxos-core logo             # Exibe a logo
+npx github:icarosouzatrafego-dev/raxos-core version          # Versão do pacote
+npx github:icarosouzatrafego-dev/raxos-core help             # Ajuda
 ```
 
-> ⚠️ **Não use `npx raxos`** — o nome `raxos` no npm pertence a um pacote de terceiro sem relação com este projeto. Use sempre a forma `npx github:ohmyjahh/raxos-core`.
+> ⚠️ **Não use `npx raxos`** — o nome `raxos` no npm pertence a um pacote de terceiro sem relação com este projeto. Use sempre a forma `npx github:icarosouzatrafego-dev/raxos-core`.
 
 ---
 
