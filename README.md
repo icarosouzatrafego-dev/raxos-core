@@ -45,7 +45,7 @@ cd seu-projeto
 node /caminho/para/raxos-core/bin/raxos.js install
 ```
 
-> Quando o pacote for publicado no npm, bastará `npx raxos install`.
+> ⚠️ O nome `raxos` no npm já pertence a um pacote de terceiro sem relação com este projeto — **não use `npx raxos install`**. A forma oficial é sempre `npx github:ohmyjahh/raxos-core`.
 
 Depois de instalar, abra o projeto no Claude Code e digite `@raxos` para ativar o orquestrador.
 
@@ -115,14 +115,16 @@ seu-projeto/
 ## Comandos da CLI
 
 ```bash
-npx raxos install          # Instala (preserva arquivos existentes)
-npx raxos install --force  # Instala sobrescrevendo
-npx raxos update           # Atualiza os arquivos do framework
-npx raxos info             # Informações do sistema e da instalação
-npx raxos logo             # Exibe a logo
-npx raxos version          # Versão do pacote
-npx raxos help             # Ajuda
+npx github:ohmyjahh/raxos-core install          # Instala (preserva arquivos existentes)
+npx github:ohmyjahh/raxos-core install --force  # Instala sobrescrevendo
+npx github:ohmyjahh/raxos-core update           # Atualiza os arquivos do framework
+npx github:ohmyjahh/raxos-core info             # Informações do sistema e da instalação
+npx github:ohmyjahh/raxos-core logo             # Exibe a logo
+npx github:ohmyjahh/raxos-core version          # Versão do pacote
+npx github:ohmyjahh/raxos-core help             # Ajuda
 ```
+
+> ⚠️ **Não use `npx raxos`** — o nome `raxos` no npm pertence a um pacote de terceiro sem relação com este projeto. Use sempre a forma `npx github:ohmyjahh/raxos-core`.
 
 ---
 
